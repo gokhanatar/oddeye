@@ -22,7 +22,7 @@ export default {
     },
     ways: { pause: 'peatada kõik ülekanded', block: 'blokeerida üksiku rahakoti', replace: 'koodi uuega asendada' },
     good: 'Head märgid', risks: 'Riskid', unknown: 'Lahtised küsimused',
-    noGood: 'Sinine silm ei leidnud ühtegi head märki.', noRisks: 'Merevaigukarva silm ei leidnud selles kontrollis ühtegi riski. See ei tõesta, et token on ohutu.',
+    noGood: 'Sinine silm ei leidnud ühtegi head märki.', noRisks: 'Merevaigukarva silm ei leidnud selles kontrollis ühtegi riski.',
     supply: 'Koguhulk: {supply}. Sellest {burned} on tavapärasel põletusaadressil.', supplyOnly: 'Koguhulk: {supply}.', explorer: 'Ava plokiuurijas', copy: 'Kopeeri tulemuse link', copied: 'Link kopeeritud', copyFailed: 'Kopeerimine ebaõnnestus. Kopeeri link aadressiribalt.', unnamed: 'Nimetu token',
     done: 'Kontroll on valmis. Häid märke: {good}, riske: {risks}, lahtisi küsimusi: {unknown}.',
   },

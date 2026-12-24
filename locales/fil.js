@@ -22,7 +22,7 @@ export default {
     },
     ways: { pause: 'ihinto ang lahat ng transfer', block: 'i-block ang isang partikular na wallet', replace: 'palitan ng bago ang code' },
     good: 'Magandang senyales', risks: 'Mga panganib', unknown: 'Mga bukas na tanong',
-    noGood: 'Walang nakitang maganda na maiuulat ang asul na mata.', noRisks: 'Walang nakitang panganib ang dilaw na mata sa check na ito. Hindi ito patunay na ligtas ang token.',
+    noGood: 'Walang nakitang maganda na maiuulat ang asul na mata.', noRisks: 'Walang nakitang panganib ang dilaw na mata sa check na ito.',
     supply: 'Supply: {supply}. {burned} nito ang nasa karaniwang burn address.', supplyOnly: 'Supply: {supply}.', explorer: 'Buksan sa block explorer', copy: 'Kopyahin ang link ng resulta', copied: 'Nakopya ang link', copyFailed: 'Hindi nakopya. Kopyahin ang link mula sa address bar.', unnamed: 'Token na walang pangalan',
     done: 'Tapos na ang check. Magandang senyales: {good}. Mga panganib: {risks}. Mga bukas na tanong: {unknown}.',
   },

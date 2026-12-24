@@ -22,7 +22,7 @@ export default {
     },
     ways: { pause: 'ustavi vse prenose', block: 'blokira posamezno denarnico', replace: 'dobi novo kodo' },
     good: 'Dobri znaki', risks: 'Tveganja', unknown: 'Odprta vprašanja',
-    noGood: 'Modro oko ni našlo ničesar, kar bi navedlo kot dober znak.', noRisks: 'Jantarno oko pri tem preverjanju ni našlo nobenega tveganja. To ni dokaz, da je žeton varen.',
+    noGood: 'Modro oko ni našlo ničesar, kar bi navedlo kot dober znak.', noRisks: 'Jantarno oko pri tem preverjanju ni našlo nobenega tveganja.',
     supply: 'Skupna ponudba: {supply}. Na standardnem naslovu za sežig: {burned}.', supplyOnly: 'Skupna ponudba: {supply}.', explorer: 'Odpri v raziskovalcu blokov', copy: 'Kopiraj povezavo do rezultata', copied: 'Povezava je kopirana', copyFailed: 'Kopiranje ni uspelo. Kopirajte povezavo iz naslovne vrstice.', unnamed: 'Žeton brez imena',
     done: 'Preverjanje je končano. Dobri znaki: {good}, tveganja: {risks}, odprta vprašanja: {unknown}.',
   },

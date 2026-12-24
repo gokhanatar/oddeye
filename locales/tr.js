@@ -48,7 +48,7 @@ export default {
     risks: 'Riskler',
     unknown: 'Açık sorular',
     noGood: 'Mavi göz bildirecek iyi bir şey bulamadı.',
-    noRisks: "Sarı göz bu kontrolde risk bulamadı. Bu, token'ın güvenli olduğunu kanıtlamaz.",
+    noRisks: "Sarı göz bu kontrolde risk bulamadı.",
     supply: 'Arz: {supply}. Bunun {burned} adedi standart yakım adresinde.',
     supplyOnly: 'Arz: {supply}.',
     explorer: 'Blok gezgininde aç',

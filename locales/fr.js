@@ -48,7 +48,7 @@ export default {
     risks: 'Risques',
     unknown: 'Questions ouvertes',
     noGood: "L'œil bleu n'a rien trouvé de bon à signaler.",
-    noRisks: "L'œil ambre n'a trouvé aucun risque lors de cette vérification. Cela ne prouve pas que le token est sûr.",
+    noRisks: "L'œil ambre n'a trouvé aucun risque lors de cette vérification.",
     supply: "Offre : {supply}. Quantité à l'adresse de burn standard : {burned}.",
     supplyOnly: 'Offre : {supply}.',
     explorer: "Ouvrir dans l'explorateur de blocs",

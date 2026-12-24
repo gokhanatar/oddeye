@@ -48,7 +48,7 @@ export default {
     risks: 'Risker',
     unknown: 'Öppna frågor',
     noGood: 'Det blå ögat hittade inget bra att rapportera.',
-    noRisks: 'Det bärnstensgula ögat hittade ingen risk i den här kontrollen. Det bevisar inte att tokenen är säker.',
+    noRisks: 'Det bärnstensgula ögat hittade ingen risk i den här kontrollen.',
     supply: 'Utbud: {supply}. Av det finns {burned} på den vanliga brännadressen.',
     supplyOnly: 'Utbud: {supply}.',
     explorer: 'Öppna i blockutforskaren',

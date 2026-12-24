@@ -48,7 +48,7 @@ export default {
     risks: '위험',
     unknown: '미확인 항목',
     noGood: '파란 눈이 좋은 신호를 찾지 못했습니다.',
-    noRisks: '호박색 눈이 이번 검사에서 위험을 찾지 못했습니다. 토큰이 안전하다는 증거는 아닙니다.',
+    noRisks: '호박색 눈이 이번 검사에서 위험을 찾지 못했습니다.',
     supply: '공급량 {supply}. 그중 {burned}개가 표준 소각 주소에 있습니다.',
     supplyOnly: '공급량 {supply}.',
     explorer: '블록 탐색기에서 열기',

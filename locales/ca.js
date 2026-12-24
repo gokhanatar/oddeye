@@ -22,7 +22,7 @@ export default {
     },
     ways: { pause: 'aturar totes les transferències', block: 'bloquejar un moneder concret', replace: 'ser substituït per un codi nou' },
     good: 'Senyals bons', risks: 'Riscos', unknown: 'Preguntes obertes',
-    noGood: 'L’ull blau no ha trobat res de bo per destacar.', noRisks: 'L’ull ambre no ha trobat cap risc en aquesta comprovació. Això no demostra que el token sigui segur.',
+    noGood: 'L’ull blau no ha trobat res de bo per destacar.', noRisks: 'L’ull ambre no ha trobat cap risc en aquesta comprovació.',
     supply: 'Oferta total: {supply}. D’aquesta quantitat, {burned} és a l’adreça de crema estàndard.', supplyOnly: 'Oferta total: {supply}.', explorer: 'Obre a l’explorador de blocs', copy: 'Copia l’enllaç d’aquest resultat', copied: 'Enllaç copiat', copyFailed: 'No s’ha pogut copiar. Copia l’enllaç de la barra d’adreces.', unnamed: 'Token sense nom',
     done: 'Comprovació acabada. Senyals bons: {good}. Riscos: {risks}. Preguntes obertes: {unknown}.',
   },

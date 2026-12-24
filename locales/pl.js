@@ -22,7 +22,7 @@ export default {
     },
     ways: { pause: 'wstrzymać wszystkie transfery', block: 'zablokować pojedynczy portfel', replace: 'podmienić swój kod na nowy' },
     good: 'Dobre znaki', risks: 'Zagrożenia', unknown: 'Otwarte pytania',
-    noGood: 'Niebieskie oko nie znalazło nic dobrego.', noRisks: 'Bursztynowe oko nie znalazło tym razem żadnego zagrożenia. To nie dowód, że token jest bezpieczny.',
+    noGood: 'Niebieskie oko nie znalazło nic dobrego.', noRisks: 'Bursztynowe oko nie znalazło tym razem żadnego zagrożenia.',
     supply: 'Podaż: {supply}. Na standardowym adresie spalania: {burned}.', supplyOnly: 'Podaż: {supply}.', explorer: 'Otwórz w eksploratorze bloków', copy: 'Kopiuj link do tego wyniku', copied: 'Link skopiowany', copyFailed: 'Nie udało się skopiować. Skopiuj link z paska adresu.', unnamed: 'Token bez nazwy',
     done: 'Sprawdzanie zakończone. Dobre znaki: {good}, zagrożenia: {risks}, otwarte pytania: {unknown}.',
   },

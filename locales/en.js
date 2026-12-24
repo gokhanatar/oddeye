@@ -22,7 +22,7 @@ export default {
     },
     ways: { pause: 'pause all transfers', block: 'block a single wallet', replace: 'be replaced with new code' },
     good: 'Good signs', risks: 'Risks', unknown: 'Open questions',
-    noGood: 'The blue eye found nothing good to report.', noRisks: 'The amber eye found no risk in this check. That is not proof that the token is safe.',
+    noGood: 'The blue eye found nothing good to report.', noRisks: 'The amber eye found no risk in this check.',
     supply: 'Supply {supply}. {burned} of it is at the standard burn address.', supplyOnly: 'Supply {supply}.', explorer: 'Open in block explorer', copy: 'Copy link to this result', copied: 'Link copied', copyFailed: 'Copy failed. Copy the link from the address bar.', unnamed: 'Unnamed token',
     done: 'Check finished. {good} good signs, {risks} risks, {unknown} open questions.',
   },

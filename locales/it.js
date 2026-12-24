@@ -48,7 +48,7 @@ export default {
     risks: 'Rischi',
     unknown: 'Domande aperte',
     noGood: "L'occhio blu non ha trovato segnali positivi.",
-    noRisks: "L'occhio ambra non ha trovato rischi in questo controllo. Non è una prova che il token sia sicuro.",
+    noRisks: "L'occhio ambra non ha trovato rischi in questo controllo.",
     supply: "Supply: {supply}. Quantità all'indirizzo di burn standard: {burned}.",
     supplyOnly: 'Supply: {supply}.',
     explorer: 'Apri nel block explorer',

@@ -22,7 +22,7 @@ export default {
     },
     ways: { pause: 'apturēt visus pārskaitījumus', block: 'bloķēt atsevišķu maku', replace: 'tikt aizstāts ar jaunu kodu' },
     good: 'Labas pazīmes', risks: 'Riski', unknown: 'Atklātie jautājumi',
-    noGood: 'Zilā acs neatrada neko labu, par ko ziņot.', noRisks: 'Šajā pārbaudē dzintara acs risku neatrada. Tas vēl nepierāda, ka žetons ir drošs.',
+    noGood: 'Zilā acs neatrada neko labu, par ko ziņot.', noRisks: 'Šajā pārbaudē dzintara acs risku neatrada.',
     supply: 'Kopējais daudzums: {supply}. No tā standarta dedzināšanas adresē atrodas: {burned}.', supplyOnly: 'Kopējais daudzums: {supply}.', explorer: 'Atvērt bloku pārlūkā', copy: 'Kopēt saiti uz rezultātu', copied: 'Saite nokopēta', copyFailed: 'Nokopēt neizdevās. Nokopējiet saiti no adreses joslas.', unnamed: 'Žetons bez nosaukuma',
     done: 'Pārbaude pabeigta. Labas pazīmes: {good}, riski: {risks}, atklātie jautājumi: {unknown}.',
   },

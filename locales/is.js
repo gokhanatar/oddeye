@@ -22,7 +22,7 @@ export default {
     },
     ways: { pause: 'stöðva allar millifærslur', block: 'loka á stakt veski', replace: 'skipta um kóða' },
     good: 'Góð merki', risks: 'Áhætta', unknown: 'Opnar spurningar',
-    noGood: 'Bláa augað fann engin góð merki.', noRisks: 'Rafgula augað fann enga áhættu í þessari athugun. Það sannar ekki að tókinn sé öruggur.',
+    noGood: 'Bláa augað fann engin góð merki.', noRisks: 'Rafgula augað fann enga áhættu í þessari athugun.',
     supply: 'Framboð: {supply}. Þar af á hefðbundna brennsluvistfanginu: {burned}.', supplyOnly: 'Framboð: {supply}.', explorer: 'Opna í keðjuvafra', copy: 'Afrita hlekk á niðurstöðuna', copied: 'Hlekkur afritaður', copyFailed: 'Ekki tókst að afrita. Afritaðu hlekkinn úr veffangastikunni.', unnamed: 'Nafnlaus tóki',
     done: 'Athugun lokið. Góð merki: {good}. Áhættuþættir: {risks}. Opnar spurningar: {unknown}.',
   },

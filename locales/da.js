@@ -48,7 +48,7 @@ export default {
     risks: 'Risici',
     unknown: 'Åbne spørgsmål',
     noGood: 'Det blå øje fandt ingen gode tegn.',
-    noRisks: 'Det ravgule øje fandt ingen risiko i dette tjek. Det er ikke et bevis på, at tokenen er sikker.',
+    noRisks: 'Det ravgule øje fandt ingen risiko i dette tjek.',
     supply: 'Udbud: {supply}. Heraf ligger {burned} på den almindelige burn-adresse.',
     supplyOnly: 'Udbud: {supply}.',
     explorer: 'Åbn i block explorer',

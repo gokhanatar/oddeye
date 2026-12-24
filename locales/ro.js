@@ -22,7 +22,7 @@ export default {
     },
     ways: { pause: 'opri toate transferurile', block: 'bloca un anumit portofel', replace: 'fi înlocuit cu un cod nou' },
     good: 'Semne bune', risks: 'Riscuri', unknown: 'Întrebări deschise',
-    noGood: 'Ochiul albastru nu a găsit nimic bun de semnalat.', noRisks: 'Ochiul chihlimbariu nu a găsit niciun risc la această verificare. Asta nu dovedește că tokenul este sigur.',
+    noGood: 'Ochiul albastru nu a găsit nimic bun de semnalat.', noRisks: 'Ochiul chihlimbariu nu a găsit niciun risc la această verificare.',
     supply: 'Ofertă totală: {supply}. Din ea, {burned} se află la adresa standard de ardere.', supplyOnly: 'Ofertă totală: {supply}.', explorer: 'Deschide în block explorer', copy: 'Copiază linkul acestui rezultat', copied: 'Link copiat', copyFailed: 'Nu s-a putut copia. Copiază linkul din bara de adrese.', unnamed: 'Token fără nume',
     done: 'Verificare încheiată. Semne bune: {good}. Riscuri: {risks}. Întrebări deschise: {unknown}.',
   },

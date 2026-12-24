@@ -48,7 +48,7 @@ export default {
     risks: 'Riscos',
     unknown: 'Perguntas em aberto',
     noGood: 'O olho azul não encontrou nada de bom para relatar.',
-    noRisks: 'O olho âmbar não encontrou riscos nesta verificação. Isso não prova que o token é seguro.',
+    noRisks: 'O olho âmbar não encontrou riscos nesta verificação.',
     supply: 'Oferta: {supply}. No endereço de queima padrão: {burned}.',
     supplyOnly: 'Oferta: {supply}.',
     explorer: 'Abrir no explorador de blocos',

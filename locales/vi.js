@@ -22,7 +22,7 @@ export default {
     },
     ways: { pause: 'tạm dừng mọi lệnh chuyển', block: 'chặn riêng một ví', replace: 'bị thay bằng mã mới' },
     good: 'Dấu hiệu tốt', risks: 'Rủi ro', unknown: 'Điều chưa rõ',
-    noGood: 'Mắt xanh không thấy điểm tốt nào để báo.', noRisks: 'Mắt hổ phách không thấy rủi ro nào trong lần kiểm tra này. Điều đó chưa chứng minh token an toàn.',
+    noGood: 'Mắt xanh không thấy điểm tốt nào để báo.', noRisks: 'Mắt hổ phách không thấy rủi ro nào trong lần kiểm tra này.',
     supply: 'Tổng cung {supply}. Trong đó {burned} đang nằm ở địa chỉ đốt tiêu chuẩn.', supplyOnly: 'Tổng cung {supply}.', explorer: 'Mở trong trình khám phá khối', copy: 'Sao chép liên kết kết quả', copied: 'Đã sao chép liên kết', copyFailed: 'Sao chép không được. Hãy sao chép liên kết từ thanh địa chỉ.', unnamed: 'Token không tên',
     done: 'Đã kiểm tra xong. Dấu hiệu tốt: {good}. Rủi ro: {risks}. Điều chưa rõ: {unknown}.',
   },

@@ -22,7 +22,7 @@ export default {
     },
     ways: { pause: 'menghentikan semua pindahan', block: 'menyekat dompet tertentu', replace: 'digantikan dengan kod baharu' },
     good: 'Petanda baik', risks: 'Risiko', unknown: 'Soalan terbuka',
-    noGood: 'Mata biru tidak menemui apa-apa yang baik untuk dilaporkan.', noRisks: 'Mata kuning tidak menemui risiko dalam semakan ini. Itu bukan bukti bahawa token ini selamat.',
+    noGood: 'Mata biru tidak menemui apa-apa yang baik untuk dilaporkan.', noRisks: 'Mata kuning tidak menemui risiko dalam semakan ini.',
     supply: 'Bekalan {supply}. Sebanyak {burned} daripadanya berada di alamat pembakaran standard.', supplyOnly: 'Bekalan {supply}.', explorer: 'Buka di penjelajah blok', copy: 'Salin pautan keputusan ini', copied: 'Pautan disalin', copyFailed: 'Gagal disalin. Salin pautan daripada bar alamat.', unnamed: 'Token tanpa nama',
     done: 'Semakan selesai. Petanda baik: {good}. Risiko: {risks}. Soalan terbuka: {unknown}.',
   },

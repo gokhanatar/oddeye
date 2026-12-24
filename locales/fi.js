@@ -48,7 +48,7 @@ export default {
     risks: 'Riskit',
     unknown: 'Avoimet kysymykset',
     noGood: 'Sininen silmä ei löytänyt hyviä merkkejä.',
-    noRisks: 'Meripihkasilmä ei löytänyt tässä tarkistuksessa riskejä. Se ei todista, että token on turvallinen.',
+    noRisks: 'Meripihkasilmä ei löytänyt tässä tarkistuksessa riskejä.',
     supply: 'Tarjonta: {supply}. Siitä {burned} on tavallisessa poltto-osoitteessa.',
     supplyOnly: 'Tarjonta: {supply}.',
     explorer: 'Avaa lohkoselaimessa',
