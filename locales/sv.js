@@ -167,6 +167,12 @@ export default {
     best: 'Rekord {n} m',
     newBest: 'Nytt rekord',
     none: 'Inget mynt den här gången', total: 'Totalt: {n}', kept: 'Sparat i den här webbläsaren.', lost: 'Den här webbläsaren sparar inte dina mynt.',
+    code: {
+      title: 'Återställningskod', copy: 'Kopiera koden', copied: 'Koden är kopierad', label: 'Har du en kod?', use: 'Hämta tillbaka mitt spel', done: 'Ditt spel är tillbaka. Mynt: {n}',
+      body: 'Koden flyttar dina mynt, din nivå och ditt album till en annan telefon eller webbläsare. Spara den på ett säkert ställe och visa den inte för någon. Kopiera den igen efter nya kast.',
+      wrong: 'Koden har ett fel eller är inte hel. Kopiera hela och försök igen.',
+      swap: 'Den här webbläsaren samlar priser med en annan kod. Kopiera den koden först och tryck sedan på knappen igen.',
+    },
     fever: 'Båda ögonen öppna!',
     passed: 'Du har nått nivå {n}.',
     short: '{n} m kvar till målet.',

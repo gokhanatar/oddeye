@@ -115,6 +115,12 @@ export default {
     label: 'Joc. Reglează aruncarea cu tastele săgeată și aruncă cu tasta Space.',
     pull: 'Trage pisica înapoi, apoi dă-i drumul',
     level: 'Nivel {n}', power: 'Forță {n}%', goal: 'Țintă {n} m', metres: '{n} m', best: 'Record {n} m', newBest: 'Record nou', none: 'Nicio monedă de data asta', total: 'În total: {n}', kept: 'Salvat în acest browser.', lost: 'Acest browser nu îți salvează monedele.',
+    code: {
+      title: 'Cod de recuperare', copy: 'Copiază codul', copied: 'Cod copiat', label: 'Ai un cod?', use: 'Recuperează jocul meu', done: 'Jocul tău a revenit. Monede: {n}',
+      body: 'Acest cod îți mută monedele, nivelul și albumul pe alt telefon sau în alt browser. Păstrează-l într-un loc sigur și nu-l arăta nimănui. Copiază-l din nou după aruncări noi.',
+      wrong: 'Acest cod are o greșeală sau este incomplet. Copiază-l în întregime și încearcă din nou.',
+      swap: 'Acest browser adună premii cu alt cod. Copiază mai întâi acel cod, apoi apasă din nou butonul.',
+    },
     fever: 'Ambii ochi deschiși!',
     passed: 'Ai ajuns la nivelul {n}.', short: 'Distanța rămasă până la țintă: {n} m.', again: 'Aruncă din nou', next: 'Nivelul următor',
     hook: 'Moneda era momeală într-un cârlig.', dog: 'Câinele de pază a trimis pisica acasă.', storm: 'Norul de furtună a udat pisica.', bees: 'Albinele nu voiau musafiri.',

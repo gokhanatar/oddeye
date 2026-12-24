@@ -115,6 +115,12 @@ export default {
     label: 'Game. Atur lemparan dengan tombol panah, lalu lempar dengan tombol Spasi.',
     pull: 'Tarik kucingnya ke belakang, lalu lepaskan',
     level: 'Level {n}', power: 'Tenaga {n}%', goal: 'Target {n} m', metres: '{n} m', best: 'Rekor {n} m', newBest: 'Rekor baru', none: 'Kali ini tidak ada koin', total: 'Jumlah total: {n}', kept: 'Tersimpan di browser ini.', lost: 'Browser ini tidak menyimpan koinmu.',
+    code: {
+      title: 'Kode pemulihan', copy: 'Salin kode', copied: 'Kode disalin', label: 'Punya kode?', use: 'Kembalikan gameku', done: 'Game-mu sudah kembali. Koin: {n}',
+      body: 'Kode ini memindahkan koin, level, dan albummu ke ponsel atau browser lain. Simpan di tempat aman dan jangan tunjukkan kepada siapa pun. Salin lagi setelah lemparan baru.',
+      wrong: 'Kode ini salah atau tidak lengkap. Salin semuanya lalu coba lagi.',
+      swap: 'Browser ini mengumpulkan hadiah dengan kode lain. Salin kode itu dulu, lalu tekan tombolnya lagi.',
+    },
     fever: 'Kedua mata terbuka!',
     passed: 'Anda mencapai level {n}.', short: 'Kurang {n} m dari target.', again: 'Lempar lagi', next: 'Level berikutnya',
     hook: 'Koin itu ternyata umpan di kail.', dog: 'Anjing penjaga memulangkan si kucing.', storm: 'Awan badai membuat si kucing basah kuyup.', bees: 'Para lebah tidak mau kedatangan tamu.',

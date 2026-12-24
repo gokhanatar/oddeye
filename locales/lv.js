@@ -115,6 +115,12 @@ export default {
     label: 'Spēle. Metienu iestatiet ar bulttaustiņiem un metiet ar atstarpes taustiņu.',
     pull: 'Atvelciet kaķi un palaidiet',
     level: 'Līmenis {n}', power: 'Spēks {n} %', goal: 'Mērķis {n} m', metres: '{n} m', best: 'Rekords {n} m', newBest: 'Jauns rekords', none: 'Šoreiz nevienas monētas', total: 'Kopā: {n}', kept: 'Saglabāts šajā pārlūkā.', lost: 'Šis pārlūks nesaglabā tavas monētas.',
+    code: {
+      title: 'Atkopšanas kods', copy: 'Kopēt kodu', copied: 'Kods nokopēts', label: 'Vai tev ir kods?', use: 'Atgūt manu spēli', done: 'Tava spēle ir atgūta. Monētas: {n}',
+      body: 'Šis kods pārnes tavas monētas, līmeni un albumu uz citu tālruni vai pārlūku. Glabā to drošā vietā un nevienam nerādi. Pēc jauniem metieniem nokopē to vēlreiz.',
+      wrong: 'Šajā kodā ir kļūda vai kaut kā trūkst. Nokopē to visu un mēģini vēlreiz.',
+      swap: 'Šis pārlūks krāj balvas ar citu kodu. Vispirms nokopē to kodu, tad vēlreiz nospied pogu.',
+    },
     fever: 'Abas acis vaļā!',
     passed: 'Jūs sasniedzāt līmeni: {n}.', short: 'Līdz mērķim pietrūka {n} m.', again: 'Mest vēlreiz', next: 'Nākamais līmenis',
     hook: 'Monēta bija ēsma uz āķa.', dog: 'Sargsuns aiztrieca kaķi mājās.', storm: 'Negaisa mākonis kaķi samērcēja.', bees: 'Bites ciemiņus negaidīja.',

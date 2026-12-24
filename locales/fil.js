@@ -115,6 +115,12 @@ export default {
     label: 'Laro. Itakda ang hagis gamit ang mga arrow key at ihagis gamit ang Space.',
     pull: 'Hilahin pabalik ang pusa, saka bitawan',
     level: 'Level {n}', power: 'Lakas {n}%', goal: 'Target {n} m', metres: '{n} m', best: 'Rekord {n} m', newBest: 'Bagong rekord', none: 'Walang coin ngayon', total: 'Kabuuan: {n}', kept: 'Naka-save sa browser na ito.', lost: 'Hindi sine-save ng browser na ito ang coins mo.',
+    code: {
+      title: 'Recovery code mo', copy: 'Kopyahin ang code', copied: 'Nakopya ang code', label: 'May code ka ba?', use: 'Ibalik ang laro ko', done: 'Bumalik na ang laro mo. Coins: {n}',
+      body: 'Dinadala ng code na ito ang coins, level at album mo sa ibang phone o browser. Itago ito sa ligtas na lugar at huwag ipakita kaninuman. Kopyahin ulit pagkatapos ng mga bagong hagis.',
+      wrong: 'May mali o kulang ang code na ito. Kopyahin nang buo at subukan ulit.',
+      swap: 'Ibang code ang gamit ng browser na ito sa pag-ipon ng premyo. Kopyahin muna ang code na iyon, saka pindutin ulit ang button.',
+    },
     fever: 'Dilat ang dalawang mata!',
     passed: 'Naabot mo ang level {n}.', short: 'Kulang ng {n} m sa target.', again: 'Ihagis ulit', next: 'Susunod na level',
     hook: 'Pain pala sa kawit ang coin.', dog: 'Pinauwi ng asong bantay ang pusa.', storm: 'Basang-basa ang pusa dahil sa ulap ng bagyo.', bees: 'Ayaw ng mga bubuyog ng bisita.',

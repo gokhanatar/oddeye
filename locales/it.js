@@ -167,6 +167,12 @@ export default {
     best: 'Record {n} m',
     newBest: 'Nuovo record',
     none: 'Nessuna moneta questa volta', total: 'Totale: {n}', kept: 'Salvato in questo browser.', lost: 'Questo browser non salva le tue monete.',
+    code: {
+      title: 'Codice di recupero', copy: 'Copia il codice', copied: 'Codice copiato', label: 'Hai un codice?', use: 'Recupera la mia partita', done: 'La tua partita è tornata. Monete: {n}',
+      body: 'Questo codice porta le tue monete, il livello e l\'album su un altro telefono o browser. Conservalo in un posto sicuro e non mostrarlo a nessuno. Copialo di nuovo dopo altri lanci.',
+      wrong: 'Questo codice contiene un errore o è incompleto. Copialo per intero e riprova.',
+      swap: 'Questo browser raccoglie premi con un altro codice. Copia prima quel codice, poi premi di nuovo il pulsante.',
+    },
     fever: 'Occhi aperti, tutti e due!',
     passed: 'Hai raggiunto il livello {n}.',
     short: "Distanza mancante all'obiettivo: {n} m.",

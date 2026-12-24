@@ -115,6 +115,12 @@ export default {
     label: 'Žaidimas. Metimą nustatykite rodyklių klavišais, meskite tarpo klavišu.',
     pull: 'Atitraukite katiną ir paleiskite',
     level: 'Lygis {n}', power: 'Jėga {n} %', goal: 'Tikslas {n} m', metres: '{n} m', best: 'Rekordas {n} m', newBest: 'Naujas rekordas', none: 'Šįkart monetų nėra', total: 'Iš viso: {n}', kept: 'Išsaugota šioje naršyklėje.', lost: 'Ši naršyklė neišsaugo tavo monetų.',
+    code: {
+      title: 'Atkūrimo kodas', copy: 'Kopijuoti kodą', copied: 'Kodas nukopijuotas', label: 'Turi kodą?', use: 'Grąžinti mano žaidimą', done: 'Tavo žaidimas grįžo. Monetos: {n}',
+      body: 'Šis kodas perkelia tavo monetas, lygį ir albumą į kitą telefoną ar naršyklę. Laikyk jį saugioje vietoje ir niekam nerodyk. Po naujų metimų nukopijuok jį dar kartą.',
+      wrong: 'Šiame kode yra klaida arba trūksta dalies. Nukopijuok jį visą ir bandyk dar kartą.',
+      swap: 'Ši naršyklė kaupia prizus su kitu kodu. Pirmiausia nukopijuok tą kodą, tada dar kartą paspausk mygtuką.',
+    },
     fever: 'Abi akys atmerktos!',
     passed: 'Pasiekėte lygį: {n}.', short: 'Iki tikslo pritrūko {n} m.', again: 'Mesti dar kartą', next: 'Kitas lygis',
     hook: 'Moneta buvo masalas ant kabliuko.', dog: 'Sarginis šuo parvijo katiną namo.', storm: 'Audros debesis sušlapino katiną.', bees: 'Bitės svečių nelaukė.',

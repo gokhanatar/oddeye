@@ -115,6 +115,12 @@ export default {
     label: 'Hra. Hod nastavíte šípkami a hodíte medzerníkom.',
     pull: 'Potiahnite mačku dozadu a pustite',
     level: 'Úroveň {n}', power: 'Sila {n} %', goal: 'Cieľ {n} m', metres: '{n} m', best: 'Rekord {n} m', newBest: 'Nový rekord', none: 'Tentoraz žiadna minca', total: 'Spolu: {n}', kept: 'Uložené v tomto prehliadači.', lost: 'Tento prehliadač tvoje mince neukladá.',
+    code: {
+      title: 'Kód na obnovenie', copy: 'Skopírovať kód', copied: 'Kód skopírovaný', label: 'Máš kód?', use: 'Obnoviť moju hru', done: 'Tvoja hra je späť. Mince: {n}',
+      body: 'Tento kód prenesie tvoje mince, úroveň a album do iného telefónu alebo prehliadača. Ulož si ho na bezpečné miesto a nikomu ho neukazuj. Po nových hodoch ho skopíruj znova.',
+      wrong: 'V kóde je chyba alebo nie je celý. Skopíruj ho celý a skús to znova.',
+      swap: 'Tento prehliadač zbiera odmeny s iným kódom. Najprv skopíruj ten kód, potom stlač tlačidlo znova.',
+    },
     fever: 'Obe oči dokorán!',
     passed: 'Dosiahli ste úroveň {n}.', short: 'Do cieľa chýbalo {n} m.', again: 'Hodiť znova', next: 'Ďalšia úroveň',
     hook: 'Minca bola návnada na háčiku.', dog: 'Strážny pes poslal mačku domov.', storm: 'Búrkový mrak mačku poriadne zmáčal.', bees: 'Včely o návštevu nestáli.',

@@ -167,6 +167,12 @@ export default {
     best: 'Rekord {n} m',
     newBest: 'Neuer Rekord',
     none: 'Diesmal keine Münze', total: 'Gesamt: {n}', kept: 'In diesem Browser gespeichert.', lost: 'Dieser Browser speichert deine Münzen nicht.',
+    code: {
+      title: 'Wiederherstellungscode', copy: 'Code kopieren', copied: 'Code kopiert', label: 'Hast du einen Code?', use: 'Mein Spiel zurückholen', done: 'Dein Spiel ist wieder da. Münzen: {n}',
+      body: 'Dieser Code bringt deine Münzen, dein Level und dein Album auf ein anderes Handy oder in einen anderen Browser. Bewahre ihn sicher auf und zeige ihn niemandem. Kopiere ihn nach neuen Würfen noch einmal.',
+      wrong: 'Dieser Code ist falsch oder nicht vollständig. Kopiere ihn ganz und versuche es noch einmal.',
+      swap: 'Dieser Browser sammelt Preise mit einem anderen Code. Kopiere zuerst jenen Code und drücke dann noch einmal auf den Knopf.',
+    },
     fever: 'Beide Augen offen!',
     passed: 'Du hast Level {n} erreicht.',
     short: 'Abstand zum Ziel: {n} m.',

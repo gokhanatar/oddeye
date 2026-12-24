@@ -115,6 +115,12 @@ export default {
     label: 'Game. Set the throw with the arrow keys and throw with Space.',
     pull: 'Pull the cat back, then let go',
     level: 'Level {n}', power: 'Power {n}%', goal: 'Goal {n} m', metres: '{n} m', best: 'Best {n} m', newBest: 'New best', none: 'No coin this time', total: 'Total: {n}', kept: 'Saved in this browser.', lost: 'This browser does not save your coins.',
+    code: {
+      title: 'Recovery code', copy: 'Copy the code', copied: 'Code copied', label: 'Do you have a code?', use: 'Bring back my game', done: 'Your game is back. Coins: {n}',
+      body: 'This code carries your coins, level and album to another phone or browser. Keep it in a safe place and show it to nobody. Copy it again after new throws.',
+      wrong: 'This code has a mistake or a part is missing. Copy all of it and try again.',
+      swap: 'This browser collects prizes with a different code. Copy that code first, then press the button again.',
+    },
     fever: 'Both eyes open!',
     passed: 'You reached level {n}.', short: '{n} m short of the goal.', again: 'Throw again', next: 'Next level',
     hook: 'The coin was bait on a hook.', dog: 'The guard dog sent the cat home.', storm: 'The storm cloud got the cat wet.', bees: 'The bees did not want a visitor.',

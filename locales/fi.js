@@ -167,6 +167,12 @@ export default {
     best: 'Paras {n} m',
     newBest: 'Uusi ennätys',
     none: 'Ei kolikkoa tällä kertaa', total: 'Yhteensä: {n}', kept: 'Tallennettu tähän selaimeen.', lost: 'Tämä selain ei tallenna kolikoitasi.',
+    code: {
+      title: 'Palautuskoodi', copy: 'Kopioi koodi', copied: 'Koodi kopioitu', label: 'Onko sinulla koodi?', use: 'Palauta pelini', done: 'Pelisi on palautettu. Kolikot: {n}',
+      body: 'Tämä koodi siirtää kolikkosi, tasosi ja albumisi toiseen puhelimeen tai selaimeen. Säilytä se turvallisessa paikassa äläkä näytä sitä kenellekään. Kopioi se uudelleen uusien heittojen jälkeen.',
+      wrong: 'Koodissa on virhe tai osa puuttuu. Kopioi se kokonaan ja yritä uudelleen.',
+      swap: 'Tämä selain kerää palkintoja toisella koodilla. Kopioi ensin se koodi ja paina sitten painiketta uudelleen.',
+    },
     fever: 'Molemmat silmät auki!',
     passed: 'Pääsit tasolle {n}.',
     short: 'Tavoitteeseen jäi {n} m.',

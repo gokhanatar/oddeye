@@ -167,6 +167,12 @@ export default {
     best: 'Rekord {n} m',
     newBest: 'Ny rekord',
     none: 'Ingen mynt denne gangen', total: 'Totalt: {n}', kept: 'Lagret i denne nettleseren.', lost: 'Denne nettleseren lagrer ikke myntene dine.',
+    code: {
+      title: 'Gjenopprettingskode', copy: 'Kopier koden', copied: 'Koden er kopiert', label: 'Har du en kode?', use: 'Hent tilbake spillet mitt', done: 'Spillet ditt er tilbake. Mynter: {n}',
+      body: 'Denne koden flytter myntene, nivået og albumet ditt til en annen telefon eller nettleser. Oppbevar den på et trygt sted, og ikke vis den til noen. Kopier den på nytt etter nye kast.',
+      wrong: 'Koden har en feil eller mangler en del. Kopier hele og prøv igjen.',
+      swap: 'Denne nettleseren samler premier med en annen kode. Kopier den koden først, og trykk så på knappen igjen.',
+    },
     fever: 'Begge øynene åpne!',
     passed: 'Du har nådd nivå {n}.',
     short: '{n} m igjen til målet.',

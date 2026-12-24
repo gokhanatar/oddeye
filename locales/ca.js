@@ -115,6 +115,12 @@ export default {
     label: 'Joc. Ajusta el llançament amb les fletxes i llança amb la barra espaiadora.',
     pull: 'Estira el gat enrere i deixa’l anar',
     level: 'Nivell {n}', power: 'Força {n}%', goal: 'Meta {n} m', metres: '{n} m', best: 'Rècord {n} m', newBest: 'Nou rècord', none: 'Aquest cop, cap moneda', total: 'En total: {n}', kept: 'Desat en aquest navegador.', lost: 'Aquest navegador no desa les teves monedes.',
+    code: {
+      title: 'Codi de recuperació', copy: 'Copia el codi', copied: 'Codi copiat', label: 'Tens un codi?', use: 'Recupera la meva partida', done: 'Has recuperat la partida. Monedes: {n}',
+      body: 'Aquest codi porta les teves monedes, el nivell i l’àlbum a un altre mòbil o navegador. Desa’l en un lloc segur i no l’ensenyis a ningú. Torna’l a copiar després de nous llançaments.',
+      wrong: 'Aquest codi té un error o està incomplet. Copia’l sencer i torna-ho a provar.',
+      swap: 'Aquest navegador acumula premis amb un altre codi. Copia primer aquell codi i després torna a prémer el botó.',
+    },
     fever: 'Els dos ulls oberts!',
     passed: 'Has arribat al nivell {n}.', short: 'Distància que faltava fins a la meta: {n} m.', again: 'Torna a llançar', next: 'Nivell següent',
     hook: 'La moneda era l’esquer d’un ham.', dog: 'El gos guardià ha enviat el gat cap a casa.', storm: 'El núvol de tempesta ha deixat el gat ben xop.', bees: 'Les abelles no volien visites.',

@@ -115,6 +115,12 @@ export default {
     label: 'Leikur. Stilltu kastið með örvalyklunum og kastaðu með bilslánni.',
     pull: 'Togaðu köttinn aftur á bak og slepptu',
     level: 'Borð {n}', power: 'Kraftur {n}%', goal: 'Mark {n} m', metres: '{n} m', best: 'Met {n} m', newBest: 'Nýtt met', none: 'Engin mynt í þetta sinn', total: 'Samtals: {n}', kept: 'Vistað í þessum vafra.', lost: 'Þessi vafri vistar ekki myntirnar þínar.',
+    code: {
+      title: 'Endurheimtarkóði', copy: 'Afrita kóðann', copied: 'Kóði afritaður', label: 'Ertu með kóða?', use: 'Sækja leikinn minn aftur', done: 'Leikurinn þinn er kominn aftur. Myntir: {n}',
+      body: 'Þessi kóði flytur myntirnar þínar, stigið og albúmið í annan síma eða vafra. Geymdu hann á öruggum stað og sýndu hann engum. Afritaðu hann aftur eftir ný köst.',
+      wrong: 'Villa er í kóðanum eða hluta vantar. Afritaðu hann allan og reyndu aftur.',
+      swap: 'Þessi vafri safnar vinningum með öðrum kóða. Afritaðu þann kóða fyrst og ýttu svo aftur á hnappinn.',
+    },
     fever: 'Bæði augun opin!',
     passed: 'Þú komst á borð {n}.', short: 'Það vantaði {n} m upp á markið.', again: 'Kasta aftur', next: 'Næsta borð',
     hook: 'Myntin var beita á öngli.', dog: 'Varðhundurinn sendi köttinn heim.', storm: 'Óveðursskýið gerði köttinn blautan.', bees: 'Býflugurnar vildu enga gesti.',

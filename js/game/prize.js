@@ -8,6 +8,14 @@ let key = null;
 try { key = localStorage.getItem(KEY); } catch { /* play without a prize */ }
 let state = null; // what the server says: coins, level, left, days, need
 export const prizeState = () => state;
+export const prizeKey = () => (/^[0-9a-f]{64}$/.test(key ?? '') ? key : null);
+/** Takes the player from a recovery code. The server counts the coins, so they are all there again. */
+export function usePrizeKey(next) {
+  if (next === key) return;
+  key = next;
+  state = null;
+  try { localStorage.setItem(KEY, key); } catch { /* works until the page closes */ }
+}
 export const canWin = () => state !== null && state.checked && state.left > 0;
 
 async function ask(path, body) {

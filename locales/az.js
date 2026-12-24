@@ -115,6 +115,12 @@ export default {
     label: 'Oyun. Atışı ox düymələri ilə tənzimləyin və boşluq düyməsi ilə atın.',
     pull: 'Pişiyi geri çəkib buraxın',
     level: 'Səviyyə {n}', power: 'Güc {n}%', goal: 'Hədəf {n} m', metres: '{n} m', best: 'Rekord {n} m', newBest: 'Yeni rekord', none: 'Bu dəfə sikkə yoxdur', total: 'Cəmi: {n}', kept: 'Bu brauzerdə saxlanılıb.', lost: 'Bu brauzer sikkələrini saxlamır.',
+    code: {
+      title: 'Bərpa kodu', copy: 'Kodu kopyala', copied: 'Kod kopyalandı', label: 'Kodun var?', use: 'Oyunumu geri qaytar', done: 'Oyunun geri qayıtdı. Sikkələr: {n}',
+      body: 'Bu kod sikkələrini, səviyyəni və albomunu başqa telefona və ya brauzerə köçürür. Onu etibarlı yerdə saxla və heç kimə göstərmə. Yeni atışlardan sonra kodu yenidən kopyala.',
+      wrong: 'Bu kod səhvdir və ya tam deyil. Hamısını kopyala və yenidən cəhd et.',
+      swap: 'Bu brauzer mükafatı başqa kodla toplayır. Əvvəlcə o kodu kopyala, sonra düyməni yenidən bas.',
+    },
     fever: 'Hər iki göz açıqdır!',
     passed: 'Çatdığınız səviyyə: {n}.', short: 'Hədəfə {n} m çatmadı.', again: 'Yenidən at', next: 'Növbəti səviyyə',
     hook: 'Sikkə qarmağa taxılmış yem imiş.', dog: 'Keşikçi it pişiyi evə qaytardı.', storm: 'Tufan buludu pişiyi islatdı.', bees: 'Arılar qonaq istəmirdi.',

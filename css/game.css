@@ -52,11 +52,11 @@
 .end-purse circle { fill: #b9cad6; }
 .end-purse path { fill: #fff; }
 .end-purse b { font-size: 1.0625rem; line-height: 1.25; overflow-wrap: break-word; }
-.end-purse span { font-weight: 700; font-size: 1.125rem; font-variant-numeric: tabular-nums; }
+.end-purse > span { font-weight: 700; font-size: 1.125rem; font-variant-numeric: tabular-nums; }
 .end-purse small { grid-column: 1 / -1; margin-top: 0.25rem; padding-inline-start: 0.3rem; font-size: 0.875rem; line-height: 1.35; color: var(--ink-soft); }
 .end-purse.is-won { grid-template-columns: auto auto minmax(0, 1fr); background: var(--amber-wash); }
 .end-purse.is-won svg { grid-row: auto; }
-.end-purse.is-won span { max-width: 9rem; justify-self: end; text-align: end; }
+.end-purse.is-won > span { max-width: 9rem; justify-self: end; text-align: end; }
 .end-purse.is-won circle { fill: var(--amber); }
 .end-purse.is-won path { fill: var(--ink); }
 .end-purse.is-won b { font: 400 2.2rem/1 var(--display); }
@@ -160,3 +160,14 @@
 #prize-state li { font-weight: 700; }
 #claim { display: grid; gap: 0.35rem; margin-top: 1rem; }
 #claim input { min-width: 0; padding: 0.75rem 0.9rem; border: 2px solid var(--line); border-radius: 0.5rem 1.2rem; font: inherit; }
+.end-purse .link { min-height: 0; padding: 0.3rem 0; background: none; color: var(--blue-ink); font: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 0.2em; white-space: normal; text-align: start; }
+#rescue h2 { margin-top: 1.75rem; scroll-margin-top: 5.5rem; }
+.code { margin-top: 0.8rem; padding: 0.8rem 1rem; border-radius: 0.5rem 1.5rem; background: var(--blue-wash); font: 700 1.0625rem/1.6 ui-monospace, Menlo, Consolas, monospace; overflow-wrap: anywhere; user-select: all; -webkit-user-select: all; }
+#rescue button { margin-top: 0.7rem; }
+.code-note { scroll-margin-bottom: 1.5rem; margin-top: 0.5rem; font-weight: 700; }
+.code-note:empty { display: none; }
+.code-note.is-bad { color: #a3241d; }
+#restore { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: start; gap: 0.35rem; margin-top: 1.4rem; }
+#restore label { font-weight: 700; }
+#restore input { width: 100%; min-width: 0; padding: 0.75rem 0.9rem; border: 2px solid var(--line); border-radius: 0.5rem 1.2rem; font: inherit; }
+#restore input[aria-invalid] { border-color: #a3241d; }
