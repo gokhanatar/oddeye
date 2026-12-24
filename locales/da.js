@@ -113,7 +113,7 @@ export default {
     lockUnknown: 'Dette tjek fortæller ikke, om likviditeten er låst. Bed teamet om transaktionen, der viser låsningen.',
   },
   eyes: {
-    goodTitle: 'Det blå øje spørger',
+    goodTitle: 'Det blå øje leder efter gode tegn',
     good: [
       'Går et testsalg igennem?',
       'Er handelsafgiften lav?',
@@ -121,7 +121,7 @@ export default {
       'Er den blevet handlet i mere end et par dage?',
       'Har ejeren opgivet kontrollen?',
     ],
-    riskTitle: 'Det ravgule øje spørger',
+    riskTitle: 'Det ravgule øje leder efter farer',
     risk: [
       'Kan nogen lave flere coins?',
       'Kan nogen stoppe al handel?',
@@ -166,7 +166,7 @@ export default {
     metres: '{n} m',
     best: 'Rekord {n} m',
     newBest: 'Ny rekord',
-    caught: 'Coins: {n}',
+    none: 'Ingen coin denne gang', total: 'I alt: {n}', kept: 'Gemt i denne browser.', lost: 'Denne browser gemmer ikke dine coins.',
     fever: 'Begge øjne er åbne!',
     passed: 'Du har nået niveau {n}.',
     short: '{n} m fra målet.',

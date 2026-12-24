@@ -113,7 +113,7 @@ export default {
     lockUnknown: "Cette vérification ne vous dit pas si la liquidité est verrouillée. Demandez à l'équipe la transaction de verrouillage.",
   },
   eyes: {
-    goodTitle: "L'œil bleu demande",
+    goodTitle: 'L\'œil bleu cherche les bons signes',
     good: [
       'Une vente test passe-t-elle ?',
       'La taxe de trading est-elle faible ?',
@@ -121,7 +121,7 @@ export default {
       "S'échange-t-il depuis plus de quelques jours ?",
       'Le propriétaire a-t-il renoncé au contrôle ?',
     ],
-    riskTitle: "L'œil ambre demande",
+    riskTitle: 'L\'œil ambre cherche les dangers',
     risk: [
       "Quelqu'un peut-il créer plus de tokens ?",
       "Quelqu'un peut-il arrêter tous les échanges ?",
@@ -166,7 +166,7 @@ export default {
     metres: '{n} m',
     best: 'Record {n} m',
     newBest: 'Nouveau record',
-    caught: 'Pièces : {n}',
+    none: 'Pas de pièce cette fois', total: 'Total : {n}', kept: 'Enregistré dans ce navigateur.', lost: 'Ce navigateur n\'enregistre pas tes pièces.',
     fever: 'Les deux yeux ouverts !',
     passed: 'Vous avez atteint le niveau {n}.',
     short: "Il manquait {n} m pour atteindre l'objectif.",

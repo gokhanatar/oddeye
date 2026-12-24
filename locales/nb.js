@@ -113,7 +113,7 @@ export default {
     lockUnknown: 'Denne sjekken viser ikke om likviditeten er låst. Be teamet om låsetransaksjonen.',
   },
   eyes: {
-    goodTitle: 'Det blå øyet spør',
+    goodTitle: 'Det blå øyet ser etter gode tegn',
     good: [
       'Går et testsalg gjennom?',
       'Er handelsskatten lav?',
@@ -121,7 +121,7 @@ export default {
       'Har den blitt handlet i mer enn noen få dager?',
       'Har eieren gitt fra seg kontrollen?',
     ],
-    riskTitle: 'Det ravgule øyet spør',
+    riskTitle: 'Det ravgule øyet ser etter farer',
     risk: [
       'Kan noen lage flere mynter?',
       'Kan noen stanse all handel?',
@@ -166,7 +166,7 @@ export default {
     metres: '{n} m',
     best: 'Rekord {n} m',
     newBest: 'Ny rekord',
-    caught: 'Mynter {n}',
+    none: 'Ingen mynt denne gangen', total: 'Totalt: {n}', kept: 'Lagret i denne nettleseren.', lost: 'Denne nettleseren lagrer ikke myntene dine.',
     fever: 'Begge øynene åpne!',
     passed: 'Du har nådd nivå {n}.',
     short: '{n} m igjen til målet.',

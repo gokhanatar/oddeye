@@ -14,12 +14,22 @@ export function clean(saved) {
   return { ...NEW, best: whole(raw.best, 0), coins: whole(raw.coins, 0), level: whole(raw.level, 1), found, outfit: outfit.id, sound: raw.sound !== false };
 }
 // This is only for the picture on this device. A prize must never read it.
-export function load() {
-  try { return clean(JSON.parse(localStorage.getItem(KEY))); } catch { return clean(null); }
+/** Reads the saved game. `now` is what the page knows: it stays when the browser keeps nothing. */
+export function load(now = null) {
+  try { return clean(JSON.parse(localStorage.getItem(KEY)) ?? now); } catch { return clean(now); }
 }
 export function save(state) {
   try { localStorage.setItem(KEY, JSON.stringify(state)); } catch { /* the game works, it only forgets */ }
   return state;
+}
+/** True when the browser really keeps this number of coins. A private or a blocked browser may not. */
+export function keeps(state) {
+  try { return JSON.parse(localStorage.getItem(KEY))?.coins === state.coins; } catch { return false; }
+}
+/** Calls `changed` when another tab saves the game or when the page comes back from the history. */
+export function watch(changed) {
+  addEventListener('storage', (event) => { if (event.key === KEY || event.key === null) changed(); });
+  addEventListener('pageshow', (event) => { if (event.persisted) changed(); });
 }
 
 /** Adds a finished throw to the saved game. Returns the new game and what was new in it. */
@@ -29,7 +39,7 @@ export function record(state, result) {
     ...state, found: [...state.found, ...fresh], coins: state.coins + result.coins,
     best: Math.max(state.best, result.metres), level: state.level + (result.passed ? 1 : 0),
   };
-  return { state: next, fresh, opened: OUTFITS.filter((o) => isOpen(next, o) && !isOpen(state, o)).map((o) => o.id), newBest: result.metres > state.best };
+  return { result, state: next, fresh, opened: OUTFITS.filter((o) => isOpen(next, o) && !isOpen(state, o)).map((o) => o.id), newBest: result.metres > state.best };
 }
 
 export function choose(state, id) {

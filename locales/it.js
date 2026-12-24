@@ -113,7 +113,7 @@ export default {
     lockUnknown: 'Questo controllo non ti dice se la liquidità è bloccata. Chiedi al team la transazione di blocco.',
   },
   eyes: {
-    goodTitle: "L'occhio blu chiede",
+    goodTitle: 'L\'occhio blu cerca segnali positivi',
     good: [
       'Una vendita di prova va a buon fine?',
       'La tassa di trading è bassa?',
@@ -121,7 +121,7 @@ export default {
       'Viene scambiato da più di qualche giorno?',
       'Il proprietario ha rinunciato al controllo?',
     ],
-    riskTitle: "L'occhio ambra chiede",
+    riskTitle: 'L\'occhio ambra cerca pericoli',
     risk: [
       'Qualcuno può creare altri token?',
       'Qualcuno può fermare tutto il trading?',
@@ -166,7 +166,7 @@ export default {
     metres: '{n} m',
     best: 'Record {n} m',
     newBest: 'Nuovo record',
-    caught: 'Monete: {n}',
+    none: 'Nessuna moneta questa volta', total: 'Totale: {n}', kept: 'Salvato in questo browser.', lost: 'Questo browser non salva le tue monete.',
     fever: 'Occhi aperti, tutti e due!',
     passed: 'Hai raggiunto il livello {n}.',
     short: "Distanza mancante all'obiettivo: {n} m.",

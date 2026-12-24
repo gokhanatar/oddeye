@@ -1,6 +1,6 @@
 import './frame.js'; // must stay first
 import { dirOf, lang, numberTagOf, t, tagOf } from './i18n.js';
-import { FEVER_CHAIN, METRE, PULL, START_Y, TICKS, cleanPull, createRun, goalOf, launch, metres, resultOf, step, strength } from './game/sim.js';
+import { FEVER_CHAIN, METRE, PULL, START_Y, TICKS, cleanPull, createRun, goalOf, launch, metres, replay, step, strength } from './game/sim.js';
 import { createScene } from './game/scene.js';
 import { OUTFITS } from './game/outfits.js';
 import { headOf, renderAlbum } from './game/album.js';
@@ -10,7 +10,7 @@ import { PER, placeOf } from './game/places.js';
 import { postcard, renderCities } from './game/trip.js';
 import { NAMES } from './game/kinds.js';
 import { chances } from './game/luck.js';
-import { choose, isOpen, load, record, save } from './game/store.js';
+import { choose, isOpen, keeps, load, record, save, watch } from './game/store.js';
 import { play, rest, wake } from './game/sound.js';
 import { canWin, loadPrize, prizeOn, prizeState, prizeThrow } from './game/prize.js';
 import { listenPrize, renderPrize } from './game/prize-view.js';
@@ -34,6 +34,7 @@ let slow = 0; // seconds of slow motion that are left
 let dark = null;
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 let result = null;
+let news = null; // what this throw adds to the saved game
 let mark = firstMark(goalOf(run.level)); // the next flag in the street
 let passedMark = null;
 let cover = 0; // the part of the screen that the end card hides from below
@@ -81,7 +82,7 @@ function renderCloset() {
     button.setAttribute('aria-pressed', String(saved.outfit === id));
     button.setAttribute('aria-disabled', String(!owned));
     button.addEventListener('click', () => {
-      saved = save(choose(saved, id));
+      saved = save(choose(load(saved), id));
       renderCloset();
       $('outfits').children[OUTFITS.findIndex((o) => o.id === id)].firstChild.focus();
     });
@@ -110,6 +111,7 @@ function reset() {
   sudden = true;
   slow = 0;
   result = null;
+  news = null;
   $('end').hidden = true;
   document.body.classList.remove('is-busy');
   renderNumbers();
@@ -137,8 +139,12 @@ async function askServer() {
 
 function takeOff() {
   // The street and the coins are drawn after the finger leaves the screen, so nobody can know them before the throw.
-  run = createRun(drawn ? drawn.seed : crypto.getRandomValues(new Uint32Array(1))[0] | 0, drawn ? drawn.level : levelNow());
-  launch(run, drawn ? drawn.pull : pull);
+  const turn = { seed: drawn ? drawn.seed : crypto.getRandomValues(new Uint32Array(1))[0] | 0, level: drawn ? drawn.level : levelNow(), pull: drawn ? drawn.pull : { ...pull } };
+  run = createRun(turn.seed, turn.level);
+  launch(run, turn.pull);
+  // The throw is saved now, not at the landing. So its coins stay when the player leaves during the flight.
+  news = record(load(saved), replay(turn));
+  save(news.state);
   mark = firstMark(goalOf(run.level));
   mode = 'fly';
   left = 0;
@@ -146,14 +152,12 @@ function takeOff() {
 
 function land() {
   mode = 'end';
-  result = resultOf(run);
-  const news = record(saved, result);
-  const level = run.level;
-  saved = save(news.state);
-  renderEnd($, { result, news, saved, level });
+  result = news.result;
+  saved = load(news.state);
+  renderEnd($, { result, news, saved, level: run.level, kept: keeps(saved) });
   $('end').hidden = false;
   measure();
-  $('live').textContent = `${$('end-metres').textContent}. ${$('end-line').textContent}`;
+  $('live').textContent = `${$('end-metres').textContent}. ${$('end-line').textContent} ${$('end-won').textContent}. ${$('end-total').textContent}`;
   if (result.passed) play('passed');
   $('again').focus({ preventScroll: true });
   renderNumbers();
@@ -245,7 +249,7 @@ function listen() {
     if (change) { grip = grip ?? { id: null }; pull = cleanPull(pull.back + change[0], pull.down + change[1]); renderNumbers(); } else letGo();
   });
   $('again').addEventListener('click', () => { reset(); lake.focus({ preventScroll: true }); });
-  $('sound').addEventListener('click', () => { saved = save({ ...saved, sound: !saved.sound }); if (saved.sound) wake(); else rest(); renderNumbers(); });
+  $('sound').addEventListener('click', () => { const sound = !saved.sound; save({ ...load(saved), sound }); saved = { ...saved, sound }; if (saved.sound) wake(); else rest(); renderNumbers(); });
   $('open').addEventListener('click', () => { renderCloset(); renderPrize(); $('closet').showModal(); });
   $('close').addEventListener('click', () => $('closet').close());
   $('closet').addEventListener('click', (event) => { if (event.target === $('closet')) $('closet').close(); });
@@ -271,6 +275,7 @@ async function share() {
 renderTexts();
 renderNumbers();
 listen();
+watch(() => { if (mode === 'aim' && !grip) { saved = load(saved); reset(); } });
 if (prizeOn) {
   const refresh = () => { if (mode === 'aim' && !grip) reset(); };
   listenPrize(refresh);

@@ -113,7 +113,7 @@ export default {
     lockUnknown: 'Esta verificação não diz se a liquidez está travada. Peça à equipe a transação de trava.',
   },
   eyes: {
-    goodTitle: 'O olho azul pergunta',
+    goodTitle: 'O olho azul procura bons sinais',
     good: [
       'Uma venda de teste funciona?',
       'A taxa por operação é baixa?',
@@ -121,7 +121,7 @@ export default {
       'É negociado há mais de alguns dias?',
       'O dono abriu mão do controle?',
     ],
-    riskTitle: 'O olho âmbar pergunta',
+    riskTitle: 'O olho âmbar procura perigos',
     risk: [
       'Alguém pode criar mais moedas?',
       'Alguém pode parar todas as operações?',
@@ -166,7 +166,7 @@ export default {
     metres: '{n} m',
     best: 'Recorde {n} m',
     newBest: 'Novo recorde',
-    caught: 'Moedas: {n}',
+    none: 'Nenhuma moeda desta vez', total: 'No total: {n}', kept: 'Salvo neste navegador.', lost: 'Este navegador não salva suas moedas.',
     fever: 'Os dois olhos abertos!',
     passed: 'Você chegou ao nível {n}.',
     short: 'Você ficou a {n} m da meta.',

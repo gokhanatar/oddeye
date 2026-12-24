@@ -113,7 +113,7 @@ export default {
     lockUnknown: 'Tämä tarkistus ei kerro, onko likviditeetti lukittu. Pyydä tiimiltä lukitustransaktio.',
   },
   eyes: {
-    goodTitle: 'Sininen silmä kysyy',
+    goodTitle: 'Sininen silmä etsii hyviä merkkejä',
     good: [
       'Meneekö testimyynti läpi?',
       'Onko kauppavero matala?',
@@ -121,7 +121,7 @@ export default {
       'Onko kauppaa käyty yli muutaman päivän?',
       'Onko omistaja luopunut hallinnasta?',
     ],
-    riskTitle: 'Meripihka­silmä kysyy',
+    riskTitle: 'Meripihka\u00ADsilmä etsii vaaroja',
     risk: [
       'Voiko joku luoda lisää kolikoita?',
       'Voiko joku pysäyttää kaiken kaupankäynnin?',
@@ -166,7 +166,7 @@ export default {
     metres: '{n} m',
     best: 'Paras {n} m',
     newBest: 'Uusi ennätys',
-    caught: 'Kolikot {n}',
+    none: 'Ei kolikkoa tällä kertaa', total: 'Yhteensä: {n}', kept: 'Tallennettu tähän selaimeen.', lost: 'Tämä selain ei tallenna kolikoitasi.',
     fever: 'Molemmat silmät auki!',
     passed: 'Pääsit tasolle {n}.',
     short: 'Tavoitteeseen jäi {n} m.',
