@@ -467,7 +467,6 @@ export default {
       ['¿Puede una computadora cuántica robar mis ODDEYE?', 'Hoy no, porque esa máquina todavía no existe. En el futuro podría ser un peligro para todas las wallets actuales, tengan la moneda que tengan. La salida es una wallet con firmas poscuánticas. Lee la sección cuántica de esta página.'],
       ['¿Puedo conseguir ODDEYE en el juego?', 'Todavía no. El juego funciona, pero hoy sus monedas no tienen valor. Después del lanzamiento del token puede abrirse un pequeño premio. Las monedas son suerte, las sortea un servidor y una persona revisa cada pago.'],
       ['Alguien me ofreció acceso anticipado o un bono. ¿Es real?', 'No. No hay preventa, ni bono, ni airdrop. Nunca enviamos el primer mensaje y nunca pedimos una frase secreta.'],
-      ['¿Es seguro un token si el ojo ámbar no encuentra nada?', 'No necesariamente. La revisión puede pasar por alto un truco nuevo. Lee también las preguntas abiertas.'],
     ],
   },
   footer: {

@@ -294,7 +294,6 @@ export default {
       ['Getur skammtatölva stolið ODDEYE-myntunum mínum?', 'Ekki í dag, því engin slík vél er til enn. Í framtíðinni gæti hún ógnað öllum veskjum dagsins í dag, sama hvaða mynt er í þeim. Leiðin út er veski með skammtaöruggum undirskriftum. Lestu kaflann um skammtatölvur á þessari síðu.'],
       ['Get ég unnið mér inn ODDEYE í leiknum?', 'Ekki enn. Leikurinn virkar, en myntirnar í honum hafa ekkert gildi í dag. Lítil verðlaun geta opnast eftir útgáfuna. Myntirnar ráðast af heppni, netþjónn dregur þær og manneskja fer yfir hverja greiðslu.'],
       ['Mér var boðið að kaupa á undan öðrum eða fá bónus. Er eitthvað til í því?', 'Nei. Það er engin forsala, enginn bónus og ekkert airdrop. Við höfum aldrei samband að fyrra bragði og biðjum aldrei um leyniorð.'],
-      ['Er tóki öruggur ef rafgula augað finnur ekkert?', 'Það er ekki víst. Nýtt bragð getur sloppið fram hjá athuguninni. Lestu líka opnu spurningarnar.'],
     ],
   },
   footer: {

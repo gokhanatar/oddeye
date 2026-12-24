@@ -294,7 +294,6 @@ export default {
       ['Puwede bang nakawin ng quantum computer ang ODDEYE ko?', 'Hindi ngayon, dahil wala pang ganoong makina. Sa hinaharap, puwede itong maging panganib sa lahat ng wallet ngayon, anumang coin ang laman. Ang solusyon ay wallet na may quantum-safe na pirma. Basahin ang section tungkol sa quantum sa page na ito.'],
       ['Puwede ba akong kumita ng ODDEYE sa laro?', 'Hindi pa. Gumagana ang laro, pero walang halaga ang coins nito sa ngayon. Puwedeng magbukas ng maliit na premyo pagkatapos ng launch. Suwertehan ang coins, server ang bumubunot, at may taong sumusuri sa bawat bayad.'],
       ['May nag-alok sa akin ng maagang slot o bonus. Totoo ba ito?', 'Hindi. Walang presale, walang bonus at walang airdrop. Hindi kami kailanman nauunang mag-message at hindi kami humihingi ng secret phrase.'],
-      ['Ligtas ba ang token kung walang nakita ang dilaw na mata?', 'Hindi sigurado. Puwedeng makalusot sa check ang isang bagong trick. Basahin din ang mga bukas na tanong.'],
     ],
   },
   footer: {

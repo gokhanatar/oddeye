@@ -294,7 +294,6 @@ export default {
       ['Može li kvantno računalo ukrasti moj ODDEYE?', 'Danas ne, jer takav stroj još ne postoji. U budućnosti bi to mogla biti opasnost za svaki današnji novčanik, koja god kovanica bila u njemu. Rješenje je novčanik s potpisima otpornima na kvantna računala. Pročitajte odjeljak o kvantnim računalima na ovoj stranici.'],
       ['Mogu li u igri zaraditi ODDEYE?', 'Još ne. Igra radi, ali njezini novčići danas nemaju vrijednost. Nakon lansiranja može se uvesti mala nagrada. Novčići su stvar sreće, izvlači ih poslužitelj, a svaku isplatu provjerava čovjek.'],
       ['Netko mi je ponudio rani pristup ili bonus. Je li to istina?', 'Ne. Nema pretprodaje, bonusa ni airdropa. Nikad se ne javljamo prvi i nikad ne tražimo tajnu frazu.'],
-      ['Je li token siguran ako jantarno oko ne pronađe ništa?', 'To nije sigurno. Provjeri neki novi trik može promaknuti. Pročitajte i otvorena pitanja.'],
     ],
   },
   footer: {

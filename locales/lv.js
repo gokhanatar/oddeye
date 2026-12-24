@@ -294,7 +294,6 @@ export default {
       ['Vai kvantu dators var nozagt manas ODDEYE monētas?', 'Šodien nē, jo šāda mašīna vēl neeksistē. Nākotnē tas varētu apdraudēt jebkuru mūsdienu maku, lai kāda monēta tajā būtu. Risinājums ir maks ar parakstiem, kas ir droši pret kvantu datoriem. Izlasiet šīs lapas sadaļu par kvantu datoriem.'],
       ['Vai spēlē var nopelnīt ODDEYE?', 'Vēl ne. Spēle darbojas, bet tās monētām šodien nav vērtības. Pēc palaišanas var tikt ieviesta neliela balva. Monētas ir veiksmes lieta, tās nosaka serveris, un katru izmaksu pārbauda cilvēks.'],
       ['Man piedāvāja vietu starp pirmajiem vai bonusu. Vai tā ir taisnība?', 'Nē. Nav ne priekšpārdošanas, ne bonusa, ne „airdrop”. Mēs nekad nerakstām pirmie un nekad neprasām slepeno frāzi.'],
-      ['Vai žetons ir drošs, ja dzintara acs neko neatrod?', 'Droši to teikt nevar. Pārbaude var nepamanīt jaunu triku. Izlasiet arī atklātos jautājumus.'],
     ],
   },
   footer: {

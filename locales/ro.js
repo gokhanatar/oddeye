@@ -294,7 +294,6 @@ export default {
       ['Poate un computer cuantic să îmi fure ODDEYE?', 'Azi nu, pentru că un astfel de computer nu există încă. În viitor ar putea fi un pericol pentru orice portofel de azi, indiferent ce monede conține. Soluția este un portofel cu semnături rezistente la computerele cuantice. Citește secțiunea despre computerele cuantice de pe această pagină.'],
       ['Pot câștiga ODDEYE în joc?', 'Încă nu. Jocul funcționează, dar monedele lui nu au azi nicio valoare. Un premiu mic se poate deschide după lansare. Monedele țin de noroc, un server le stabilește la întâmplare, iar un om verifică fiecare plată.'],
       ['Cineva mi-a oferit un loc în avans sau un bonus. E adevărat?', 'Nu. Nu există prevânzare, bonus sau airdrop. Nu trimitem niciodată noi primul mesaj și nu cerem niciodată o frază secretă.'],
-      ['Este sigur un token dacă ochiul chihlimbariu nu găsește nimic?', 'Nu neapărat. Verificarea poate rata un truc nou. Citește și întrebările deschise.'],
     ],
   },
   footer: {

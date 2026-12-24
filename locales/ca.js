@@ -294,7 +294,6 @@ export default {
       ['Un ordinador quàntic em pot robar els ODDEYE?', 'Avui no, perquè encara no existeix cap màquina així. En el futur podria ser un perill per a qualsevol moneder actual, tingui la moneda que tingui. La sortida és un moneder amb signatures resistents als ordinadors quàntics. Llegeix la secció sobre els ordinadors quàntics d’aquesta pàgina.'],
       ['Puc guanyar ODDEYE amb el joc?', 'Encara no. El joc funciona, però avui les seves monedes no tenen cap valor. Després del llançament es pot obrir un petit premi. Les monedes són qüestió de sort: les reparteix un servidor a l’atzar, i una persona revisa cada pagament.'],
       ['M’han ofert una plaça anticipada o una bonificació. És veritat?', 'No. No hi ha prevenda, ni bonificació, ni airdrop. Nosaltres no enviem mai el primer missatge ni demanem mai cap frase secreta.'],
-      ['Un token és segur si l’ull ambre no hi troba res?', 'No necessàriament. A la comprovació se li pot escapar un truc nou. Llegeix també les preguntes obertes.'],
     ],
   },
   footer: {

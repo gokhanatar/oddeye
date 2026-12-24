@@ -294,7 +294,6 @@ export default {
       ['Czy komputer kwantowy może ukraść moje tokeny ODDEYE?', 'Dziś nie, bo taka maszyna jeszcze nie istnieje. W przyszłości mogłaby zagrozić każdemu dzisiejszemu portfelowi, z dowolną monetą w środku. Wyjściem jest portfel z podpisami odpornymi na ataki kwantowe. Przeczytaj na tej stronie sekcję o komputerach kwantowych.'],
       ['Czy mogę zarobić ODDEYE w grze?', 'Jeszcze nie. Gra działa, ale jej monety nie mają dziś żadnej wartości. Po starcie może się pojawić niewielka nagroda. Monety to kwestia szczęścia, losuje je serwer, a każdą wypłatę sprawdza człowiek.'],
       ['Ktoś proponuje mi wcześniejsze miejsce albo bonus. Czy to prawda?', 'Nie. Nie ma przedsprzedaży, bonusu ani airdropu. Nigdy nie piszemy pierwsi i nigdy nie prosimy o frazę seed.'],
-      ['Czy token jest bezpieczny, jeśli bursztynowe oko nic nie znajdzie?', 'Niekoniecznie. Sprawdzanie może nie wychwycić nowej sztuczki. Przeczytaj też otwarte pytania.'],
     ],
   },
   footer: {

@@ -438,7 +438,6 @@ export default {
       ["Kuantum bilgisayar ODDEYE'lerimi çalabilir mi?", 'Bugün hayır, çünkü böyle bir makine henüz yok. Gelecekte, içinde hangi coin olursa olsun bugünkü her cüzdan için tehlike olabilir. Çıkış yolu, kuantuma dayanıklı imzalı bir cüzdandır. Bu sayfadaki kuantum bölümünü oku.'],
       ['Oyundan ODDEYE elde edebilir miyim?', "Henüz değil. Oyun çalışıyor, ama coin'lerinin bugün değeri yok. Küçük bir ödül çıkıştan sonra açılabilir. Coin'ler şans işidir, onları bir sunucu kurayla belirler ve her ödemeyi bir kişi kontrol eder."],
       ['Biri bana erken erişim veya bonus teklif etti. Gerçek mi?', 'Hayır. Ön satış, bonus ve airdrop yok. İlk mesajı asla biz atmayız ve gizli kelimeleri asla istemeyiz.'],
-      ['Sarı göz bir şey bulmazsa token güvenli mi?', 'Kesin değil. Kontrol yeni bir hileyi kaçırabilir. Açık soruları da oku.'],
     ],
   },
   footer: {

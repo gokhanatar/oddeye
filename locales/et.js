@@ -294,7 +294,6 @@ export default {
       ['Kas kvantarvuti võib mu ODDEYE mündid varastada?', 'Täna mitte, sest sellist masinat veel pole. Tulevikus võib see ohustada kõiki tänaseid rahakotte, ükskõik mis münt neis on. Väljapääs on kvantkindlate allkirjadega rahakott. Loe selle lehe kvantarvuti jaotist.'],
       ['Kas mängus saab ODDEYE münte teenida?', 'Veel mitte. Mäng töötab, kuid selle müntidel pole praegu väärtust. Pärast käivitamist võib avaneda väike auhind. Mündid on õnneasi, need loosib server ja iga väljamakse vaatab üle inimene.'],
       ['Mulle pakuti boonust või võimalust enne teisi osta. Kas see on päris?', 'Ei. Eelmüüki, boonust ega airdrop’i ei ole. Me ei kirjuta kunagi esimesena ega küsi kunagi salajast taastefraasi.'],
-      ['Kas token on ohutu, kui merevaigukarva silm midagi ei leia?', 'Kindel see pole. Mõni uus trikk võib kontrollil märkamata jääda. Loe ka lahtisi küsimusi.'],
     ],
   },
   footer: {
