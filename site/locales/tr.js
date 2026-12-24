@@ -113,7 +113,7 @@ export default {
     lockUnknown: 'Bu kontrol likiditenin kilitli olup olmadığını söylemez. Ekipten kilitleme işlemini göstermesini iste.',
   },
   eyes: {
-    goodTitle: 'Mavi göz sorar',
+    goodTitle: 'Mavi göz iyi işaretleri arar',
     good: [
       'Deneme satışı geçiyor mu?',
       'İşlem vergisi düşük mü?',
@@ -121,7 +121,7 @@ export default {
       'Birkaç günden uzun süredir işlem görüyor mu?',
       'Sahibi kontrolü bıraktı mı?',
     ],
-    riskTitle: 'Sarı göz sorar',
+    riskTitle: 'Sarı göz tehlikeleri arar',
     risk: [
       'Birisi yeni coin basabilir mi?',
       'Birisi tüm işlemleri durdurabilir mi?',
@@ -166,7 +166,7 @@ export default {
     metres: '{n} m',
     best: 'Rekor {n} m',
     newBest: 'Yeni rekor',
-    caught: 'Coin: {n}',
+    none: 'Bu sefer coin çıkmadı', total: 'Toplam: {n}', kept: 'Bu tarayıcıda kayıtlı.', lost: 'Bu tarayıcı coin\'lerini saklamıyor.',
     fever: 'İki göz de açık!',
     passed: '{n}. seviyeye ulaştın.',
     short: 'Hedefe {n} m kaldı.',

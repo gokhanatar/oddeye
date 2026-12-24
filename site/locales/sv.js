@@ -113,7 +113,7 @@ export default {
     lockUnknown: 'Den här kontrollen visar inte om likviditeten är låst. Be teamet om låstransaktionen.',
   },
   eyes: {
-    goodTitle: 'Det blå ögat frågar',
+    goodTitle: 'Det blå ögat letar efter bra tecken',
     good: [
       'Går en testförsäljning igenom?',
       'Är handelsskatten låg?',
@@ -121,7 +121,7 @@ export default {
       'Har den handlats i mer än några dagar?',
       'Har ägaren gett upp kontrollen?',
     ],
-    riskTitle: 'Det bärnstens­gula ögat frågar',
+    riskTitle: 'Det bärnstens\u00ADgula ögat letar efter faror',
     risk: [
       'Kan någon skapa fler mynt?',
       'Kan någon stoppa all handel?',
@@ -166,7 +166,7 @@ export default {
     metres: '{n} m',
     best: 'Rekord {n} m',
     newBest: 'Nytt rekord',
-    caught: 'Mynt {n}',
+    none: 'Inget mynt den här gången', total: 'Totalt: {n}', kept: 'Sparat i den här webbläsaren.', lost: 'Den här webbläsaren sparar inte dina mynt.',
     fever: 'Båda ögonen öppna!',
     passed: 'Du har nått nivå {n}.',
     short: '{n} m kvar till målet.',

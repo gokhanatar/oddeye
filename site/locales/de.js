@@ -113,7 +113,7 @@ export default {
     lockUnknown: 'Dieser Check sagt dir nicht, ob die Liquidität gesperrt ist. Frag das Team nach der Sperr-Transaktion.',
   },
   eyes: {
-    goodTitle: 'Das blaue Auge fragt',
+    goodTitle: 'Das blaue Auge sucht gute Zeichen',
     good: [
       'Klappt ein Testverkauf?',
       'Ist die Handelssteuer niedrig?',
@@ -121,7 +121,7 @@ export default {
       'Wird er schon länger als ein paar Tage gehandelt?',
       'Hat der Eigentümer die Kontrolle abgegeben?',
     ],
-    riskTitle: 'Das bernstein­farbene Auge fragt',
+    riskTitle: 'Das bernstein\u00ADfarbene Auge sucht Gefahren',
     risk: [
       'Kann jemand neue Coins erzeugen?',
       'Kann jemand den ganzen Handel stoppen?',
@@ -166,7 +166,7 @@ export default {
     metres: '{n} m',
     best: 'Rekord {n} m',
     newBest: 'Neuer Rekord',
-    caught: 'Münzen: {n}',
+    none: 'Diesmal keine Münze', total: 'Gesamt: {n}', kept: 'In diesem Browser gespeichert.', lost: 'Dieser Browser speichert deine Münzen nicht.',
     fever: 'Beide Augen offen!',
     passed: 'Du hast Level {n} erreicht.',
     short: 'Abstand zum Ziel: {n} m.',

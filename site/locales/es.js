@@ -113,7 +113,7 @@ export default {
     lockUnknown: 'Esta revisión no te dice si la liquidez está bloqueada. Pide al equipo la transacción de bloqueo.',
   },
   eyes: {
-    goodTitle: 'El ojo azul pregunta',
+    goodTitle: 'El ojo azul busca buenas señales',
     good: [
       '¿Funciona una venta de prueba?',
       '¿Es bajo el impuesto por operación?',
@@ -121,7 +121,7 @@ export default {
       '¿Lleva más de unos días en el mercado?',
       '¿El dueño renunció al control?',
     ],
-    riskTitle: 'El ojo ámbar pregunta',
+    riskTitle: 'El ojo ámbar busca peligros',
     risk: [
       '¿Puede alguien crear más monedas?',
       '¿Puede alguien detener todas las operaciones?',
@@ -166,7 +166,7 @@ export default {
     metres: '{n} m',
     best: 'Récord {n} m',
     newBest: 'Nuevo récord',
-    caught: 'Monedas: {n}',
+    none: 'Esta vez, ninguna moneda', total: 'En total: {n}', kept: 'Guardado en este navegador.', lost: 'Este navegador no guarda tus monedas.',
     fever: '¡Los dos ojos abiertos!',
     passed: 'Llegaste al nivel {n}.',
     short: 'Te quedaste a {n} m de la meta.',

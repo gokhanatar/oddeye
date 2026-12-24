@@ -113,7 +113,7 @@ export default {
     lockUnknown: '这项检查无法告诉你流动性是否锁定。请向团队索取锁仓的链上交易。',
   },
   eyes: {
-    goodTitle: '蓝眼睛会问',
+    goodTitle: '蓝眼睛寻找好迹象',
     good: [
       '测试卖出能成功吗？',
       '交易税低吗？',
@@ -121,7 +121,7 @@ export default {
       '已经交易好几天以上了吗？',
       '所有者放弃控制了吗？',
     ],
-    riskTitle: '琥珀色眼睛会问',
+    riskTitle: '琥珀色眼睛寻找危险',
     risk: [
       '有人能增发代币吗？',
       '有人能停止所有交易吗？',
@@ -166,7 +166,7 @@ export default {
     metres: '{n} 米',
     best: '最佳 {n} 米',
     newBest: '新纪录',
-    caught: '金币 {n}',
+    none: '这次没有金币', total: '总计：{n}', kept: '已保存在此浏览器中。', lost: '此浏览器不会保存你的金币。',
     fever: '双眼全开！',
     passed: '你到达了第 {n} 关。',
     short: '离目标还差 {n} 米。',

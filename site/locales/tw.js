@@ -113,7 +113,7 @@ export default {
     lockUnknown: '這項檢查無法告訴你流動性是否鎖定。請向團隊索取鎖倉交易紀錄。',
   },
   eyes: {
-    goodTitle: '藍眼睛會問',
+    goodTitle: '藍眼睛尋找好跡象',
     good: [
       '測試賣出能成功嗎？',
       '交易稅低嗎？',
@@ -121,7 +121,7 @@ export default {
       '已經交易好幾天以上了嗎？',
       '擁有者放棄控制權了嗎？',
     ],
-    riskTitle: '琥珀色眼睛會問',
+    riskTitle: '琥珀色眼睛尋找危險',
     risk: [
       '有人能增發代幣嗎？',
       '有人能停止所有交易嗎？',
@@ -166,7 +166,7 @@ export default {
     metres: '{n} 公尺',
     best: '最佳 {n} 公尺',
     newBest: '新紀錄',
-    caught: '金幣 {n}',
+    none: '這次沒有金幣', total: '總計：{n}', kept: '已儲存在此瀏覽器中。', lost: '此瀏覽器不會儲存你的金幣。',
     fever: '雙眼全開！',
     passed: '你到達第 {n} 關了。',
     short: '離目標還差 {n} 公尺。',

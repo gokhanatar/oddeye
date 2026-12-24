@@ -4,7 +4,7 @@ import { KINDS, NAMES } from '../site/js/game/kinds.js';
 import { AVERAGE, chances, prizeOf } from '../site/js/game/luck.js';
 import { EYES, MAX_TICKS, PULL, cleanPull, createRun, goalOf, launch, replay, step, judge } from '../site/js/game/sim.js';
 import { PER, PLACES, arrives, placeOf, toNext, visited } from '../site/js/game/places.js';
-import { choose, clean, record } from '../site/js/game/store.js';
+import { choose, clean, keeps, load, record, save } from '../site/js/game/store.js';
 import { firstMark, nextMark, shareOf } from '../site/js/game/marks.js';
 
 const pull = { back: 170, down: 80 };
@@ -81,6 +81,22 @@ test('a found thing counts one time, and outfits open with found things', () => 
   assert.deepEqual([two.fresh, two.opened, two.state.found.length], [[], [], 8]);
   assert.equal(choose(one.state, 'scarf').outfit, 'scarf');
   assert.equal(choose(one.state, 'crown').outfit, 'none');
+});
+
+test('coins stay when the browser keeps them, and also when it keeps nothing', () => {
+  const box = new Map();
+  const old = globalThis.localStorage;
+  const use = (store) => Object.defineProperty(globalThis, 'localStorage', { value: store, configurable: true, writable: true });
+  try {
+    use({ getItem: (key) => box.get(key) ?? null, setItem: (key, value) => box.set(key, value) });
+    const throwOne = (page) => save(record(load(page), { coins: 3, metres: 90, met: [], cause: 'rest', passed: false }).state);
+    const start = clean(null);
+    throwOne(start); // tab one
+    const second = throwOne(start); // tab two still knows the old number
+    assert.deepEqual([load().coins, keeps(second)], [6, true]);
+    use({ getItem: () => null, setItem: () => { throw new Error('full'); } });
+    assert.deepEqual([load(second).coins, keeps(second)], [6, false]);
+  } finally { use(old); }
 });
 
 test('changed browser data cannot break the game', () => {

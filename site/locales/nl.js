@@ -113,7 +113,7 @@ export default {
     lockUnknown: 'Deze check vertelt je niet of de liquiditeit vastzit. Vraag het team om de lock-transactie.',
   },
   eyes: {
-    goodTitle: 'Het blauwe oog vraagt',
+    goodTitle: 'Het blauwe oog zoekt goede signalen',
     good: [
       'Lukt een testverkoop?',
       'Is de handelstax laag?',
@@ -121,7 +121,7 @@ export default {
       'Wordt hij al langer dan een paar dagen verhandeld?',
       'Heeft de eigenaar de controle opgegeven?',
     ],
-    riskTitle: 'Het amber­kleurige oog vraagt',
+    riskTitle: 'Het amber\u00ADkleurige oog zoekt gevaren',
     risk: [
       'Kan iemand extra coins maken?',
       'Kan iemand alle handel stoppen?',
@@ -166,7 +166,7 @@ export default {
     metres: '{n} m',
     best: 'Record {n} m',
     newBest: 'Nieuw record',
-    caught: 'Munten: {n}',
+    none: 'Deze keer geen munt', total: 'Totaal: {n}', kept: 'Opgeslagen in deze browser.', lost: 'Deze browser bewaart je munten niet.',
     fever: 'Beide ogen open!',
     passed: 'Je hebt level {n} bereikt.',
     short: 'Nog {n} m tot het doel.',
