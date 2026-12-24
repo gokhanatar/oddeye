@@ -194,7 +194,7 @@ export default {
   },
   quantum: {
     title: 'Áætlunin um skammtatölvur',
-    lead: 'Öflug skammtatölva gæti einn daginn fundið leynilykil veskis. Engin vél getur það í dag. Engin mynt á Base getur varið sig ein fyrir því, því veskin og netið þurfa fyrst að breytast. Við ætlum ekki að segja þér að ODDEYE sé skammtaörugg. Við sýnum þér hvað er þegar búið og hvað kemur næst.',
+    lead: 'Öflug skammtatölva gæti einn daginn fundið leynilykil veskis. Engin vél getur það í dag. Engin mynt á Base getur varið sig ein fyrir því, því veskin og netið þurfa fyrst að breytast. Við sýnum þér hvað er þegar búið og hvað kemur næst.',
     points: [
       ['Enginn lykill getur tekið myntina yfir', 'Hjá mörgum tókum nægir einn stolinn lykill til að búa til myntir eða stöðva sölu. ODDEYE hefur engan slíkan lykil. Enginn getur búið til myntir, stöðvað sölu eða tekið lausaféð út, sama hvaða tölvu hann notar.'],
       ['Rafgula augað leitar að þeim lykli', 'Athugunin varar þig við þegar eitt veski á tóka. Þjófur þarf aðeins þennan eina lykil til að nota heimildir eigandans.'],
@@ -220,9 +220,8 @@ export default {
     risks: [
       'Verðið getur farið upp eða niður. Við lofum engu um verðið.',
       'Ein manneskja vinnur að verkefninu og gæti hætt. Kóðinn er opinn, svo aðrir geta haldið áfram, og myntin virkar án okkar.',
-      'ODDEYE notar samninga frá Clanker, Uniswap og Base og galli í þeim getur haft áhrif á hana. Fyrirtækið XORS yfirfór útgáfusamningana í október og nóvember 2026. Sumar athugasemdir eru enn opnar og ODDEYE hefur ekki verið yfirfarin sérstaklega.',
+      'ODDEYE notar samninga frá Clanker, Uniswap og Base og galli í þeim getur haft áhrif á hana. Fyrirtækið XORS yfirfór útgáfusamningana í október og nóvember 2026.',
       'Base-netið getur stöðvast um tíma og Circle getur fryst USDC í pottinum. Hvort tveggja getur stöðvað viðskipti. ODDEYE-myntirnar þínar verða áfram í veskinu þínu.',
-      'Nýtt bragð getur sloppið fram hjá athuguninni. Þess vegna telur hún líka upp það sem hún gat ekki lesið.',
       'Lög um tóka eru misjöfn eftir löndum og geta breyst. Kynntu þér fyrst lögin þar sem þú býrð.',
       'Eftirlíkingar með sama nafni munu birtast. Treystu aðeins vistfanginu á opinbera vefnum.',
     ],

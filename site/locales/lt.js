@@ -194,7 +194,7 @@ export default {
   },
   quantum: {
     title: 'Pasirengimo kvantiniams kompiuteriams planas',
-    lead: 'Galingas kvantinis kompiuteris kada nors galėtų surasti slaptąjį piniginės raktą. Šiandien to negali jokia mašina. Nė viena moneta „Base“ tinkle viena pati negali nuo to apsisaugoti, nes pirmiausia turi pasikeisti piniginės ir tinklas. Nesakysime, kad ODDEYE atspari kvantiniams kompiuteriams. Parodysime, kas jau padaryta ir kas bus toliau.',
+    lead: 'Galingas kvantinis kompiuteris kada nors galėtų surasti slaptąjį piniginės raktą. Šiandien to negali jokia mašina. Nė viena moneta „Base“ tinkle viena pati negali nuo to apsisaugoti, nes pirmiausia turi pasikeisti piniginės ir tinklas. Parodysime, kas jau padaryta ir kas bus toliau.',
     points: [
       ['Joks raktas negali perimti monetos', 'Daugeliui žetonų užtenka vieno pavogto rakto, kad būtų prikurta monetų ar sustabdyti pardavimai. ODDEYE tokio rakto neturi. Niekas, turėdamas kad ir kokį kompiuterį, negali jų prikurti, sustabdyti prekybos ar išimti likvidumo.'],
       ['Gintarinė akis ieško tokio rakto', 'Patikra įspėja, kai žetoną valdo viena piniginė. Vagiui tereikia to vieno rakto, kad galėtų naudotis savininko galiomis.'],
@@ -220,9 +220,8 @@ export default {
     risks: [
       'Kaina gali kilti arba kristi. Kainos nežadame.',
       'Projektą kuria vienas žmogus, ir jis gali nustoti dirbti. Kodas atviras, todėl darbą gali tęsti kiti, o moneta veikia ir be mūsų.',
-      'ODDEYE naudoja „Clanker“, „Uniswap“ ir „Base“ sutartis, todėl klaida jose gali ją paveikti. Įmonė XORS paleidimo sutartis peržiūrėjo 2026 m. spalį ir lapkritį. Kai kurios pastabos dar neištaisytos, o pati ODDEYE atskirai netikrinta.',
+      'ODDEYE naudoja „Clanker“, „Uniswap“ ir „Base“ sutartis, todėl klaida jose gali ją paveikti. Įmonė XORS paleidimo sutartis peržiūrėjo 2026 m. spalį ir lapkritį.',
       '„Base“ tinklas gali sustoti, o „Circle“ gali įšaldyti telkinyje esančius USDC. Bet kuris iš šių įvykių gali sustabdyti prekybą. Jūsų ODDEYE lieka jūsų piniginėje.',
-      'Patikra gali nepastebėti naujos gudrybės. Todėl ji išvardija ir tai, ko nepavyko perskaityti.',
       'Žetonams taikomi įstatymai įvairiose šalyse skiriasi ir gali keistis. Pirmiausia pasitikrinkite, kas galioja jūsų šalyje.',
       'Atsiras kopijų tokiu pat pavadinimu. Tikėkite tik oficialioje svetainėje nurodytu adresu.',
     ],

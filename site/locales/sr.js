@@ -194,7 +194,7 @@ export default {
   },
   quantum: {
     title: 'Plan za kvantne računare',
-    lead: 'Jak kvantni računar bi jednog dana mogao da otkrije tajni ključ novčanika. Danas to ne može nijedna mašina. Nijedan novčić na mreži Base ne može sam da se zaštiti od toga, jer prvo moraju da se promene novčanici i mreža. Nećemo vam reći da je ODDEYE otporan na kvantne računare. Pokazaćemo vam šta je već urađeno i šta sledi.',
+    lead: 'Jak kvantni računar bi jednog dana mogao da otkrije tajni ključ novčanika. Danas to ne može nijedna mašina. Nijedan novčić na mreži Base ne može sam da se zaštiti od toga, jer prvo moraju da se promene novčanici i mreža. Pokazaćemo vam šta je već urađeno i šta sledi.',
     points: [
       ['Nijedan ključ ne daje vlast nad novčićem', 'Kod mnogih tokena dovoljan je jedan ukraden ključ da se izdaju novi novčići ili zaustavi prodaja. ODDEYE nema takav ključ. Niko ne može da izda nove, zaustavi prodaju ni izvuče likvidnost, ni sa kakvim računarom.'],
       ['Ćilibarsko oko traži baš takav ključ', 'Provera vas upozorava kada je vlasnik tokena jedan novčanik. Lopovu treba samo taj ključ da bi koristio vlasnikova ovlašćenja.'],
@@ -220,9 +220,8 @@ export default {
     risks: [
       'Cena može da raste i da pada. Ne obećavamo nikakvu cenu.',
       'Projekat pravi jedna osoba koja može da prestane da radi na njemu. Kod je otvoren, pa drugi mogu da ga nastave, a novčić radi i bez nas.',
-      'ODDEYE koristi ugovore Clankera, Uniswapa i mreže Base, pa greška u njima može da utiče i na njega. Firma XORS je pregledala ugovore za lansiranje u oktobru i novembru 2026. Neki nalazi su još otvoreni, a sam ODDEYE nema poseban pregled.',
+      'ODDEYE koristi ugovore Clankera, Uniswapa i mreže Base, pa greška u njima može da utiče i na njega. Firma XORS je pregledala ugovore za lansiranje u oktobru i novembru 2026.',
       'Mreža Base može da stane, a Circle može da zamrzne USDC u pulu. I jedno i drugo može da zaustavi trgovanje. Vaš ODDEYE ostaje u vašem novčaniku.',
-      'Neki novi trik može da promakne proveri. Zato ona navodi i ono što nije mogla da pročita.',
       'Zakoni o tokenima razlikuju se od zemlje do zemlje i mogu da se promene. Prvo proverite zakon svoje zemlje.',
       'Pojaviće se kopije sa istim imenom. Verujte samo adresi na zvaničnom sajtu.',
     ],

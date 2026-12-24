@@ -194,7 +194,7 @@ export default {
   },
   quantum: {
     title: 'Kvant kompüterinə qarşı plan',
-    lead: 'Güclü bir kvant kompüteri nə vaxtsa pulqabının məxfi açarını tapa bilər. Bu gün heç bir kompüter bunu bacarmır. Base şəbəkəsindəki heç bir koin bundan təkbaşına qoruna bilməz, çünki əvvəlcə pulqabılar və şəbəkə dəyişməlidir. ODDEYE kvant kompüterinə davamlıdır demirik. Artıq nəyin edildiyini və növbəti addımları göstəririk.',
+    lead: 'Güclü bir kvant kompüteri nə vaxtsa pulqabının məxfi açarını tapa bilər. Bu gün heç bir kompüter bunu bacarmır. Base şəbəkəsindəki heç bir koin bundan təkbaşına qoruna bilməz, çünki əvvəlcə pulqabılar və şəbəkə dəyişməlidir. Artıq nəyin edildiyini və növbəti addımları göstəririk.',
     points: [
       ['Heç bir açar koin üzərində hakimiyyət vermir', 'Bir çox tokendə koin yaratmaq və ya satışı dayandırmaq üçün oğurlanmış bir açar kifayətdir. ODDEYE koinində belə açar yoxdur. Heç kim, heç bir kompüterlə, yeni koin yarada, satışı dayandıra və ya likvidliyi çıxara bilməz.'],
       ['Kəhrəba göz həmin açarı axtarır', 'Tokenin sahibi tək bir pulqabı olanda yoxlama sizi xəbərdar edir. Sahibin səlahiyyətlərindən istifadə etmək üçün oğruya yalnız həmin bir açar lazımdır.'],
@@ -220,9 +220,8 @@ export default {
     risks: [
       'Qiymət qalxa da, düşə də bilər. Qiymətlə bağlı heç bir vəd vermirik.',
       'Layihəni bir adam hazırlayır və o, işi dayandıra bilər. Kod açıqdır, başqaları davam etdirə bilər, koin isə bizsiz də işləyir.',
-      'ODDEYE Clanker, Uniswap və Base müqavilələrindən istifadə edir və oradakı bir qüsur ona təsir edə bilər. XORS şirkəti buraxılış müqavilələrini 2026-cı ilin oktyabr və noyabr aylarında yoxlayıb. Bəzi tapıntılar hələ açıqdır, ODDEYE koininin isə ayrıca yoxlaması yoxdur.',
+      'ODDEYE Clanker, Uniswap və Base müqavilələrindən istifadə edir və oradakı bir qüsur ona təsir edə bilər. XORS şirkəti buraxılış müqavilələrini 2026-cı ilin oktyabr və noyabr aylarında yoxlayıb.',
       'Base şəbəkəsi müvəqqəti dayana, Circle isə hovuzdakı USDC vəsaitini dondura bilər. Hər iki halda ticarət dayana bilər. ODDEYE koinləriniz pulqabınızda qalır.',
-      'Yoxlama yeni bir fəndi gözdən qaçıra bilər. Buna görə o, oxuya bilmədiklərini də sadalayır.',
       'Tokenlərlə bağlı qanunlar ölkədən ölkəyə fərqlənir və dəyişə bilər. Əvvəlcə öz ölkənizin qanununu yoxlayın.',
       'Eyni adlı nüsxələr peyda olacaq. Yalnız rəsmi saytdakı ünvana inanın.',
     ],

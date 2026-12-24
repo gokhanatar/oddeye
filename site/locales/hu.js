@@ -194,7 +194,7 @@ export default {
   },
   quantum: {
     title: 'Terv a kvantum\u00ADszámítógépekre',
-    lead: 'Egy erős kvantumszámítógép egy napon kiderítheti egy tárca privát kulcsát. Erre ma egyetlen gép sem képes. A Base hálózaton egyetlen érme sem tud ettől egymaga megvédeni, mert előbb a tárcáknak és a hálózatnak kell változniuk. Nem fogjuk azt állítani, hogy az ODDEYE kvantumbiztos. Megmutatjuk, mi készült el már, és mi következik.',
+    lead: 'Egy erős kvantumszámítógép egy napon kiderítheti egy tárca privát kulcsát. Erre ma egyetlen gép sem képes. A Base hálózaton egyetlen érme sem tud ettől egymaga megvédeni, mert előbb a tárcáknak és a hálózatnak kell változniuk. Megmutatjuk, mi készült el már, és mi következik.',
     points: [
       ['Nincs olyan kulcs, amely uralná az érmét', 'Sok tokennél egyetlen ellopott kulcs is elég ahhoz, hogy valaki érméket gyártson vagy leállítsa az eladást. Az ODDEYE-nak nincs ilyen kulcsa. Senki, semmilyen számítógéppel nem gyárthat érmét, nem állíthatja le az eladást, és nem veheti ki a likviditást.'],
       ['A borostyánszínű szem épp ezt a kulcsot keresi', 'Az ellenőrzés figyelmeztet, ha egy tokennek egyetlen tárca a tulajdonosa. Egy tolvajnak csak ez az egy kulcs kell, hogy élhessen a tulajdonos jogosultságaival.'],
@@ -220,9 +220,8 @@ export default {
     risks: [
       'Az ár felfelé és lefelé is mehet. Az árra nem teszünk ígéretet.',
       'A projektet egyetlen ember építi, és abbahagyhatja. A kód nyílt, így mások folytathatják, az érme pedig nélkülünk is működik.',
-      'Az ODDEYE a Clanker, a Uniswap és a Base szerződéseit használja, és az ezekben lévő hiba őt is érintheti. Az XORS cég 2026 októberében és novemberében vizsgálta át az indító szerződéseket. Néhány észrevétel még nyitott, és az ODDEYE-nak nincs saját átvizsgálása.',
+      'Az ODDEYE a Clanker, a Uniswap és a Base szerződéseit használja, és az ezekben lévő hiba őt is érintheti. Az XORS cég 2026 októberében és novemberében vizsgálta át az indító szerződéseket.',
       'A Base hálózat leállhat, a Circle pedig befagyaszthatja a poolban lévő USDC-t. Bármelyik leállíthatja a kereskedést. Az ODDEYE-d a tárcádban marad.',
-      'Az ellenőrzés elnézhet egy új trükköt. Ezért azt is felsorolja, amit nem tudott kiolvasni.',
       'A tokenekre vonatkozó törvények országonként eltérnek, és változhatnak. Előbb nézz utána a rád érvényes szabályoknak.',
       'Azonos nevű másolatok fognak felbukkanni. Csak a hivatalos oldalon lévő címben bízz.',
     ],

@@ -194,7 +194,7 @@ export default {
   },
   quantum: {
     title: 'Rencana menghadapi komputer kuantum',
-    lead: 'Suatu hari, komputer kuantum yang kuat mungkin bisa menemukan kunci rahasia sebuah dompet. Saat ini belum ada mesin yang mampu. Tidak ada koin di Base yang bisa melindungi dirinya sendiri dari ancaman ini, karena dompet dan jaringannya harus berubah lebih dulu. Kami tidak akan mengatakan bahwa ODDEYE tahan kuantum. Kami tunjukkan apa yang sudah dilakukan dan apa langkah berikutnya.',
+    lead: 'Suatu hari, komputer kuantum yang kuat mungkin bisa menemukan kunci rahasia sebuah dompet. Saat ini belum ada mesin yang mampu. Tidak ada koin di Base yang bisa melindungi dirinya sendiri dari ancaman ini, karena dompet dan jaringannya harus berubah lebih dulu. Kami tunjukkan apa yang sudah dilakukan dan apa langkah berikutnya.',
     points: [
       ['Tidak ada kunci yang bisa mengambil alih koin ini', 'Pada banyak token, satu kunci curian sudah cukup untuk mencetak koin atau menghentikan penjualan. ODDEYE tidak punya kunci seperti itu. Tidak ada yang bisa mencetak, menghentikan, atau menarik likuiditas, dengan komputer apa pun.'],
       ['Mata kuning mencari kunci itu', 'Pemeriksaan ini memperingatkan Anda jika sebuah token dimiliki satu dompet. Pencuri hanya perlu satu kunci itu untuk memakai wewenang pemiliknya.'],
@@ -220,9 +220,8 @@ export default {
     risks: [
       'Harga bisa naik atau turun. Kami tidak menjanjikan harga apa pun.',
       'Proyek ini dikerjakan satu orang yang bisa saja berhenti. Kodenya terbuka, jadi orang lain bisa melanjutkan, dan koinnya tetap berjalan tanpa kami.',
-      'ODDEYE memakai kontrak milik Clanker, Uniswap, dan Base, dan kesalahan di sana bisa berdampak padanya. Perusahaan XORS meninjau kontrak peluncuran pada Oktober dan November 2026. Sebagian temuan masih terbuka, dan ODDEYE belum punya tinjauan sendiri.',
+      'ODDEYE memakai kontrak milik Clanker, Uniswap, dan Base, dan kesalahan di sana bisa berdampak padanya. Perusahaan XORS meninjau kontrak peluncuran pada Oktober dan November 2026.',
       'Jaringan Base bisa berhenti sementara, dan Circle bisa membekukan USDC di pool. Keduanya bisa menghentikan perdagangan. ODDEYE Anda tetap ada di dompet Anda.',
-      'Pemeriksaan ini bisa melewatkan trik baru. Karena itu, hal yang tidak bisa dibacanya juga dicantumkan.',
       'Aturan hukum soal token berbeda di tiap negara dan bisa berubah. Cek dulu hukum di negara Anda.',
       'Akan muncul tiruan dengan nama yang sama. Percayai hanya alamat di situs resmi.',
     ],

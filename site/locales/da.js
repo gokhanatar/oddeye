@@ -342,7 +342,7 @@ export default {
   },
   quantum: {
     title: 'Planen for kvantecomputere',
-    lead: 'En stærk kvantecomputer kan en dag finde den hemmelige nøgle til en wallet. Ingen maskine kan det i dag. Ingen coin på Base kan alene sikre sig mod det, for wallets og netværket skal ændres først. Vi vil ikke sige, at ODDEYE er kvantesikker. Vi viser dig, hvad der allerede er gjort, og hvad der kommer.',
+    lead: 'En stærk kvantecomputer kan en dag finde den hemmelige nøgle til en wallet. Ingen maskine kan det i dag. Ingen coin på Base kan alene sikre sig mod det, for wallets og netværket skal ændres først. Vi viser dig, hvad der allerede er gjort, og hvad der kommer.',
     points: [
       ['Ingen nøgle kan overtage coinen', 'I mange tokens er én stjålet nøgle nok til at lave nye coins eller stoppe salg. ODDEYE har ingen sådan nøgle. Ingen kan lave nye, stoppe salg eller tage likviditeten ud, uanset hvilken computer de har.'],
       ['Det ravgule øje leder efter den nøgle', 'Tjekket advarer dig, når én wallet ejer en token. En tyv skal kun bruge den ene nøgle for at få ejerens beføjelser.'],
@@ -373,9 +373,8 @@ export default {
     risks: [
       "Prisen kan gå op eller ned. Vi lover ingen pris.",
       "Én person bygger projektet og kan stoppe. Koden er åben, så andre kan fortsætte, og coinen virker uden os.",
-      "ODDEYE bruger kontrakterne fra Clanker, Uniswap og Base, og en fejl der kan påvirke den. Firmaet XORS gennemgik lanceringskontrakterne i oktober og november 2026. Nogle fund er stadig åbne, og selve ODDEYE er ikke blevet gennemgået.",
+      "ODDEYE bruger kontrakterne fra Clanker, Uniswap og Base, og en fejl der kan påvirke den. Firmaet XORS gennemgik lanceringskontrakterne i oktober og november 2026.",
       "Base-netværket kan gå i stå, og Circle kan fryse USDC i poolen. Begge dele kan stoppe handlen. Dine ODDEYE bliver i din wallet.",
-      "Tjekket kan overse et nyt trick. Derfor viser det også, hvad det ikke kunne læse.",
       'Love om tokens er forskellige fra land til land og kan ændre sig. Tjek først reglerne der, hvor du bor.',
       'Der vil dukke kopier op med samme navn. Stol kun på adressen på den officielle side.',
     ],

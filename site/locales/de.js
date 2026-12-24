@@ -342,7 +342,7 @@ export default {
   },
   quantum: {
     title: 'Der Quantencomputer-Plan',
-    lead: 'Ein starker Quantencomputer könnte eines Tages den geheimen Schlüssel einer Wallet finden. Heute kann das keine Maschine. Kein Coin auf Base kann sich allein davor schützen, denn zuerst müssen sich die Wallets und das Netzwerk ändern. Wir werden dir nicht erzählen, dass ODDEYE quantensicher ist. Wir zeigen dir, was schon getan ist und was als Nächstes kommt.',
+    lead: 'Ein starker Quantencomputer könnte eines Tages den geheimen Schlüssel einer Wallet finden. Heute kann das keine Maschine. Kein Coin auf Base kann sich allein davor schützen, denn zuerst müssen sich die Wallets und das Netzwerk ändern. Wir zeigen dir, was schon getan ist und was als Nächstes kommt.',
     points: [
       ['Kein Schlüssel kann den Coin übernehmen', 'Bei vielen Token reicht ein gestohlener Schlüssel, um neue Coins zu erzeugen oder Verkäufe zu stoppen. ODDEYE hat keinen solchen Schlüssel. Niemand kann Coins erzeugen, Verkäufe stoppen oder die Liquidität abziehen, egal mit welchem Computer.'],
       ['Das bernsteinfarbene Auge sucht diesen Schlüssel', 'Der Check warnt dich, wenn ein Token eine einzelne Wallet als Eigentümer hat. Ein Dieb braucht nur diesen einen Schlüssel, um die Rechte des Eigentümers zu nutzen.'],
@@ -373,9 +373,8 @@ export default {
     risks: [
       "Der Preis kann steigen oder fallen. Wir versprechen keinen Preis.",
       "Eine Person baut das Projekt und kann aufhören. Der Code ist offen, also können andere weitermachen, und der Coin funktioniert auch ohne uns.",
-      "ODDEYE nutzt die Contracts von Clanker, Uniswap und Base, und ein Fehler dort kann den Coin treffen. Die Firma XORS hat die Launch-Contracts im Oktober und November 2026 geprüft. Einige Befunde sind noch offen, und ODDEYE selbst wurde nicht einzeln geprüft.",
+      "ODDEYE nutzt die Contracts von Clanker, Uniswap und Base, und ein Fehler dort kann den Coin treffen. Die Firma XORS hat die Launch-Contracts im Oktober und November 2026 geprüft.",
       "Das Base-Netzwerk kann pausieren, und Circle kann die USDC im Pool einfrieren. Beides kann den Handel stoppen. Deine ODDEYE bleiben in deiner Wallet.",
-      "Der Check kann einen neuen Trick übersehen. Deshalb zeigt er auch, was er nicht lesen konnte.",
       'Gesetze zu Token sind von Land zu Land verschieden und können sich ändern. Prüfe zuerst die Gesetze in deinem Land.',
       'Es werden Kopien mit demselben Namen auftauchen. Vertraue nur der Adresse auf der offiziellen Website.',
     ],

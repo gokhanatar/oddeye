@@ -342,7 +342,7 @@ export default {
   },
   quantum: {
     title: 'Il piano per i computer quantistici',
-    lead: 'Un potente computer quantistico un giorno potrebbe trovare la chiave segreta di un wallet. Oggi nessuna macchina può farlo. Nessuna moneta su Base può proteggersi da sola, perché prima devono cambiare i wallet e la rete. Non ti diremo che ODDEYE è a prova di computer quantistico. Ti mostriamo cosa è già stato fatto e cosa viene dopo.',
+    lead: 'Un potente computer quantistico un giorno potrebbe trovare la chiave segreta di un wallet. Oggi nessuna macchina può farlo. Nessuna moneta su Base può proteggersi da sola, perché prima devono cambiare i wallet e la rete. Ti mostriamo cosa è già stato fatto e cosa viene dopo.',
     points: [
       ['Nessuna chiave dà il controllo della moneta', 'In molti token basta una sola chiave rubata per creare nuovi token o bloccare le vendite. ODDEYE non ha una chiave del genere. Nessuno può creare token, bloccare le vendite o rimuovere la liquidità, con nessun computer.'],
       ["L'occhio ambra cerca quella chiave", "Il controllo ti avvisa quando un solo wallet è proprietario di un token. A un ladro basta quell'unica chiave per usare i poteri del proprietario."],
@@ -373,9 +373,8 @@ export default {
     risks: [
       "Il prezzo può salire o scendere. Non promettiamo alcun prezzo.",
       "Una sola persona sviluppa il progetto e può smettere. Il codice è aperto, quindi altri possono continuare, e la moneta funziona anche senza di noi.",
-      "ODDEYE usa i contratti di Clanker, Uniswap e Base, e un difetto in uno di questi può avere effetti su ODDEYE. La società XORS ha esaminato i contratti di lancio a ottobre e novembre 2026. Alcuni problemi sono ancora aperti, e ODDEYE non è stato esaminato separatamente.",
+      "ODDEYE usa i contratti di Clanker, Uniswap e Base, e un difetto in uno di questi può avere effetti su ODDEYE. La società XORS ha esaminato i contratti di lancio a ottobre e novembre 2026.",
       "La rete Base può fermarsi, e Circle può congelare gli USDC nella pool. Entrambe le cose possono bloccare gli scambi. I tuoi ODDEYE restano nel tuo wallet.",
-      "Un trucco nuovo può sfuggire al controllo. Per questo mostra anche ciò che non è riuscito a leggere.",
       'Le leggi sui token variano da paese a paese e possono cambiare. Controlla prima la legge del tuo paese.',
       "Compariranno copie con lo stesso nome. Fidati solo dell'indirizzo sul sito ufficiale.",
     ],

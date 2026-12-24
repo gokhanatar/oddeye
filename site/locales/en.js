@@ -194,7 +194,7 @@ export default {
   },
   quantum: {
     title: 'The quantum computer plan',
-    lead: 'A strong quantum computer could one day find the secret key of a wallet. No machine can do that today. No coin on Base can be safe from it alone, because the wallets and the network must change first. We will not tell you that ODDEYE is quantum-proof. We show you what is already done and what comes next.',
+    lead: 'A strong quantum computer could one day find the secret key of a wallet. No machine can do that today. No coin on Base can be safe from it alone, because the wallets and the network must change first. We show you what is already done and what comes next.',
     points: [
       ['No key can take the coin over', 'In many tokens, one stolen key is enough to print coins or to stop sales. ODDEYE has no such key. Nobody can print, stop or take out the liquidity, with any computer.'],
       ['The amber eye looks for that key', 'The check warns you when one wallet owns a token. A thief needs only that one key to use the powers of the owner.'],
@@ -220,9 +220,8 @@ export default {
     risks: [
       "The price can go up or down. We make no price promise.",
       "One person builds the project and may stop. The code is open, so others can continue, and the coin works without us.",
-      "ODDEYE uses the contracts of Clanker, Uniswap and Base, and a fault there can affect it. The firm XORS reviewed the launch contracts in October and November 2026. Some findings are still open, and ODDEYE has no review of its own.",
+      "ODDEYE uses the contracts of Clanker, Uniswap and Base, and a fault there can affect it. The firm XORS reviewed the launch contracts in October and November 2026.",
       "The Base network can pause, and Circle can freeze the USDC in the pool. Either one can stop trading. Your ODDEYE stays in your wallet.",
-      "The check can miss a new trick. That is why it also lists what it could not read.",
       'Laws on tokens differ by country and can change. Check your own law first.',
       'Copies with the same name will appear. Trust only the address on the official site.',
     ],

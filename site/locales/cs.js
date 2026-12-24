@@ -194,7 +194,7 @@ export default {
   },
   quantum: {
     title: 'Plán pro kvantové počítače',
-    lead: 'Silný kvantový počítač by jednou mohl odhalit soukromý klíč peněženky. Dnes to žádný stroj neumí. Žádná mince na Base se před tím nemůže ochránit sama, protože se nejdřív musí změnit peněženky a síť. Nebudeme vám tvrdit, že ODDEYE je odolný vůči kvantovým počítačům. Ukážeme vám, co už je hotovo a co přijde dál.',
+    lead: 'Silný kvantový počítač by jednou mohl odhalit soukromý klíč peněženky. Dnes to žádný stroj neumí. Žádná mince na Base se před tím nemůže ochránit sama, protože se nejdřív musí změnit peněženky a síť. Ukážeme vám, co už je hotovo a co přijde dál.',
     points: [
       ['Žádný klíč nedokáže minci ovládnout', 'U mnoha tokenů stačí jeden ukradený klíč k tisku mincí nebo zastavení prodeje. ODDEYE žádný takový klíč nemá. Nikdo, s žádným počítačem, nemůže tisknout mince, zastavit obchodování ani vybrat likviditu.'],
       ['Jantarové oko takový klíč hledá', 'Kontrola vás upozorní, když token vlastní jedna peněženka. Zloději stačí jediný tento klíč, aby mohl využít pravomoci vlastníka.'],
@@ -220,9 +220,8 @@ export default {
     risks: [
       'Cena může jít nahoru i dolů. Žádnou cenu neslibujeme.',
       'Projekt staví jeden člověk a může skončit. Kód je otevřený, takže mohou pokračovat jiní, a mince funguje i bez nás.',
-      'ODDEYE používá kontrakty Clankeru, Uniswapu a Base a chyba v nich ho může zasáhnout. Firma XORS posoudila spouštěcí kontrakty v říjnu a listopadu 2026. Některé nálezy jsou stále otevřené a ODDEYE vlastním posouzením neprošel.',
+      'ODDEYE používá kontrakty Clankeru, Uniswapu a Base a chyba v nich ho může zasáhnout. Firma XORS posoudila spouštěcí kontrakty v říjnu a listopadu 2026.',
       'Síť Base se může zastavit a Circle může zmrazit USDC v poolu. Obojí může zastavit obchodování. Vaše tokeny ODDEYE zůstanou ve vaší peněžence.',
-      'Kontrole může uniknout nový trik. Proto také vypisuje, co se jí nepodařilo přečíst.',
       'Zákony o tokenech se v jednotlivých zemích liší a mohou se měnit. Nejdřív si ověřte, co platí u vás.',
       'Objeví se kopie se stejným názvem. Věřte jen adrese na oficiálním webu.',
     ],

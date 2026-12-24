@@ -194,7 +194,7 @@ export default {
   },
   quantum: {
     title: 'Ang plano para sa quantum computer',
-    lead: 'Balang araw, baka mahanap ng isang malakas na quantum computer ang secret key ng isang wallet. Walang makinang makakagawa nito ngayon. Hindi ito kayang labanan ng isang coin sa Base nang mag-isa, dahil ang mga wallet at ang network muna ang kailangang magbago. Hindi namin sasabihing quantum-proof ang ODDEYE. Ipapakita namin kung ano na ang nagawa at kung ano ang susunod.',
+    lead: 'Balang araw, baka mahanap ng isang malakas na quantum computer ang secret key ng isang wallet. Walang makinang makakagawa nito ngayon. Hindi ito kayang labanan ng isang coin sa Base nang mag-isa, dahil ang mga wallet at ang network muna ang kailangang magbago. Ipapakita namin kung ano na ang nagawa at kung ano ang susunod.',
     points: [
       ['Walang susi na makakaagaw sa coin', 'Sa maraming token, sapat na ang isang nanakaw na susi para gumawa ng coin o ihinto ang bentahan. Walang ganoong susi ang ODDEYE. Walang makakagawa ng dagdag na coin, makakapagpahinto ng bentahan o makakapag-alis ng liquidity, gamit ang kahit anong computer.'],
       ['Ang susing iyon ang hinahanap ng dilaw na mata', 'Binabalaan ka ng check kapag isang wallet ang may-ari ng token. Iisang susi lang ang kailangan ng magnanakaw para magamit ang kapangyarihan ng may-ari.'],
@@ -220,9 +220,8 @@ export default {
     risks: [
       'Puwedeng tumaas o bumaba ang presyo. Wala kaming ipinapangako tungkol sa presyo.',
       'Isang tao ang gumagawa ng proyekto at puwede siyang tumigil. Bukas ang code, kaya puwede itong ituloy ng iba, at gumagana ang coin kahit wala kami.',
-      'Gumagamit ang ODDEYE ng mga kontrata ng Clanker, Uniswap at Base, at puwede itong maapektuhan ng problema roon. Ni-review ng kumpanyang XORS ang mga kontrata ng launch noong Oktubre at Nobyembre 2026. May ilang finding na hindi pa nareresolba, at wala pang sariling review ang ODDEYE.',
+      'Gumagamit ang ODDEYE ng mga kontrata ng Clanker, Uniswap at Base, at puwede itong maapektuhan ng problema roon. Ni-review ng kumpanyang XORS ang mga kontrata ng launch noong Oktubre at Nobyembre 2026.',
       'Puwedeng huminto pansamantala ang Base network, at puwedeng i-freeze ng Circle ang USDC sa pool. Alinman sa dalawa ay makakapagpahinto ng trading. Mananatili sa wallet mo ang ODDEYE mo.',
-      'Puwedeng makalusot sa check ang isang bagong trick. Kaya inililista rin nito ang hindi nito nabasa.',
       'Iba-iba sa bawat bansa ang mga batas tungkol sa token at puwedeng magbago. Alamin muna ang batas sa inyo.',
       'May lalabas na mga kopya na pareho ang pangalan. Magtiwala lang sa address sa opisyal na site.',
     ],

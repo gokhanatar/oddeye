@@ -342,7 +342,7 @@ export default {
   },
   quantum: {
     title: "Le plan face à l'ordinateur quantique",
-    lead: "Un ordinateur quantique puissant pourrait un jour trouver la clé secrète d'un portefeuille. Aucune machine n'en est capable aujourd'hui. Aucune crypto sur Base ne peut s'en protéger seule, car les portefeuilles et le réseau doivent d'abord changer. Nous ne vous dirons pas qu'ODDEYE est à l'épreuve du quantique. Nous vous montrons ce qui est déjà fait et ce qui vient ensuite.",
+    lead: "Un ordinateur quantique puissant pourrait un jour trouver la clé secrète d'un portefeuille. Aucune machine n'en est capable aujourd'hui. Aucune crypto sur Base ne peut s'en protéger seule, car les portefeuilles et le réseau doivent d'abord changer. Nous vous montrons ce qui est déjà fait et ce qui vient ensuite.",
     points: [
       ["Aucune clé ne permet de prendre le contrôle de la crypto", "Pour beaucoup de tokens, une seule clé volée suffit pour créer de nouveaux tokens ou bloquer les ventes. ODDEYE n'a pas de clé de ce genre. Personne ne peut créer de tokens, bloquer les ventes ou retirer la liquidité, quel que soit l'ordinateur."],
       ["L'œil ambre cherche cette clé", "La vérification vous avertit quand un seul portefeuille est propriétaire d'un token. Un voleur n'a besoin que de cette seule clé pour utiliser les pouvoirs du propriétaire."],
@@ -373,9 +373,8 @@ export default {
     risks: [
       "Le prix peut monter ou baisser. Nous ne promettons aucun prix.",
       "Une seule personne développe le projet et peut s'arrêter. Le code est ouvert, donc d'autres peuvent continuer, et le token fonctionne sans nous.",
-      "ODDEYE utilise les contrats de Clanker, d'Uniswap et de Base, et un défaut dans l'un d'eux peut l'affecter. La société XORS a examiné les contrats de lancement en octobre et novembre 2026. Certains points restent ouverts, et ODDEYE n'a pas été examiné séparément.",
+      "ODDEYE utilise les contrats de Clanker, d'Uniswap et de Base, et un défaut dans l'un d'eux peut l'affecter. La société XORS a examiné les contrats de lancement en octobre et novembre 2026.",
       "Le réseau Base peut s'arrêter un moment, et Circle peut geler les USDC du pool. L'un ou l'autre peut bloquer les échanges. Vos ODDEYE restent dans votre portefeuille.",
-      "La vérification peut passer à côté d'une nouvelle ruse. C'est pourquoi elle affiche aussi ce qu'elle n'a pas pu lire.",
       "Les lois sur les tokens varient selon les pays et peuvent changer. Vérifiez d'abord la loi de votre pays.",
       "Des copies portant le même nom apparaîtront. Ne faites confiance qu'à l'adresse du site officiel.",
     ],

@@ -194,7 +194,7 @@ export default {
   },
   quantum: {
     title: 'Kvantarvuti plaan',
-    lead: 'Võimas kvantarvuti võib ühel päeval leida rahakoti salajase võtme. Täna ei suuda seda ükski masin. Ükski Base’i võrgu münt ei saa end selle eest üksi kaitsta, sest enne peavad muutuma rahakotid ja võrk. Me ei hakka sulle väitma, et ODDEYE on kvantkindel. Näitame, mis on juba tehtud ja mis tuleb järgmisena.',
+    lead: 'Võimas kvantarvuti võib ühel päeval leida rahakoti salajase võtme. Täna ei suuda seda ükski masin. Ükski Base’i võrgu münt ei saa end selle eest üksi kaitsta, sest enne peavad muutuma rahakotid ja võrk. Näitame, mis on juba tehtud ja mis tuleb järgmisena.',
     points: [
       ['Ükski võti ei anna mündi üle võimu', 'Paljude tokenite puhul piisab ühest varastatud võtmest, et münte juurde teha või müük peatada. ODDEYE mündil sellist võtit pole. Keegi ei saa ühegi arvutiga münte juurde teha, müüki peatada ega likviidsust välja võtta.'],
       ['Merevaigukarva silm otsib seda võtit', 'Kontroll hoiatab sind, kui tokeni omanik on üksainus rahakott. Vargal on omaniku volituste kasutamiseks vaja ainult seda ühte võtit.'],
@@ -220,9 +220,8 @@ export default {
     risks: [
       'Hind võib tõusta või langeda. Me ei anna hinna kohta mingeid lubadusi.',
       'Projekti ehitab üks inimene, kes võib selle pooleli jätta. Kood on avalik, nii et teised saavad jätkata, ja münt töötab ka ilma meieta.',
-      'ODDEYE kasutab Clankeri, Uniswapi ja Base’i lepinguid ning viga neis võib seda mõjutada. Ettevõte XORS vaatas käivituslepingud üle 2026. aasta oktoobris ja novembris. Mõni leid on veel lahtine ja ODDEYE münti pole eraldi üle vaadatud.',
+      'ODDEYE kasutab Clankeri, Uniswapi ja Base’i lepinguid ning viga neis võib seda mõjutada. Ettevõte XORS vaatas käivituslepingud üle 2026. aasta oktoobris ja novembris.',
       'Base’i võrk võib seisma jääda ja Circle võib kogumis oleva USDC külmutada. Kumbki neist võib kauplemise peatada. Sinu ODDEYE mündid jäävad sinu rahakotti.',
-      'Mõni uus trikk võib kontrollil märkamata jääda. Seepärast näitab see ka seda, mida tal lugeda ei õnnestunud.',
       'Tokeneid puudutavad seadused on riigiti erinevad ja võivad muutuda. Uuri enne, mida ütleb sinu riigi seadus.',
       'Sama nimega koopiaid tekib kindlasti. Usalda ainult ametlikul lehel olevat aadressi.',
     ],

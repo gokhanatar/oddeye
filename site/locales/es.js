@@ -342,7 +342,7 @@ export default {
   },
   quantum: {
     title: 'El plan ante la computación cuántica',
-    lead: 'Una computadora cuántica potente podría algún día encontrar la clave secreta de una wallet. Hoy ninguna máquina puede hacerlo. Ninguna moneda en Base puede protegerse de ello por sí sola, porque antes tienen que cambiar las wallets y la red. No te vamos a decir que ODDEYE es resistente a la computación cuántica. Te mostramos lo que ya está hecho y lo que viene después.',
+    lead: 'Una computadora cuántica potente podría algún día encontrar la clave secreta de una wallet. Hoy ninguna máquina puede hacerlo. Ninguna moneda en Base puede protegerse de ello por sí sola, porque antes tienen que cambiar las wallets y la red. Te mostramos lo que ya está hecho y lo que viene después.',
     points: [
       ['Ninguna clave puede apoderarse de la moneda', 'En muchos tokens, basta una sola clave robada para crear más monedas o detener las ventas. ODDEYE no tiene esa clave. Nadie puede crear monedas, detener las ventas ni retirar la liquidez, con ninguna computadora.'],
       ['El ojo ámbar busca esa clave', 'La revisión te avisa cuando una sola wallet es la dueña de un token. Un ladrón solo necesita esa clave para usar los poderes del dueño.'],
@@ -373,9 +373,8 @@ export default {
     risks: [
       "El precio puede subir o bajar. No prometemos ningún precio.",
       "Una sola persona construye el proyecto y puede dejarlo. El código es abierto, así que otros pueden seguir, y la moneda funciona sin nosotros.",
-      "ODDEYE usa los contratos de Clanker, Uniswap y Base, y un fallo allí puede afectarla. La empresa XORS revisó los contratos de lanzamiento en octubre y noviembre de 2026. Algunos hallazgos siguen abiertos, y ODDEYE no tiene una revisión propia.",
+      "ODDEYE usa los contratos de Clanker, Uniswap y Base, y un fallo allí puede afectarla. La empresa XORS revisó los contratos de lanzamiento en octubre y noviembre de 2026.",
       "La red Base puede detenerse, y Circle puede congelar los USDC del pool. Cualquiera de las dos cosas puede parar las compras y ventas. Tus ODDEYE siguen en tu wallet.",
-      "La revisión puede pasar por alto un truco nuevo. Por eso también muestra lo que no pudo leer.",
       'Las leyes sobre tokens cambian según el país y con el tiempo. Consulta primero la tuya.',
       'Aparecerán copias con el mismo nombre. Confía solo en la dirección del sitio oficial.',
     ],

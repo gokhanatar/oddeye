@@ -194,7 +194,7 @@ export default {
   },
   quantum: {
     title: 'Plāns kvantu datoru laikmetam',
-    lead: 'Jaudīgs kvantu dators kādu dienu varētu atrast maka slepeno atslēgu. Šodien to nespēj neviena mašīna. Neviena monēta „Base” tīklā viena pati nevar no tā pasargāties, jo vispirms jāmainās makiem un tīklam. Mēs neteiksim, ka ODDEYE ir droša pret kvantu datoriem. Parādīsim, kas jau ir izdarīts un kas sekos.',
+    lead: 'Jaudīgs kvantu dators kādu dienu varētu atrast maka slepeno atslēgu. Šodien to nespēj neviena mašīna. Neviena monēta „Base” tīklā viena pati nevar no tā pasargāties, jo vispirms jāmainās makiem un tīklam. Parādīsim, kas jau ir izdarīts un kas sekos.',
     points: [
       ['Neviena atslēga nevar pārņemt monētu', 'Daudziem žetoniem pietiek ar vienu nozagtu atslēgu, lai sadrukātu monētas vai apturētu pārdošanu. ODDEYE šādas atslēgas nav. Neviens ne ar kādu datoru nevar tās sadrukāt, apturēt tirdzniecību vai izņemt likviditāti.'],
       ['Dzintara acs meklē šādu atslēgu', 'Pārbaude brīdina, ja žetonu pārvalda viens maks. Zaglim vajag tikai šo vienu atslēgu, lai izmantotu īpašnieka pilnvaras.'],
@@ -220,9 +220,8 @@ export default {
     risks: [
       'Cena var kāpt vai kristies. Cenu mēs nesolām.',
       'Projektu veido viens cilvēks, kurš var pārtraukt darbu. Kods ir atvērts, tāpēc darbu var turpināt citi, un monēta darbojas arī bez mums.',
-      'ODDEYE izmanto „Clanker”, „Uniswap” un „Base” līgumus, un kļūda tajos var to ietekmēt. Uzņēmums XORS palaišanas līgumus izvērtēja 2026. gada oktobrī un novembrī. Dažas nepilnības vēl nav novērstas, un pašai ODDEYE atsevišķa izvērtējuma nav.',
+      'ODDEYE izmanto „Clanker”, „Uniswap” un „Base” līgumus, un kļūda tajos var to ietekmēt. Uzņēmums XORS palaišanas līgumus izvērtēja 2026. gada oktobrī un novembrī.',
       '„Base” tīkls var apstāties, un „Circle” var iesaldēt pūlā esošos USDC. Jebkurš no šiem notikumiem var apturēt tirdzniecību. Jūsu ODDEYE paliek jūsu makā.',
-      'Pārbaude var nepamanīt jaunu triku. Tāpēc tā uzskaita arī to, ko neizdevās nolasīt.',
       'Likumi par žetoniem dažādās valstīs atšķiras un var mainīties. Vispirms noskaidrojiet, kas ir spēkā jūsu valstī.',
       'Parādīsies kopijas ar tādu pašu nosaukumu. Uzticieties tikai adresei, kas norādīta oficiālajā vietnē.',
     ],

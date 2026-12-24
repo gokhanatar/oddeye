@@ -194,7 +194,7 @@ export default {
   },
   quantum: {
     title: 'Načrt za kvantne računalnike',
-    lead: 'Zmogljiv kvantni računalnik bi lahko nekega dne odkril skrivni ključ denarnice. Danes tega ne zmore noben stroj. Noben kovanec v omrežju Base se pred tem ne more zavarovati sam, ker se morajo najprej spremeniti denarnice in omrežje. Ne bomo vam govorili, da je ODDEYE odporen proti kvantnim računalnikom. Pokažemo vam, kaj je že narejeno in kaj sledi.',
+    lead: 'Zmogljiv kvantni računalnik bi lahko nekega dne odkril skrivni ključ denarnice. Danes tega ne zmore noben stroj. Noben kovanec v omrežju Base se pred tem ne more zavarovati sam, ker se morajo najprej spremeniti denarnice in omrežje. Pokažemo vam, kaj je že narejeno in kaj sledi.',
     points: [
       ['Noben ključ ne daje oblasti nad kovancem', 'Pri številnih žetonih je en sam ukraden ključ dovolj, da nekdo izda nove kovance ali ustavi prodajo. ODDEYE takega ključa nima. Z nobenim računalnikom ni mogoče izdati novih kovancev, ustaviti prodaje ali odnesti likvidnosti.'],
       ['Jantarno oko išče prav tak ključ', 'Preverjanje vas opozori, kadar je lastnica žetona ena sama denarnica. Tat potrebuje le ta en ključ, da lahko uporablja lastnikova pooblastila.'],
@@ -220,9 +220,8 @@ export default {
     risks: [
       'Cena lahko zraste ali pade. Cene ne obljubljamo.',
       'Projekt gradi en sam človek, ki lahko preneha delati na njem. Koda je odprta, zato jo lahko nadaljujejo drugi, kovanec pa deluje tudi brez nas.',
-      'ODDEYE uporablja pogodbe Clankerja, Uniswapa in omrežja Base, zato ga lahko prizadene napaka v njih. Podjetje XORS je pogodbe za lansiranje pregledalo oktobra in novembra 2026. Nekatere ugotovitve so še odprte, ODDEYE pa nima lastnega pregleda.',
+      'ODDEYE uporablja pogodbe Clankerja, Uniswapa in omrežja Base, zato ga lahko prizadene napaka v njih. Podjetje XORS je pogodbe za lansiranje pregledalo oktobra in novembra 2026.',
       'Omrežje Base se lahko ustavi, Circle pa lahko zamrzne USDC v bazenu. Eno ali drugo lahko ustavi trgovanje. Vaš ODDEYE ostane v vaši denarnici.',
-      'Preverjanje lahko spregleda nov trik. Zato našteje tudi tisto, česar ni moglo prebrati.',
       'Zakoni o žetonih se med državami razlikujejo in se lahko spremenijo. Najprej preverite zakon svoje države.',
       'Pojavile se bodo kopije z enakim imenom. Zaupajte samo naslovu na uradni strani.',
     ],
