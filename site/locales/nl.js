@@ -467,7 +467,6 @@ export default {
       ['Kan een kwantumcomputer mijn ODDEYE stelen?', "Vandaag niet, want zo'n machine bestaat nog niet. In de toekomst kan die een gevaar zijn voor elke wallet van nu, met welke coin er ook in zit. De uitweg is een wallet met kwantumveilige handtekeningen. Lees het kwantumgedeelte op deze pagina."],
       ['Kan ik ODDEYE krijgen in het spel?', 'Nog niet. Het spel werkt, maar de munten hebben vandaag geen waarde. Na de lancering kan er een kleine beloning komen. De munten zijn puur geluk, een server loot ze en een mens controleert elke uitbetaling.'],
       ['Iemand bood me een vroege plek of een bonus aan. Is dat echt?', 'Nee. Er is geen presale, geen bonus en geen airdrop. Wij sturen nooit als eerste een bericht en we vragen nooit om een geheime herstelzin.'],
-      ['Is een token veilig als het amberkleurige oog niets vindt?', 'Niet zeker. De check kan een nieuwe truc missen. Lees ook de open vragen.'],
     ],
   },
   footer: {

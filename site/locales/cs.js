@@ -294,7 +294,6 @@ export default {
       ['Může mi kvantový počítač ukrást ODDEYE?', 'Dnes ne, protože žádný takový stroj ještě neexistuje. V budoucnu by mohl ohrozit každou dnešní peněženku s jakoukoli mincí. Východiskem je peněženka s kvantově odolnými podpisy. Přečtěte si na této stránce část o kvantových počítačích.'],
       ['Mohu si ve hře vydělat ODDEYE?', 'Zatím ne. Hra funguje, ale její mince dnes nemají žádnou hodnotu. Po spuštění se může otevřít malá odměna. O mincích rozhoduje štěstí, losuje je server a každou výplatu kontroluje člověk.'],
       ['Někdo mi nabídl přednostní místo nebo bonus. Je to pravda?', 'Ne. Žádný předprodej, bonus ani airdrop neexistuje. Nikdy nepíšeme první a nikdy nechceme seed frázi.'],
-      ['Je token bezpečný, když jantarové oko nic nenajde?', 'Jistota to není. Kontrole může uniknout nový trik. Přečtěte si i otevřené otázky.'],
     ],
   },
   footer: {

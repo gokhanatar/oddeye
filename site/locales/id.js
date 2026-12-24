@@ -294,7 +294,6 @@ export default {
       ['Bisakah komputer kuantum mencuri ODDEYE saya?', 'Saat ini tidak, karena mesin seperti itu belum ada. Di masa depan, ia bisa menjadi ancaman bagi semua dompet yang ada sekarang, apa pun koin di dalamnya. Jalan keluarnya adalah dompet dengan tanda tangan tahan kuantum. Baca bagian kuantum di halaman ini.'],
       ['Bisakah saya mendapat ODDEYE dari game?', 'Belum. Game-nya sudah berjalan, tetapi koinnya saat ini tidak bernilai. Hadiah kecil mungkin dibuka setelah peluncuran. Koinnya soal keberuntungan, diundi oleh server, dan setiap pembayaran diperiksa oleh seseorang.'],
       ['Ada yang menawari saya akses awal atau bonus. Apakah itu benar?', 'Tidak. Tidak ada presale, bonus, maupun airdrop. Kami tidak pernah mengirim pesan lebih dulu dan tidak pernah meminta frasa rahasia.'],
-      ['Apakah token aman jika mata kuning tidak menemukan apa-apa?', 'Belum tentu. Pemeriksaan ini bisa melewatkan trik baru. Baca juga pertanyaan terbukanya.'],
     ],
   },
   footer: {

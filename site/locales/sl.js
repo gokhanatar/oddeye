@@ -294,7 +294,6 @@ export default {
       ['Ali mi lahko kvantni računalnik ukrade ODDEYE?', 'Danes ne, ker takega stroja še ni. V prihodnosti bi lahko bil nevaren za vsako današnjo denarnico s katerim koli kovancem v njej. Rešitev je denarnica s podpisi, odpornimi proti kvantnim računalnikom. Preberite razdelek o kvantnih računalnikih na tej strani.'],
       ['Ali lahko ODDEYE zaslužim v igri?', 'Še ne. Igra deluje, njeni kovančki pa danes nimajo vrednosti. Po lansiranju se lahko uvede majhna nagrada. Kovančki so stvar sreče, izžreba jih strežnik, vsako izplačilo pa preveri človek.'],
       ['Nekdo mi je ponudil zgodnji dostop ali bonus. Je to res?', 'Ne. Predprodaje, bonusa in airdropa ni. Nikoli ne pišemo prvi in nikoli ne zahtevamo skrivne fraze.'],
-      ['Ali je žeton varen, če jantarno oko ne najde ničesar?', 'Ne nujno. Preverjanje lahko spregleda nov trik. Preberite tudi odprta vprašanja.'],
     ],
   },
   footer: {

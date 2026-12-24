@@ -467,7 +467,6 @@ export default {
       ['Kan en kvantdator stjäla mina ODDEYE?', 'Inte i dag, för någon sådan maskin finns inte än. I framtiden kan den bli en fara för alla dagens plånböcker, oavsett vilka mynt de innehåller. Vägen ut är en plånbok med kvantsäkra signaturer. Läs avsnittet om kvantdatorer på den här sidan.'],
       ['Kan jag få ODDEYE genom spelet?', 'Inte än. Spelet fungerar, men mynten i det har inget värde i dag. En liten belöning kan öppnas efter lanseringen. Mynten är ren tur, en server lottar dem och en person kontrollerar varje utbetalning.'],
       ['Någon erbjöd mig en förtursplats eller en bonus. Är det äkta?', 'Nej. Det finns ingen förhandsförsäljning, ingen bonus och ingen airdrop. Vi hör aldrig av oss först och vi ber aldrig om en hemlig återställningsfras.'],
-      ['Är en token säker om det bärnstensgula ögat inte hittar något?', 'Inte med säkerhet. Kontrollen kan missa ett nytt trick. Läs de öppna frågorna också.'],
     ],
   },
   footer: {

@@ -294,7 +294,6 @@ export default {
       ['Kvant kompüteri mənim ODDEYE koinlərimi oğurlaya bilərmi?', 'Bu gün yox, çünki belə kompüter hələ mövcud deyil. Gələcəkdə o, içində hansı koin olursa olsun, bugünkü hər pulqabı üçün təhlükə ola bilər. Çıxış yolu kvant hücumlarına davamlı imzalı pulqabıdır. Bu səhifədəki kvant kompüteri bölməsini oxuyun.'],
       ['Oyunda ODDEYE qazana bilərəmmi?', 'Hələ yox. Oyun işləyir, amma sikkələrinin bu gün dəyəri yoxdur. Buraxılışdan sonra kiçik bir mükafat əlavə oluna bilər. Sikkələr bəxt işidir, onları server püşklə müəyyən edir və hər ödənişi bir insan yoxlayır.'],
       ['Kimsə mənə erkən giriş və ya bonus təklif etdi. Bu, doğrudurmu?', 'Xeyr. İlkin satış, bonus və airdrop yoxdur. Biz heç vaxt birinci yazmırıq və heç vaxt məxfi ifadə istəmirik.'],
-      ['Kəhrəba göz heç nə tapmasa, token təhlükəsizdirmi?', 'Dəqiq demək olmaz. Yoxlama yeni bir fəndi gözdən qaçıra bilər. Açıq sualları da oxuyun.'],
     ],
   },
   footer: {

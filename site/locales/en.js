@@ -294,7 +294,6 @@ export default {
       ['Can a quantum computer steal my ODDEYE?', 'Not today, because no such machine exists yet. In the future it could be a danger for every wallet of today, with any coin in it. The way out is a wallet with quantum-safe signatures. Read the quantum section on this page.'],
       ['Can I earn ODDEYE in the game?', 'Not yet. The game works, but its coins have no value today. A small prize can open after the launch. The coins are luck, a server draws them, and a person checks each payment.'],
       ['Someone offered me an early place or a bonus. Is it real?', 'No. There is no presale, no bonus and no airdrop. We never send the first message and we never ask for a secret phrase.'],
-      ['Is a token safe if the amber eye finds nothing?', 'Not for sure. The check can miss a new trick. Read the open questions too.'],
     ],
   },
   footer: {

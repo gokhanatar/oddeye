@@ -294,7 +294,6 @@ export default {
       ['Máy tính lượng tử có đánh cắp được ODDEYE của tôi không?', 'Hôm nay thì không, vì chưa có máy nào như vậy. Trong tương lai, nó có thể là mối nguy cho mọi ví đang dùng ngày nay, dù chứa coin gì. Lối thoát là ví có chữ ký kháng lượng tử. Hãy đọc mục lượng tử trên trang này.'],
       ['Tôi có kiếm được ODDEYE trong trò chơi không?', 'Chưa. Trò chơi chạy được rồi, nhưng xu trong đó hiện chưa có giá trị. Một giải thưởng nhỏ có thể mở sau khi ra mắt. Xu là chuyện may rủi, máy chủ bốc ngẫu nhiên, và mỗi lần trả thưởng đều có người kiểm tra.'],
       ['Có người mời tôi suất sớm hoặc tiền thưởng. Có thật không?', 'Không. Không có presale, không có thưởng thêm, không có airdrop. Chúng tôi không bao giờ nhắn tin trước và không bao giờ hỏi cụm từ khôi phục.'],
-      ['Mắt hổ phách không thấy gì thì token có an toàn không?', 'Chưa chắc. Công cụ có thể bỏ sót một chiêu mới. Hãy đọc cả phần điều chưa rõ.'],
     ],
   },
   footer: {

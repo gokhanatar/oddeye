@@ -467,7 +467,6 @@ export default {
       ['Kan en kvantedatamaskin stjele mine ODDEYE?', 'Ikke i dag, for en slik maskin finnes ikke ennå. I fremtiden kan den bli en fare for alle dagens lommebøker, uansett hvilke mynter de inneholder. Utveien er en lommebok med kvantesikre signaturer. Les delen om kvantedatamaskiner på denne siden.'],
       ['Kan jeg få ODDEYE gjennom spillet?', 'Ikke ennå. Spillet virker, men myntene i det har ingen verdi i dag. En liten belønning kan åpne etter lanseringen. Myntene er ren flaks, en server trekker dem, og en person sjekker hver utbetaling.'],
       ['Noen tilbød meg en tidlig plass eller en bonus. Er det ekte?', 'Nei. Det er ikke noe forhåndssalg, ingen bonus og ingen airdrop. Vi tar aldri kontakt først, og vi ber aldri om en hemmelig gjenopprettingsfrase.'],
-      ['Er en token trygg hvis det ravgule øyet ikke finner noe?', 'Ikke med sikkerhet. Sjekken kan gå glipp av et nytt triks. Les de åpne spørsmålene også.'],
     ],
   },
   footer: {

@@ -467,7 +467,6 @@ export default {
       ['Kann ein Quantencomputer meine ODDEYE stehlen?', 'Heute nicht, weil es eine solche Maschine noch nicht gibt. In Zukunft könnte sie eine Gefahr für jede heutige Wallet sein, egal welcher Coin darin liegt. Der Ausweg ist eine Wallet mit quantensicheren Signaturen. Lies den Quanten-Abschnitt auf dieser Seite.'],
       ['Kann ich im Spiel ODDEYE bekommen?', 'Noch nicht. Das Spiel funktioniert, aber seine Münzen haben heute keinen Wert. Nach dem Launch kann eine kleine Belohnung freigeschaltet werden. Die Münzen sind Glückssache, ein Server lost sie aus, und ein Mensch prüft jede Auszahlung.'],
       ['Jemand hat mir einen frühen Platz oder einen Bonus angeboten. Ist das echt?', 'Nein. Es gibt keinen Presale, keinen Bonus und keinen Airdrop. Wir schreiben dich nie zuerst an und fragen nie nach einer Seed-Phrase.'],
-      ['Ist ein Token sicher, wenn das bernsteinfarbene Auge nichts findet?', 'Nicht garantiert. Der Check kann einen neuen Trick übersehen. Lies auch die offenen Fragen.'],
     ],
   },
   footer: {

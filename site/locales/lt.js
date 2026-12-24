@@ -294,7 +294,6 @@ export default {
       ['Ar kvantinis kompiuteris gali pavogti mano ODDEYE?', 'Šiandien ne, nes tokios mašinos dar nėra. Ateityje tai galėtų tapti pavojumi kiekvienai šiandienos piniginei, kad ir kokia moneta joje būtų. Išeitis yra piniginė su kvantiniams kompiuteriams atspariais parašais. Perskaitykite šio puslapio skyrių apie kvantinius kompiuterius.'],
       ['Ar žaidime galiu užsidirbti ODDEYE?', 'Dar ne. Žaidimas veikia, bet jo monetos šiandien neturi vertės. Po paleidimo gali būti įvestas nedidelis prizas. Monetas lemia sėkmė, jas parenka serveris, o kiekvieną išmoką patikrina žmogus.'],
       ['Kažkas man pasiūlė vietą tarp pirmųjų arba premiją. Ar tai tiesa?', 'Ne. Nėra nei išankstinio pardavimo, nei premijos, nei „airdrop“. Mes niekada nerašome pirmi ir niekada neprašome slaptos frazės.'],
-      ['Ar žetonas saugus, jei gintarinė akis nieko neranda?', 'Tikrai to teigti negalima. Patikra gali nepastebėti naujos gudrybės. Perskaitykite ir atvirus klausimus.'],
     ],
   },
   footer: {

@@ -467,7 +467,6 @@ export default {
       ['Kan en kvantecomputer stjæle mine ODDEYE?', 'Ikke i dag, for sådan en maskine findes ikke endnu. I fremtiden kan den blive en fare for alle nutidens wallets, uanset hvilke coins de indeholder. Vejen ud er en wallet med kvantesikre signaturer. Læs afsnittet om kvantecomputere på denne side.'],
       ['Kan jeg få ODDEYE i spillet?', 'Ikke endnu. Spillet virker, men dets coins har ingen værdi i dag. En lille belønning kan åbne efter lanceringen. Coins er rent held, en server trækker lod om dem, og en person tjekker hver udbetaling.'],
       ['Nogen har tilbudt mig en tidlig plads eller en bonus. Er det ægte?', 'Nej. Der er intet forsalg, ingen bonus og ingen airdrop. Vi sender aldrig den første besked, og vi beder aldrig om en gendannelsesfrase.'],
-      ['Er en token sikker, hvis det ravgule øje ikke finder noget?', 'Ikke med sikkerhed. Tjekket kan overse et nyt trick. Læs også de åbne spørgsmål.'],
     ],
   },
   footer: {

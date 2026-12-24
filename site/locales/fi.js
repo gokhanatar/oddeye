@@ -467,7 +467,6 @@ export default {
       ['Voiko kvanttitietokone varastaa ODDEYE-kolikkoni?', 'Ei vielä, koska sellaista konetta ei ole olemassa. Tulevaisuudessa se voi olla vaara jokaiselle nykyiselle lompakolle, oli siinä mitä kolikoita tahansa. Ratkaisu on lompakko, jossa on kvanttiturvalliset allekirjoitukset. Lue tämän sivun kvanttiosio.'],
       ['Voinko saada ODDEYE-kolikkoa pelistä?', 'Et vielä. Peli toimii, mutta sen kolikoilla ei ole tällä hetkellä arvoa. Pieni palkinto voidaan avata lanseerauksen jälkeen. Kolikot ovat tuuria, palvelin arpoo ne ja ihminen tarkistaa jokaisen maksun.'],
       ['Minulle tarjottiin ennakkopaikkaa tai bonusta. Onko se aito?', 'Ei. Ennakkomyyntiä, bonusta tai airdropia ei ole. Emme koskaan lähetä ensimmäistä viestiä emmekä koskaan pyydä palautuslauseketta.'],
-      ['Onko token turvallinen, jos meripihkasilmä ei löydä mitään?', 'Ei välttämättä. Tarkistukselta voi jäädä uusi temppu huomaamatta. Lue myös avoimet kysymykset.'],
     ],
   },
   footer: {

@@ -467,7 +467,6 @@ export default {
       ['Un ordinateur quantique peut-il voler mes ODDEYE ?', "Pas aujourd'hui, car une telle machine n'existe pas encore. À l'avenir, elle pourrait être un danger pour tous les portefeuilles actuels, quelle que soit la crypto qu'ils contiennent. La solution est un portefeuille à signatures post-quantiques. Lisez la section quantique de cette page."],
       ['Puis-je recevoir des ODDEYE avec le jeu ?', "Pas encore. Le jeu fonctionne, mais ses pièces n'ont aucune valeur aujourd'hui. Une petite récompense pourra être proposée après le lancement. Les pièces, c'est de la chance : un serveur les tire au sort et une personne vérifie chaque paiement."],
       ["On m'a proposé un accès anticipé ou un bonus. Est-ce vrai ?", "Non. Il n'y a pas de prévente, pas de bonus et pas d'airdrop. Nous n'envoyons jamais le premier message et nous ne demandons jamais de phrase secrète."],
-      ["Un token est-il sûr si l'œil ambre ne trouve rien ?", "Pas à coup sûr. La vérification peut passer à côté d'une nouvelle ruse. Lisez aussi les questions ouvertes."],
     ],
   },
   footer: {

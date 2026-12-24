@@ -294,7 +294,6 @@ export default {
       ['Bolehkah komputer kuantum mencuri ODDEYE saya?', 'Bukan hari ini, kerana mesin sebegitu belum wujud. Pada masa depan, ia boleh menjadi ancaman kepada setiap dompet yang ada hari ini, apa pun syiling di dalamnya. Jalan keluarnya ialah dompet dengan tandatangan tahan kuantum. Baca bahagian kuantum di halaman ini.'],
       ['Bolehkah saya dapatkan ODDEYE daripada permainan?', 'Belum lagi. Permainannya sudah berfungsi, tetapi syilingnya tidak bernilai pada hari ini. Hadiah kecil mungkin dibuka selepas pelancaran. Syiling itu ikut nasib, ditentukan secara rawak oleh pelayan, dan setiap bayaran disemak oleh seseorang.'],
       ['Ada orang tawarkan saya tempat awal atau bonus. Betul ke?', 'Tidak. Tiada prajualan, tiada bonus dan tiada airdrop. Kami tidak pernah hantar mesej dahulu dan tidak pernah meminta frasa rahsia.'],
-      ['Adakah token selamat jika mata kuning tidak menemui apa-apa?', 'Belum tentu. Semakan ini boleh terlepas helah baharu. Baca juga soalan terbuka.'],
     ],
   },
   footer: {

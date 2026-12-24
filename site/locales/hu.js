@@ -294,7 +294,6 @@ export default {
       ['Ellophatja az ODDEYE tokenjeimet egy kvantumszámítógép?', 'Ma nem, mert ilyen gép még nincs. A jövőben veszélyt jelenthet minden mai tárcára, bármilyen érme legyen is benne. A megoldás egy kvantumbiztos aláírású tárca. Olvasd el az oldal kvantumszámítógépekről szóló részét.'],
       ['Szerezhetek ODDEYE-t a játékban?', 'Még nem. A játék működik, de az érméinek ma nincs értéke. Az indulás után megnyílhat egy kis nyeremény. Az érme szerencse dolga, egy szerver sorsolja, és minden kifizetést ember ellenőriz.'],
       ['Valaki korai hozzáférést vagy bónuszt ajánlott. Igaz ez?', 'Nem. Nincs előértékesítés, nincs bónusz és nincs airdrop. Soha nem mi írunk rád először, és soha nem kérünk titkos kifejezést.'],
-      ['Biztonságos a token, ha a borostyánszínű szem semmit nem talál?', 'Nem biztosan. Az ellenőrzés elnézhet egy új trükköt. A nyitott kérdéseket is olvasd el.'],
     ],
   },
   footer: {
