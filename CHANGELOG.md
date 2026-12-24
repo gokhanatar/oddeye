@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Token rules changed before launch: the trading tax is 3% (was 1%), with 0.50% to Clanker and 2.5% to the project. The burn share is gone
+- The launch check and the whitepaper (version 1.6) use the new rules
+
 ## 1.1.0 (2026-12-24)
 
 First public version.

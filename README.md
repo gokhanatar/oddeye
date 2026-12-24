@@ -60,8 +60,8 @@ ODDEYE will launch on Base through Clanker v5, a public launch platform.
 |---|---|
 | Supply | 1,000,000,000, fixed |
 | Where it goes | All of it into the trading pool. No team coins, no presale |
-| Tax | 1% to buy, 1% to sell. In the first 20 seconds it is higher, up to 99%, to stop bots |
-| Where the 1% goes | 0.50% Clanker, 0.25% set aside to burn, 0.25% project |
+| Tax | 3% to buy, 3% to sell. In the first 20 seconds it is higher, up to 99%, to stop bots |
+| Where the 3% goes | 0.50% Clanker, 2.5% project |
 
 Read the [launch rules in code](https://repo.sourcify.dev/8453/0x5e320ea6278107968c119942e57d876c5f922acc) and the [outside reviews of the launch contracts](https://github.com/clanker-devco/DOCS/blob/main/references/audits.md). Those reviews also list open findings. ODDEYE has no review of its own. The site lists [all risks, and what we did about each one](https://gokhanatar.github.io/oddeye/#roadmap).
 

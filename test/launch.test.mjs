@@ -9,7 +9,7 @@ const token = (tax = {}) => ({
   name: 'ODDEYE', symbol: 'ODDEYE', chain_id: 8453, supply: '1000000000000000000000000000', tx_hash: '0x1', starting_market_cap: 4008.97,
   pool_config: { pairedToken: '0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913' },
   factory_address: '0x572e88D3cD7f23E4241EB6ceDD96667271bF09A0',
-  extensions: { tax: { launchFunction: 'createLaunch', launchBuy: null, fees: { buyTaxRate: 1e6, sellTaxRate: 1e6, recipients: [{ recipient: '0xabc' }] }, split: { burnAllocationShare: 5e7, dividendAllocationShare: 0 }, ...tax } },
+  extensions: { tax: { launchFunction: 'createLaunch', launchBuy: null, fees: { buyTaxRate: 3e6, sellTaxRate: 3e6, recipients: [{ recipient: '0xabc' }] }, split: { creatorAllocationShare: 1e8, burnAllocationShare: 0, dividendAllocationShare: 0 }, ...tax } },
 });
 const result = { name: 'ODDEYE', symbol: 'ODDEYE', good: [{ id: 'launchLocked' }], risks: [{ id: 'newToken' }, { id: 'lowLiquidity' }] };
 const failures = (...input) => checkLaunch(...input).rules.filter(({ pass }) => !pass).map(({ rule }) => rule);
@@ -19,8 +19,10 @@ test('a launch that keeps every promise passes', () => {
   assert.ok(checkLaunch(token(), result).ok);
 });
 
-test('a launch without the burn, with a copied name or with a contract risk fails', () => {
-  assert.deepEqual(failures(token({ split: { burnAllocationShare: 0, dividendAllocationShare: 0 } }), result), ['half of our share is burned']);
+test('a launch with a burn, a wrong tax, a copied name or a contract risk fails', () => {
+  assert.deepEqual(failures(token({ split: { creatorAllocationShare: 5e7, burnAllocationShare: 5e7, dividendAllocationShare: 0 } }), result), ['our whole share goes to the project']);
+  assert.deepEqual(failures(token({ split: { creatorAllocationShare: 8e7, integratorAllocationShare: 2e7, burnAllocationShare: 0, dividendAllocationShare: 0 } }), result), ['our whole share goes to the project']);
+  assert.deepEqual(failures(token({ fees: { buyTaxRate: 1e6, sellTaxRate: 1e6, recipients: [] } }), result), ['buy and sell tax are 3%']);
   assert.deepEqual(failures({ ...token(), pool_config: { pairedToken: '0x0' } }, result), ['pool uses USDC']);
   assert.deepEqual(failures({ ...token(), starting_market_cap: 40_089 }, result), ['opening value is about $4,009']);
   assert.deepEqual(failures(token({ launchFunction: 'createLaunchAndBuy', launchBuy: { amountIn: '1' } }), result), ['the creator bought nothing in the launch']);

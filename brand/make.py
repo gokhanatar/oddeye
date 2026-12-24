@@ -58,7 +58,7 @@ BLUE, AMBER = '#1b86c4', '#f0a31c'
 CARDS = {
     'question': ('Who can stop you from selling it?', ['Paste the token address.', 'See what the contract can do.', 'Free. No wallet needed.'], BLUE, 675),
     'powers': ('5 powers a token can hide', ['Print more tokens', 'Stop all transfers', 'Block your wallet', 'Raise the tax', 'Replace the code'], AMBER, 675),
-    'rules': ('ODDEYE coin rules. Not launched yet.', ['Fixed supply', 'No team tokens, no presale', 'Launch liquidity locked', '1% tax, a quarter of it to burn', 'First 20 seconds: up to 99%'], BLUE, 675),
+    'rules': ('ODDEYE coin rules. Not launched yet.', ['Fixed supply', 'No team tokens, no presale', 'Launch liquidity locked', '3% tax, 2.5% for the project', 'First 20 seconds: up to 99%'], BLUE, 675),
     'og': ('Who can stop you from selling this token?', ['Free safety check', 'No wallet needed'], BLUE, 630),
 }
 for key, (title, lines, dot, height) in CARDS.items():
