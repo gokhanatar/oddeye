@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الورقة البيضاء لمشروع ODDEYE</title>
+<meta name="description" content="ما الغرض من ODDEYE، وكيف يعمل التوكن، وما الذي قد يسير على نحو خاطئ.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light">
+<link rel="alternate" hreflang="en" href="https://gokhanatar.github.io/oddeye/whitepaper.html">
+<link rel="alternate" hreflang="de" href="https://gokhanatar.github.io/oddeye/whitepaper.de.html">
+<link rel="alternate" hreflang="fr" href="https://gokhanatar.github.io/oddeye/whitepaper.fr.html">
+<link rel="alternate" hreflang="ja" href="https://gokhanatar.github.io/oddeye/whitepaper.ja.html">
+<link rel="alternate" hreflang="it" href="https://gokhanatar.github.io/oddeye/whitepaper.it.html">
+<link rel="alternate" hreflang="nl" href="https://gokhanatar.github.io/oddeye/whitepaper.nl.html">
+<link rel="alternate" hreflang="es" href="https://gokhanatar.github.io/oddeye/whitepaper.es.html">
+<link rel="alternate" hreflang="pt-BR" href="https://gokhanatar.github.io/oddeye/whitepaper.pt.html">
+<link rel="alternate" hreflang="sv" href="https://gokhanatar.github.io/oddeye/whitepaper.sv.html">
+<link rel="alternate" hreflang="nb" href="https://gokhanatar.github.io/oddeye/whitepaper.nb.html">
+<link rel="alternate" hreflang="da" href="https://gokhanatar.github.io/oddeye/whitepaper.da.html">
+<link rel="alternate" hreflang="fi" href="https://gokhanatar.github.io/oddeye/whitepaper.fi.html">
+<link rel="alternate" hreflang="ar" href="https://gokhanatar.github.io/oddeye/whitepaper.ar.html">
+<link rel="alternate" hreflang="he" href="https://gokhanatar.github.io/oddeye/whitepaper.he.html">
+<link rel="alternate" hreflang="ko" href="https://gokhanatar.github.io/oddeye/whitepaper.ko.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://gokhanatar.github.io/oddeye/whitepaper.zh.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://gokhanatar.github.io/oddeye/whitepaper.tw.html">
+<link rel="alternate" hreflang="tr" href="https://gokhanatar.github.io/oddeye/whitepaper.tr.html">
+<link rel="alternate" hreflang="ru" href="https://gokhanatar.github.io/oddeye/whitepaper.ru.html">
+<link rel="alternate" hreflang="x-default" href="https://gokhanatar.github.io/oddeye/whitepaper.html">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="index.html?lang=ar">ODDEYE</a><nav><a href="index.html?lang=ar#check">افحص توكن</a><a href="index.html?lang=ar#buy">طريقة الشراء</a></nav></header>
+<div class="paper-head"><div><div><h1>الورقة البيضاء</h1>
+<p>الإصدار 1.5، ديسمبر 2026. <!--status-->لم يُطلق التوكن بعد.<!--/status--></p></div><img class="coin" src="img/logo.svg" alt="" width="1000" height="1000"></div></div>
+<nav class="langs" aria-label="اللغة"><a href="whitepaper.html" lang="en" hreflang="en">English</a><a href="whitepaper.de.html" lang="de" hreflang="de">Deutsch</a><a href="whitepaper.fr.html" lang="fr" hreflang="fr">Français</a><a href="whitepaper.ja.html" lang="ja" hreflang="ja">日本語</a><a href="whitepaper.it.html" lang="it" hreflang="it">Italiano</a><a href="whitepaper.nl.html" lang="nl" hreflang="nl">Nederlands</a><a href="whitepaper.es.html" lang="es" hreflang="es">Español</a><a href="whitepaper.pt.html" lang="pt-BR" hreflang="pt-BR">Português</a><a href="whitepaper.sv.html" lang="sv" hreflang="sv">Svenska</a><a href="whitepaper.nb.html" lang="nb" hreflang="nb">Norsk</a><a href="whitepaper.da.html" lang="da" hreflang="da">Dansk</a><a href="whitepaper.fi.html" lang="fi" hreflang="fi">Suomi</a><a href="whitepaper.ar.html" lang="ar" hreflang="ar" aria-current="page">العربية</a><a href="whitepaper.he.html" lang="he" hreflang="he">עברית</a><a href="whitepaper.ko.html" lang="ko" hreflang="ko">한국어</a><a href="whitepaper.zh.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="whitepaper.tw.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="whitepaper.tr.html" lang="tr" hreflang="tr">Türkçe</a><a href="whitepaper.ru.html" lang="ru" hreflang="ru">Русский</a></nav>
+<main class="paper">
+<h2>المشكلة</h2>
+<p>يستغرق إنشاء توكن جديد دقيقة، ويستغرق شراؤه ثانية. وقد يخفي العقد الذي وراءه صلاحية تضر بالمشتري: إذ يمكن لأحدهم أن يطبع توكنات إضافية، أو يوقف البيع، أو يحظر محفظة، أو يرفع الضريبة، أو يستبدل الشيفرة. الحقائق علنية، لكن معظم الناس لا يستطيعون قراءتها.</p>
+<p>تكبر المشكلة مع وكلاء الذكاء الاصطناعي. يستطيع الوكيل أن يشتري توكناً دون أن يراقبه أي شخص. وهو يحتاج إلى إجابة يمكن لبرنامج أن يقرأها قبل أن يغادر المال.</p>
+
+<h2>الهدف</h2>
+<p>يجب ألا يشتري أحد وهو لا يرى. نريد أن يصبح فحص العقد عادياً مثل قراءة بطاقة السعر، للناس ولوكلاء الذكاء الاصطناعي.</p>
+
+<h2>ماذا يفعل ODDEYE</h2>
+<p>كثيراً ما تكون لقط فان عين زرقاء وأخرى كهرمانية. وينظر ODDEYE إلى كل توكن بالطريقة نفسها. العين الزرقاء تسرد العلامات الجيدة. والعين الكهرمانية تسرد المخاطر. وتعرض قائمة ثالثة الأسئلة التي تبقى مفتوحة.</p>
+<ul>
+<li>الخدمة مجانية، دون ربط محفظة ودون حساب.</li>
+<li>يعمل على شبكات Base وEthereum وBNB Chain.</li>
+<li>لا يعطي درجة أمان واحدة. فالرقم الواحد يخفي السبب.</li>
+<li>حين يتعطل مصدر بيانات، تكون النتيجة سؤالاً مفتوحاً. ولا تُحسب أبداً علامة جيدة.</li>
+<li>يستطيع وكلاء الذكاء الاصطناعي استدعاءه عبر خادم MCP أو سطر الأوامر. وكلاهما يُرجع JSON.</li>
+<li>لكل نتيجة رابط يمكنك مشاركته.</li>
+<li>وفي حالة توكنات Clanker v5 على Base، يسأل عقد المصنع إن كانت سيولة الإطلاق مقفلة.</li>
+</ul>
+
+<h2>التوكن</h2>
+<table>
+<tr><th scope="row">الاسم والرمز المختصر</th><td>ODDEYE</td></tr>
+<tr><th scope="row">نوع العملة</th><td>عملة مجتمعية وجهها قط. وفحص التوكن المجاني هو المنتج الذي خلفها.</td></tr>
+<tr><th scope="row">الشبكة</th><td>Base</td></tr>
+<tr><th scope="row">منصة الإطلاق</th><td>Clanker v5</td></tr>
+<tr><th scope="row">المعروض</th><td>1,000,000,000، ثابت. لا توجد في العقد دالة لإنشاء المزيد.</td></tr>
+<tr><th scope="row">التوزيع</th><td>يذهب 100% إلى مجمّع التداول. الفريق 0%، البيع المسبق 0%، الإيردروب 0%.</td></tr>
+<tr><th scope="row">السيولة</th><td>مجمّع على Uniswap v4. لا يمكن سحب السيولة أبداً.</td></tr>
+<tr><th scope="row">التحكم</th><td>لا مالك ولا إيقاف ولا قائمة حظر ولا ترقية. يستطيع المنشئ تعديل الاسم والرمز المختصر والصورة والروابط، ونشر الإعلانات، واختيار من يستلم حصة المشروع. ولا يمس أي من ذلك الأرصدة أو المعروض أو الضريبة.</td></tr>
+<tr><th scope="row">الضريبة</th><td>1% على كل عملية شراء وكل عملية بيع. لا يمكن تغيير النسبة بعد الإطلاق. فقط أول 20 ثانية تكلّف أكثر، حتى 99%، لصد البوتات.</td></tr>
+</table>
+<p>تحدد المنصة المعروض والمجمّع وقواعد العقد. وهي موصوفة في <a href="https://clanker.gitbook.io/documentation">وثائق Clanker</a>.</p>
+
+<h2>كيف يجري البيع</h2>
+<p>لا يوجد بيع مسبق ولا بيع خاص. يذهب المعروض كله إلى مجمّع تداول عام في معاملة الإطلاق، ويستطيع أي شخص الشراء منذ تلك اللحظة. والمجمّع هو من يحدد السعر: كل عملية شراء ترفعه وكل عملية بيع تخفضه.</p>
+<p>يستخدم المشترون محافظهم الخاصة ويدفعون بعملة ETH أو USDC على Base. ويستطيع حاملو BNB وUSDT وغيرها من العملات استخدام Jumper أو Relay، وهما خدمتان منفصلتان تحوّلان العملة في الطريق. أما المجمّع نفسه فيحتفظ بعملة ODDEYE وعملة USDC. تجد <a href="index.html?lang=ar#buy">خطوات الشراء</a> في الموقع، وستظهر هناك روابط صفحات التداول يوم الإطلاق. وفي أول 20 ثانية قد تبدأ الرسوم من 99% لصد البوتات، ثم تنخفض إلى 1%.</p>
+
+<h2>أين تذهب الضريبة</h2>
+<ul>
+<li>تذهب 0.50% من الصفقة إلى Clanker.</li>
+<li>تُخصص 0.25% من الصفقة بالتوكن نفسه للحرق. تنتظر في عقد ولا يمكنها الذهاب إلا إلى عنوان الحرق. وتستطيع أي محفظة إرسالها إلى هناك من صفحة Clanker. بعد ذلك تخرج تلك التوكنات من التداول إلى الأبد.</li>
+<li>تذهب 0.25% من الصفقة إلى المشروع. وهي تدفع ثمن نطاق، وعُقد شبكة أفضل، ومراجعة خارجية للشيفرة، وجائزة اللعبة الصغيرة.</li>
+</ul>
+<p>مثال: في صفقة بقيمة ⁦$1,000⁩ تكون الضريبة ⁦$10⁩. تحصل Clanker على ⁦$5⁩، وتُخصص توكنات بقيمة ⁦$2.50⁩ للحرق، ويحصل المشروع على ⁦$2.50⁩.</p>
+
+<h2>ما الذي لا يمنحك إياه التوكن</h2>
+<p>لا يمنح ODDEYE أي حصة من الأرباح، ولا توزيعات، ولا حق تصويت، ولا أي مطالبة تجاه أي أحد. ويعمل الفحص بالطريقة نفسها لمن لا يملكون أي توكن. نقول هذا بوضوح كي لا يشتري أحد لسبب خاطئ.</p>
+
+<h2>لماذا قد يشتريه أحد؟</h2>
+<p>لدعم أداة مجانية. تدفع كل صفقة 0.25% للمشروع، وهذا المال يُبقي الفحص مجانياً للجميع. كما أن القواعد سهلة التحقق: معروض ثابت، وسيولة إطلاق مقفلة، ولا توكنات للفريق.</p>
+<p>سيشتريه بعض الناس لأنهم يظنون أن المزيد من الناس سيريدونه لاحقاً. هذا تخمين، وقد يكون خاطئاً.</p>
+
+<h2>اللعبة</h2>
+<p>Van Voyage لعبة مجانية على الموقع. ترمي القط من سطح وتشاهد ما يصادفه. عملاتها لا قيمة مالية لها اليوم.</p>
+<p>بعد الإطلاق قد تُفتح جائزة صغيرة. يسحب خادم عملات كل رمية، لذا لا يحصل المتصفح المعدَّل على أي شيء إضافي. العملات مسألة حظ: الزاوية والقوة لا تغيّرانها. لعدد الرميات في اليوم، والعملات في الأسبوع، وما يُدفع من ODDEYE في الأسبوع، حدود ثابتة كلها. يتحقق شخص من كل طلب قبل الدفع. إذا لم تأتِ رسوم التداول بشيء، فلا دفع.</p>
+<h2>الحواسيب الكمومية</h2>
+<p>تستخدم مفاتيح المحافظ على Base نوعاً من الرياضيات قد يستطيع حاسوب كمومي قوي كسره يوماً ما. لا توجد آلة تستطيع ذلك اليوم. هذا خطر على كل عملة في الشبكة، ولا تستطيع أي عملة إزالته بمفردها. نحن لا ندّعي أن ODDEYE محصّنة ضد الحواسيب الكمومية.</p>
+<p>ما أُنجز بالفعل: لا يوجد مفتاح يستطيع طباعة ODDEYE أو إيقاف البيع أو سحب سيولة الإطلاق. اللص الذي يكسر مفتاح المنشئ يستطيع تغيير الاسم والصورة والروابط، ويستطيع إرسال حصة المشروع إلى مكان آخر. أما عملات الآخرين فتبقى حيث هي.</p>
+<p>ما سيأتي لاحقاً: محافظ ذات توقيعات مقاومة للحواسيب الكمومية. تضع <a href="https://www.base.org/blog/post-quantum-roadmap">خطة Base</a> هدفاً لها في الربع الأول من 2027. الهدف ليس وعداً. حين تدعمها Base، سننشر دليلاً للانتقال. وحتى ذلك الحين، يبقى العنوان الذي لم يرسل أي شيء قط مكاناً أفضل للعملات التي تحتفظ بها طويلاً، لأن مفتاحه العام غير ظاهر بعد.</p>
+<h2>السعر</h2>
+<p>نحن لا نعد بأي سعر. لا يرتفع السعر إلا حين يكون المال الراغب في الشراء أكثر من الراغب في البيع. يزيل التصميم بعض الأسباب الشائعة للانهيار: لا توكنات للفريق، ولا سيولة قابلة للسحب، ولا معروض جديد. لكنه لا يصنع مشترين. ولا يفعل ذلك إلا أداة مفيدة ومجتمع حقيقي.</p>
+<p>لن نشتري حجم تداول مزيفاً، ولن نستخدم البوتات في التداول، ولن ندفع مقابل ترويج خفي، ولن نعلن سعراً مستهدفاً.</p>
+
+<h2>الخطة</h2>
+<ol>
+<li>نشر الفحص وشيفرته. وإصلاح ما يجده أوائل المستخدمين.</li>
+<li>إطلاق التوكن. وعرض العنوان الحقيقي الوحيد في الموقع.</li>
+<li>فحص السيولة المقفلة لمزيد من منصات الإطلاق، وسجلّ المحفظة التي أنشأت التوكن.</li>
+<li>نشر خادم الوكلاء على شكل حزمة تُثبَّت بأمر واحد.</li>
+<li>فتح جائزة اللعبة. وهي صغيرة، ولها حد ثابت كل أسبوع، وتأتي من رسوم التداول.</li>
+<li>نشر دليل للانتقال إلى المحافظ المقاومة للحواسيب الكمومية حين تدعمها Base.</li>
+<li>إضافة المزيد من الشبكات إذا طلبها الناس.</li>
+</ol>
+<p>الترتيب ثابت. أما المواعيد فليست كذلك، لأن شخصاً واحداً يبني هذا المشروع.</p>
+
+<h2>المخاطر وما فعلناه حيالها</h2>
+<ul>
+<li>قد يرتفع السعر أو ينخفض. لا نعد بأي سعر.</li>
+<li>شخص واحد يبني المشروع وقد يتوقف. الشيفرة مفتوحة، فيمكن لآخرين أن يكملوا، والعملة تعمل من دوننا.</li>
+<li>تستخدم ODDEYE عقود Clanker وUniswap وBase، وأي خلل فيها قد يؤثر عليها. راجعت شركة XORS عقود الإطلاق في أكتوبر ونوفمبر 2026. ما زالت بعض الملاحظات مفتوحة، ولا توجد مراجعة خاصة بـ ODDEYE.</li>
+<li>قد تتوقف شبكة Base، وقد تجمّد Circle عملات USDC في المجمّع. كلاهما قد يوقف التداول. تبقى عملات ODDEYE الخاصة بك في محفظتك.</li>
+<li>قد يفوّت الفحص حيلة جديدة. لذلك يعرض أيضاً ما لم يستطع قراءته.</li>
+<li>تختلف قوانين التوكنات من بلد إلى آخر وقد تتغير. تحقق من قانون بلدك أولاً.</li>
+<li>ستظهر نسخ مقلدة تحمل الاسم نفسه. لا تثق إلا بالعنوان المنشور في الموقع الرسمي.</li>
+</ul>
+<p>هذه الوثيقة ليست نصيحة مالية أو قانونية، وليست عرضاً لبيع أي شيء.</p>
+</main>
+</body>
+</html>

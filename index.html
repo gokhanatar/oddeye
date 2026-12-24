@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ODDEYE: look at a token with both eyes</title>
+<meta name="description" content="A free token check. One eye looks for good signs, the other looks for risks. No wallet needed.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src https://li.quest https://api.relay.link https://base-rpc.publicnode.com https://mainnet.base.org https://ethereum-rpc.publicnode.com https://bsc-rpc.publicnode.com https://api.dexscreener.com https://api.honeypot.is https://api.gopluslabs.io; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#a9dbe6">
+<meta property="og:title" content="ODDEYE">
+<meta property="og:description" content="Who can stop you from selling this token? A free safety check. No wallet needed.">
+<meta property="og:image" content="https://gokhanatar.github.io/oddeye/img/og.png">
+<meta property="og:url" content="https://gokhanatar.github.io/oddeye/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://gokhanatar.github.io/oddeye/?lang=en">
+<link rel="alternate" hreflang="de" href="https://gokhanatar.github.io/oddeye/?lang=de">
+<link rel="alternate" hreflang="fr" href="https://gokhanatar.github.io/oddeye/?lang=fr">
+<link rel="alternate" hreflang="ja" href="https://gokhanatar.github.io/oddeye/?lang=ja">
+<link rel="alternate" hreflang="it" href="https://gokhanatar.github.io/oddeye/?lang=it">
+<link rel="alternate" hreflang="nl" href="https://gokhanatar.github.io/oddeye/?lang=nl">
+<link rel="alternate" hreflang="es" href="https://gokhanatar.github.io/oddeye/?lang=es">
+<link rel="alternate" hreflang="pt-BR" href="https://gokhanatar.github.io/oddeye/?lang=pt">
+<link rel="alternate" hreflang="sv" href="https://gokhanatar.github.io/oddeye/?lang=sv">
+<link rel="alternate" hreflang="nb" href="https://gokhanatar.github.io/oddeye/?lang=nb">
+<link rel="alternate" hreflang="da" href="https://gokhanatar.github.io/oddeye/?lang=da">
+<link rel="alternate" hreflang="fi" href="https://gokhanatar.github.io/oddeye/?lang=fi">
+<link rel="alternate" hreflang="ar" href="https://gokhanatar.github.io/oddeye/?lang=ar">
+<link rel="alternate" hreflang="he" href="https://gokhanatar.github.io/oddeye/?lang=he">
+<link rel="alternate" hreflang="ko" href="https://gokhanatar.github.io/oddeye/?lang=ko">
+<link rel="alternate" hreflang="zh-Hans" href="https://gokhanatar.github.io/oddeye/?lang=zh">
+<link rel="alternate" hreflang="zh-Hant" href="https://gokhanatar.github.io/oddeye/?lang=tw">
+<link rel="alternate" hreflang="tr" href="https://gokhanatar.github.io/oddeye/?lang=tr">
+<link rel="alternate" hreflang="ru" href="https://gokhanatar.github.io/oddeye/?lang=ru">
+<link rel="alternate" hreflang="x-default" href="https://gokhanatar.github.io/oddeye/">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/dela-gothic-one.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="modulepreload" href="locales/en.js">
+<link rel="modulepreload" href="js/config.js">
+<link rel="modulepreload" href="js/decode.js">
+<link rel="modulepreload" href="js/i18n.js">
+<link rel="modulepreload" href="js/scan.js">
+<link rel="modulepreload" href="js/sources.js">
+<link rel="modulepreload" href="js/assess.js">
+<link rel="modulepreload" href="js/pay.js">
+<link rel="modulepreload" href="js/share.js">
+<link rel="modulepreload" href="js/verdict.js">
+<link rel="modulepreload" href="js/token.js">
+<link rel="modulepreload" href="js/trust.js">
+<link rel="modulepreload" href="js/quiz.js">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<noscript><p class="notice">This page needs JavaScript to run the token check. You can still read the <a href="whitepaper.html">whitepaper</a>.</p></noscript>
+<header class="top">
+  <a class="brand" href="#check" data-t="brand"></a>
+  <nav>
+    <a href="#token" data-t="nav.token"></a>
+    <a id="nav-buy" href="#buy" data-t="nav.buy"></a>
+    <a class="nav-plan" href="#game" data-t="game.nav"></a>
+    <a class="nav-plan" href="#roadmap" data-t="plan.title"></a>
+    <a id="nav-paper" href="whitepaper.html" data-t="nav.paper"></a>
+  </nav>
+  <select id="lang" class="lang"></select>
+</header>
+<main>
+  <section id="check" class="face">
+    <svg class="cat" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMax meet" role="img" aria-labelledby="cat-title">
+      <title id="cat-title" data-t="hero.catLabel"></title>
+      <g id="cat-art">
+      <defs><clipPath id="head"><path d="M-3000 562V452H0C96 440 176 380 222 300C206 214 214 118 262 34C346 70 416 118 462 176C552 156 648 156 738 176C784 118 854 70 938 34C986 118 994 214 978 300C1024 380 1104 440 1200 452H4200V562Z"/></clipPath><clipPath id="lid-good"><path d="M250 340C306 188 472 172 556 373C480 496 327 496 250 340Z"/></clipPath><clipPath id="lid-risk"><path d="M950 340C894 188 728 172 644 373C720 496 873 496 950 340Z"/></clipPath></defs>
+      <path class="fur" d="M-3000 562V452H0C96 440 176 380 222 300C206 214 214 118 262 34C346 70 416 118 462 176C552 156 648 156 738 176C784 118 854 70 938 34C986 118 994 214 978 300C1024 380 1104 440 1200 452H4200V562Z"/>
+      <path class="ear" d="M262 210C256 168 262 128 280 84C330 110 372 142 402 176C346 184 300 190 262 210Z"/>
+      <path class="ear" d="M938 210C944 168 938 128 920 84C870 110 828 142 798 176C854 184 900 190 938 210Z"/>
+      <path class="patch" clip-path="url(#head)" d="M476 140H584V160C584 200 566 226 534 240C502 226 482 200 476 170Z"/>
+      <path class="patch" clip-path="url(#head)" d="M724 140H616V160C616 200 634 226 666 240C698 226 718 200 724 170Z"/>
+      <g class="eye eye-good" id="eye-good">
+        <path class="lid" d="M250 340C306 188 472 172 556 373C480 496 327 496 250 340Z"/>
+        <g clip-path="url(#lid-good)"><g class="look"><circle class="iris" cx="406" cy="336" r="114"/><ellipse class="pupil" cx="406" cy="336" rx="23" ry="92"/><circle class="glint" cx="451" cy="289" r="21"/></g></g>
+        <path class="rim" d="M250 340C306 188 472 172 556 373C480 496 327 496 250 340Z"/>
+      </g>
+      <g class="eye eye-risk" id="eye-risk">
+        <path class="lid" d="M950 340C894 188 728 172 644 373C720 496 873 496 950 340Z"/>
+        <g clip-path="url(#lid-risk)"><g class="look"><circle class="iris" cx="794" cy="336" r="114"/><ellipse class="pupil" cx="794" cy="336" rx="23" ry="92"/><circle class="glint" cx="839" cy="289" r="21"/></g></g>
+        <path class="rim" d="M950 340C894 188 728 172 644 373C720 496 873 496 950 340Z"/>
+      </g>
+      <path class="nose" d="M562 458C582 448 618 448 638 458C638 482 616 498 600 504C584 498 562 482 562 458Z"/>
+      <path class="line" d="M600 504V522M600 522C584 546 552 546 540 530M600 522C616 546 648 546 660 530"/>
+      <path class="whisker" d="M440 500C360 488 280 490 176 510M448 522C376 522 306 534 236 556M760 500C840 488 920 490 1024 510M752 522C824 522 894 534 964 556"/>
+      </g>
+    </svg>
+    <div class="ask">
+      <h1 data-t="hero.title"></h1>
+      <p class="lead" data-t="hero.lead"></p>
+      <form id="form" novalidate>
+        <div class="field field-address">
+          <label for="address" data-t="hero.address"></label>
+          <input id="address" name="address" type="text" dir="ltr" inputmode="text" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="0x…" aria-invalid="false">
+        </div>
+        <div class="field field-chain">
+          <label for="chain" data-t="hero.chain"></label>
+          <select id="chain" name="chain"></select>
+        </div>
+        <button id="submit" type="submit" data-t="hero.submit"></button>
+      </form>
+      <p id="error" class="error" hidden></p>
+      <button id="example" class="plain" type="button" data-t="hero.example"></button>
+    </div>
+    <p id="status" class="visually-hidden" role="status"></p>
+    <div id="result" class="result" hidden>
+      <div class="result-head">
+        <h2 id="result-name" tabindex="-1"></h2>
+        <p id="result-verdict" class="verdict"></p>
+        <p id="result-where" class="where"></p>
+        <p><span id="result-supply"></span> <a id="result-link" target="_blank" rel="noopener noreferrer" data-t="result.explorer"></a></p>
+        <p class="copy"><button id="copy" class="plain" type="button" data-t="result.copy"></button><span id="copy-tip" class="tip" role="status"></span></p>
+      </div>
+      <section class="side side-good"><h3 data-t="result.good"></h3><ul id="good"></ul></section>
+      <section class="side side-risk"><h3 data-t="result.risks"></h3><ul id="risks"></ul></section>
+      <section class="side side-unknown"><h3 data-t="result.unknown"></h3><ul id="unknown"></ul></section>
+    </div>
+  </section>
+
+  <section class="eyes">
+    <div class="gaze gaze-good">
+      <svg class="big-eye" viewBox="235 205 336 270" aria-hidden="true"><use href="#eye-good"/></svg>
+      <h2 data-t="eyes.goodTitle"></h2>
+      <ul id="eyes-good"></ul>
+    </div>
+    <div class="gaze gaze-risk">
+      <svg class="big-eye" viewBox="629 205 336 270" aria-hidden="true"><use href="#eye-risk"/></svg>
+      <h2 data-t="eyes.riskTitle"></h2>
+      <ul id="eyes-risk"></ul>
+    </div>
+    <p class="gaze-note" data-t="eyes.note"></p>
+  </section>
+
+  <section id="quiz" class="quiz">
+    <div class="stack">
+      <h2 data-t="quiz.title"></h2>
+      <p class="lead" data-t="quiz.lead"></p>
+    </div>
+    <div class="quiz-box">
+      <p id="quiz-count" class="quiz-count"></p>
+      <blockquote id="quiz-message" tabindex="-1"></blockquote>
+      <div id="quiz-eyes" class="quiz-eyes">
+        <button id="quiz-good" type="button"><svg viewBox="235 205 336 270" aria-hidden="true"><use href="#eye-good"/></svg><span data-t="quiz.good"></span></button>
+        <button id="quiz-risk" type="button"><svg viewBox="629 205 336 270" aria-hidden="true"><use href="#eye-risk"/></svg><span data-t="quiz.risk"></span></button>
+      </div>
+      <p id="quiz-answer" class="quiz-answer" role="status"></p>
+      <p class="quiz-next"><a id="quiz-check" class="action" href="#check" data-t="close.action" hidden></a><button id="quiz-next" type="button" hidden></button></p>
+    </div>
+  </section>
+
+  <section id="game" class="play">
+    <div class="stack">
+      <h2 data-t="game.name"></h2>
+      <p class="lead" data-t="game.homeBody"></p>
+      <p><a class="action" href="game.html" data-t="game.play"></a></p>
+    </div>
+    <a class="play-picture" href="game.html" tabindex="-1" aria-hidden="true"><img src="img/game.jpg" alt="" width="1200" height="630" loading="lazy"></a>
+  </section>
+
+  <section id="token" class="token">
+    <div class="token-intro">
+      <div>
+        <h2 data-t="token.title"></h2>
+        <p class="lead" data-t="token.lead"></p>
+        <p id="token-status" class="notice"></p>
+        <p id="token-tools" class="tools" hidden><button id="token-check" type="button" data-t="token.check"></button><button id="token-copy" class="plain" type="button" data-t="token.copy"></button><span id="token-tip" class="tip" role="status"></span></p>
+      </div>
+      <img class="coin" src="img/logo.svg" alt="" width="1000" height="1000">
+    </div>
+    <h3 data-t="token.rowsTitle"></h3>
+    <dl id="token-rows"></dl>
+    <h3 data-t="token.splitTitle"></h3>
+    <div class="split" aria-hidden="true"><span class="s-clanker"></span><span class="s-burn"></span><span class="s-project"></span></div>
+    <ul class="split-key">
+      <li class="k-clanker" data-t="token.split.clanker"></li>
+      <li class="k-burn" data-t="token.split.burn"></li>
+      <li class="k-project" data-t="token.split.project"></li>
+    </ul>
+    <h3 data-t="token.whyTitle"></h3>
+    <div id="token-why" class="columns"></div>
+  </section>
+
+  <section id="trust" class="trust">
+    <div class="stack">
+      <h2 data-t="trust.title"></h2>
+      <p class="lead" data-t="trust.lead"></p>
+    </div>
+    <ul id="trust-proofs" class="proofs"></ul>
+    <p class="proof-links"><a href="https://repo.sourcify.dev/8453/0x5e320ea6278107968c119942e57d876c5f922acc" target="_blank" rel="noopener noreferrer" data-t="trust.rules"></a><a href="https://github.com/clanker-devco/DOCS/blob/main/references/audits.md" target="_blank" rel="noopener noreferrer" data-t="trust.audits"></a><a href="https://github.com/gokhanatar/oddeye" target="_blank" rel="noopener noreferrer" data-t="trust.code"></a></p>
+    <div class="powers">
+      <section class="stack"><h3 data-t="trust.cannotTitle"></h3><ul id="trust-cannot"></ul></section>
+      <section class="stack"><h3 data-t="trust.canTitle"></h3><ul id="trust-can"></ul></section>
+    </div>
+    <div class="stack">
+      <h3 id="trust-table-title" data-t="trust.tableTitle"></h3>
+      <div class="table-box" role="region" tabindex="0" aria-labelledby="trust-table-title"><table id="trust-table" aria-labelledby="trust-table-title"></table></div>
+      <p class="table-note" data-t="trust.tableNote"></p>
+    </div>
+  </section>
+
+  <section id="buy" class="buy">
+    <div class="pair">
+      <div class="stack">
+        <h2 data-t="buy.title"></h2>
+        <p id="buy-status" class="notice"></p>
+      </div>
+      <div class="stack">
+        <p id="buy-follow"><span data-t="buy.follow"></span> <a href="https://github.com/gokhanatar/oddeye" target="_blank" rel="noopener noreferrer" data-t="buy.followLink"></a></p>
+        <div id="buy-now" class="buy-now" hidden>
+          <label for="pay-with" data-t="pay.label"></label>
+          <select id="pay-with"></select>
+          <p id="pay-status" role="status"></p>
+          <p id="buy-links" class="buy-links"></p>
+        </div>
+        <p id="track" class="track" hidden><span data-t="buy.trackTitle"></span></p>
+      </div>
+    </div>
+    <ol id="buy-steps"></ol>
+    <p class="early" data-t="buy.early"></p>
+    <div id="buy-help" class="stack" hidden>
+      <h3 data-t="pay.helpTitle"></h3>
+      <div id="pay-help" class="answers"></div>
+    </div>
+  </section>
+
+  <section class="goal">
+    <div class="stack">
+      <h2 data-t="growth.title"></h2>
+      <div id="price-body" class="stack"></div>
+    </div>
+    <div class="agents stack">
+      <h3 data-t="agents.title"></h3>
+      <p data-t="agents.body"></p>
+      <pre dir="ltr" tabindex="0"><code>node mcp/server.mjs
+node cli/scan.mjs base 0x…</code></pre>
+      <p><a href="https://github.com/gokhanatar/oddeye" data-t="agents.code"></a></p>
+    </div>
+  </section>
+
+  <section id="quantum" class="quantum">
+    <div class="stack">
+      <h2 data-t="quantum.title"></h2>
+      <p class="lead" data-t="quantum.lead"></p>
+      <p><a href="https://www.base.org/blog/post-quantum-roadmap" target="_blank" rel="noopener noreferrer" data-t="quantum.source"></a></p>
+    </div>
+    <div id="quantum-points" class="quantum-points"></div>
+  </section>
+
+  <section id="roadmap" class="roadmap">
+    <div class="stack">
+      <h2 data-t="plan.title"></h2>
+      <ol id="plan-steps"></ol>
+      <template id="plan-eye">
+        <svg class="open" viewBox="235 205 336 270" aria-hidden="true"><use href="#eye-good"/></svg>
+        <svg class="shut" viewBox="235 205 336 270" aria-hidden="true"><path d="M255 325C327 446 480 446 551 325M300 386L276 418M403 416V454M506 386L530 418"/></svg>
+      </template>
+      <p class="early" data-t="plan.note"></p>
+    </div>
+    <div class="risks stack">
+      <h3 data-t="plan.riskTitle"></h3>
+      <ul id="plan-risks"></ul>
+    </div>
+  </section>
+
+  <section id="faq" class="faq">
+    <h2 data-t="faq.title"></h2>
+    <div id="faq-items" class="answers"></div>
+  </section>
+
+  <section class="close">
+    <div>
+      <h2 data-t="close.title"></h2>
+      <a class="action" href="#check" data-t="close.action"></a>
+    </div>
+    <svg class="peek" viewBox="40 30 1120 410" aria-hidden="true"><use href="#cat-art"/></svg>
+  </section>
+</main>
+<footer><p data-t="footer.limits"></p><p id="links"><a href="https://github.com/gokhanatar/oddeye" data-t="footer.code"></a></p></footer>
+</body>
+</html>

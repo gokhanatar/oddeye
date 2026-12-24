@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ODDEYE 白皮书</title>
+<meta name="description" content="ODDEYE 的用途、代币如何运作，以及可能出现的问题。">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light">
+<link rel="alternate" hreflang="en" href="https://gokhanatar.github.io/oddeye/whitepaper.html">
+<link rel="alternate" hreflang="de" href="https://gokhanatar.github.io/oddeye/whitepaper.de.html">
+<link rel="alternate" hreflang="fr" href="https://gokhanatar.github.io/oddeye/whitepaper.fr.html">
+<link rel="alternate" hreflang="ja" href="https://gokhanatar.github.io/oddeye/whitepaper.ja.html">
+<link rel="alternate" hreflang="it" href="https://gokhanatar.github.io/oddeye/whitepaper.it.html">
+<link rel="alternate" hreflang="nl" href="https://gokhanatar.github.io/oddeye/whitepaper.nl.html">
+<link rel="alternate" hreflang="es" href="https://gokhanatar.github.io/oddeye/whitepaper.es.html">
+<link rel="alternate" hreflang="pt-BR" href="https://gokhanatar.github.io/oddeye/whitepaper.pt.html">
+<link rel="alternate" hreflang="sv" href="https://gokhanatar.github.io/oddeye/whitepaper.sv.html">
+<link rel="alternate" hreflang="nb" href="https://gokhanatar.github.io/oddeye/whitepaper.nb.html">
+<link rel="alternate" hreflang="da" href="https://gokhanatar.github.io/oddeye/whitepaper.da.html">
+<link rel="alternate" hreflang="fi" href="https://gokhanatar.github.io/oddeye/whitepaper.fi.html">
+<link rel="alternate" hreflang="ar" href="https://gokhanatar.github.io/oddeye/whitepaper.ar.html">
+<link rel="alternate" hreflang="he" href="https://gokhanatar.github.io/oddeye/whitepaper.he.html">
+<link rel="alternate" hreflang="ko" href="https://gokhanatar.github.io/oddeye/whitepaper.ko.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://gokhanatar.github.io/oddeye/whitepaper.zh.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://gokhanatar.github.io/oddeye/whitepaper.tw.html">
+<link rel="alternate" hreflang="tr" href="https://gokhanatar.github.io/oddeye/whitepaper.tr.html">
+<link rel="alternate" hreflang="ru" href="https://gokhanatar.github.io/oddeye/whitepaper.ru.html">
+<link rel="alternate" hreflang="x-default" href="https://gokhanatar.github.io/oddeye/whitepaper.html">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="index.html?lang=zh">ODDEYE</a><nav><a href="index.html?lang=zh#check">检查代币</a><a href="index.html?lang=zh#buy">如何购买</a></nav></header>
+<div class="paper-head"><div><div><h1>白皮书</h1>
+<p>版本 1.5，2026 年 12 月。 <!--status-->代币还没有发行。<!--/status--></p></div><img class="coin" src="img/logo.svg" alt="" width="1000" height="1000"></div></div>
+<nav class="langs" aria-label="语言"><a href="whitepaper.html" lang="en" hreflang="en">English</a><a href="whitepaper.de.html" lang="de" hreflang="de">Deutsch</a><a href="whitepaper.fr.html" lang="fr" hreflang="fr">Français</a><a href="whitepaper.ja.html" lang="ja" hreflang="ja">日本語</a><a href="whitepaper.it.html" lang="it" hreflang="it">Italiano</a><a href="whitepaper.nl.html" lang="nl" hreflang="nl">Nederlands</a><a href="whitepaper.es.html" lang="es" hreflang="es">Español</a><a href="whitepaper.pt.html" lang="pt-BR" hreflang="pt-BR">Português</a><a href="whitepaper.sv.html" lang="sv" hreflang="sv">Svenska</a><a href="whitepaper.nb.html" lang="nb" hreflang="nb">Norsk</a><a href="whitepaper.da.html" lang="da" hreflang="da">Dansk</a><a href="whitepaper.fi.html" lang="fi" hreflang="fi">Suomi</a><a href="whitepaper.ar.html" lang="ar" hreflang="ar">العربية</a><a href="whitepaper.he.html" lang="he" hreflang="he">עברית</a><a href="whitepaper.ko.html" lang="ko" hreflang="ko">한국어</a><a href="whitepaper.zh.html" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">简体中文</a><a href="whitepaper.tw.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="whitepaper.tr.html" lang="tr" hreflang="tr">Türkçe</a><a href="whitepaper.ru.html" lang="ru" hreflang="ru">Русский</a></nav>
+<main class="paper">
+<h2>问题</h2>
+<p>做一个新代币只要一分钟，买它只要一秒。它背后的合约可能藏着伤害买家的权力：有人可以增发代币、停止卖出、封锁钱包、提高税率或替换代码。这些信息是公开的，但大多数人看不懂。</p>
+<p>AI 智能体让问题变得更大。智能体可以在没有人看着的时候买入代币。在钱离开之前，它需要一个程序能读懂的答案。</p>
+
+<h2>目标</h2>
+<p>没有人应该盲目购买。我们希望检查合约像看价格标签一样平常，对人和 AI 智能体都一样。</p>
+
+<h2>ODDEYE 做什么</h2>
+<p>凡城猫常常一只眼睛是蓝色，另一只是琥珀色。ODDEYE 用同样的方式看每个代币。蓝眼睛列出好的迹象。琥珀色眼睛列出风险。第三个列表显示仍待解答的问题。</p>
+<ul>
+<li>它是免费的，不用连接钱包，也不用账号。</li>
+<li>它支持 Base、Ethereum 和 BNB Chain。</li>
+<li>它不给单一的安全分数。一个数字会掩盖原因。</li>
+<li>如果数据来源失败，结果就是待解问题。它绝不会算作好的迹象。</li>
+<li>AI 智能体可以通过 MCP 服务器或命令行使用它。两者都返回 JSON。</li>
+<li>每个结果都有可以分享的链接。</li>
+<li>对于 Base 上的 Clanker v5 代币，它会询问工厂合约，发行时的流动性是否锁定。</li>
+</ul>
+
+<h2>代币</h2>
+<table>
+<tr><th scope="row">名称和代号</th><td>ODDEYE</td></tr>
+<tr><th scope="row">代币类型</th><td>一个以猫为脸的社区代币。它背后的产品是免费的代币检查。</td></tr>
+<tr><th scope="row">网络</th><td>Base</td></tr>
+<tr><th scope="row">发行平台</th><td>Clanker v5</td></tr>
+<tr><th scope="row">供应量</th><td>1,000,000,000，固定。合约没有创建更多代币的函数。</td></tr>
+<tr><th scope="row">分配</th><td>100% 进入交易池。团队 0%，预售 0%，空投 0%。</td></tr>
+<tr><th scope="row">流动性</th><td>一个 Uniswap v4 池。流动性永远无法取走。</td></tr>
+<tr><th scope="row">控制权</th><td>没有所有者，不能暂停，没有封锁名单，不能升级。创建者可以编辑名称、代号、图片和链接，发布公告，并选择谁收取项目份额。这些都不会影响余额、供应量或税率。</td></tr>
+<tr><th scope="row">税率</th><td>每次买入和每次卖出 1%。发行后税率不能更改。只有最初 20 秒更贵，最高 99%，用来阻止机器人。</td></tr>
+</table>
+<p>供应量、池子和合约规则由平台设定。详见 <a href="https://clanker.gitbook.io/documentation">Clanker 文档</a>。</p>
+
+<h2>如何销售</h2>
+<p>没有预售，也没有私募。全部供应量在发行交易中进入公开的交易池，从那一刻起任何人都能购买。价格由池子决定：每次买入推高价格，每次卖出压低价格。</p>
+<p>买家使用自己的钱包，用 Base 上的 ETH 或 USDC 支付。持有 BNB、USDT 和其他币的人可以使用 Jumper 或 Relay，它们是在途中兑换币的独立服务。池子本身持有 ODDEYE 和 USDC。<a href="index.html?lang=zh#buy">购买步骤</a>在网站上，交易页面的链接会在发行当天出现在那里。最初 20 秒的费用可能从 99% 开始，用来阻止机器人，然后降到 1%。</p>
+
+<h2>税去了哪里</h2>
+<ul>
+<li>交易额的 0.50% 给 Clanker。</li>
+<li>交易额的 0.25% 以代币形式留作销毁。它在一个合约里等待，只能去销毁地址。任何钱包都能从 Clanker 页面把它送过去。之后，这些代币就永远退出流通。</li>
+<li>交易额的 0.25% 归项目，用于支付域名、更好的网络节点、外部代码审查和游戏的小奖品。</li>
+</ul>
+<p>例子：一笔 $1,000 的交易，税是 $10。Clanker 得到 $5，价值 $2.50 的代币留作销毁，项目得到 $2.50。</p>
+
+<h2>代币不给你什么</h2>
+<p>ODDEYE 不给利润分成、股息、投票权，也不给对任何人的索偿权。没有代币的人也能同样使用检查。我们把这一点说清楚，是为了不让任何人因为错误的理由购买。</p>
+
+<h2>为什么有人会买？</h2>
+<p>为了支持一个免费工具。每笔交易向项目支付 0.25%，这笔钱让检查对所有人保持免费。规则也很容易核实：固定供应量、锁定的发行流动性、没有团队代币。</p>
+<p>有些人会买，是因为他们认为以后会有更多人想要。这只是猜测，也可能是错的。</p>
+
+<h2>游戏</h2>
+<p>Van Voyage 是网站上的免费游戏。你从屋顶把猫抛出去，看它会遇到什么。游戏金币目前没有金钱价值。</p>
+<p>发行之后可能会开放小奖品。每一抛的金币由服务器抽取，所以改动过的浏览器不会多得任何东西。金币全凭运气：角度和力度不会改变它。每天的抛掷次数、每周的金币数量、每周发放的 ODDEYE，都有固定上限。每份申请在发放前都由人工核对。如果交易手续费没有任何收入，就不会发放。</p>
+<h2>量子计算机</h2>
+<p>Base 上钱包的密钥用到一类数学，强大的量子计算机有一天可能破解它。今天没有任何机器能做到。这是网络上每一种代币面临的风险，任何代币都无法单独消除它。我们不声称 ODDEYE 是抗量子的。</p>
+<p>已经做到的：没有任何密钥能增发 ODDEYE、停止卖出或取走发行时的流动性。破解了创建者密钥的小偷，可以更改名称、图片和链接，也可以把项目份额转到别处。其他人的代币仍在原处。</p>
+<p>接下来：使用抗量子签名的钱包。<a href="https://www.base.org/blog/post-quantum-roadmap">Base 的计划</a>把目标定在 2027 年第一季度。目标不是承诺。当 Base 支持这类钱包时，我们会发布迁移指南。在那之前，从未向外发送过任何东西的地址，更适合存放长期持有的币，因为它的公钥还看不到。</p>
+<h2>价格</h2>
+<p>我们不承诺价格。只有想买的钱多于想卖的钱，价格才会上涨。这个设计去掉了一些常见的崩盘原因：没有团队代币，没有可取走的流动性，也没有新增供应。它不会创造买家。只有有用的工具和真实的社区才能做到。</p>
+<p>我们不会购买虚假交易量，不会用机器人交易，不会付费做隐性推广，也不会公布价格目标。</p>
+
+<h2>计划</h2>
+<ol>
+<li>发布检查工具和代码。修正第一批用户发现的问题。</li>
+<li>发行代币。在网站上显示唯一的真实地址。</li>
+<li>检查更多发行平台的锁定流动性，以及创建代币的钱包的历史。</li>
+<li>把智能体服务器发布为一条命令即可安装的软件包。</li>
+<li>开放游戏的小奖品。数额很小，每周有固定上限，来自交易手续费。</li>
+<li>当 Base 支持抗量子钱包时，发布迁移指南。</li>
+<li>如果有人需要，就增加更多网络。</li>
+</ol>
+<p>顺序是固定的。日期不固定，因为只有一个人在开发。</p>
+
+<h2>风险，以及我们的应对</h2>
+<ul>
+<li>价格可能上涨，也可能下跌。我们不承诺价格。</li>
+<li>项目由一个人开发，也可能停止。代码是公开的，别人可以接着做，而且没有我们，代币也能照常运行。</li>
+<li>ODDEYE 使用 Clanker、Uniswap 和 Base 的合约，那里的故障可能影响它。XORS 公司在2026年10月和11月审查了发行合约。部分问题尚未解决，ODDEYE 也没有单独的审查。</li>
+<li>Base 网络可能暂停，Circle 可能冻结池中的 USDC。两者都可能让交易停止。你的 ODDEYE 仍在你的钱包里。</li>
+<li>检查可能漏掉新的骗术。所以它也会列出没能读取的内容。</li>
+<li>各国关于代币的法律不同，也可能改变。请先了解你所在地的法律。</li>
+<li>会出现同名的仿冒品。只相信官方网站上的地址。</li>
+</ul>
+<p>本文件不是财务或法律建议，也不是出售任何东西的要约。</p>
+</main>
+</body>
+</html>
