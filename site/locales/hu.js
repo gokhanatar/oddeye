@@ -22,7 +22,7 @@ export default {
     },
     ways: { pause: 'leállítsanak minden átutalást', block: 'letiltsanak egy adott tárcát', replace: 'új kódra cseréljék' },
     good: 'Jó jelek', risks: 'Kockázatok', unknown: 'Nyitott kérdések',
-    noGood: 'A kék szem nem talált semmi említésre méltó jót.', noRisks: 'A borostyánszínű szem ebben az ellenőrzésben nem talált kockázatot. Ez még nem bizonyítja, hogy a token biztonságos.',
+    noGood: 'A kék szem nem talált semmi említésre méltó jót.', noRisks: 'A borostyánszínű szem ebben az ellenőrzésben nem talált kockázatot.',
     supply: 'Teljes kínálat: {supply}. Ebből a szokásos égetési címen van: {burned}.', supplyOnly: 'Teljes kínálat: {supply}.', explorer: 'Megnyitás a blokkböngészőben', copy: 'Az eredmény linkjének másolása', copied: 'Link kimásolva', copyFailed: 'A másolás nem sikerült. Másold ki a linket a címsorból.', unnamed: 'Névtelen token',
     done: 'Az ellenőrzés kész. Jó jelek: {good}, kockázatok: {risks}, nyitott kérdések: {unknown}.',
   },

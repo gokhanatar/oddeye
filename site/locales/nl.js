@@ -48,7 +48,7 @@ export default {
     risks: "Risico's",
     unknown: 'Open vragen',
     noGood: 'Het blauwe oog vond niets goeds om te melden.',
-    noRisks: 'Het amberkleurige oog vond in deze check geen risico. Dat is geen bewijs dat de token veilig is.',
+    noRisks: 'Het amberkleurige oog vond in deze check geen risico.',
     supply: 'Voorraad: {supply}. Daarvan op het gebruikelijke burn-adres: {burned}.',
     supplyOnly: 'Voorraad: {supply}.',
     explorer: 'Openen in blockexplorer',

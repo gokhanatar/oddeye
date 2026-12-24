@@ -48,7 +48,7 @@ export default {
     risks: 'Risikoer',
     unknown: 'Åpne spørsmål',
     noGood: 'Det blå øyet fant ingenting bra å melde.',
-    noRisks: 'Det ravgule øyet fant ingen risiko i denne sjekken. Det beviser ikke at tokenen er trygg.',
+    noRisks: 'Det ravgule øyet fant ingen risiko i denne sjekken.',
     supply: 'Antall: {supply}. Av disse ligger {burned} på den vanlige brenneadressen.',
     supplyOnly: 'Antall: {supply}.',
     explorer: 'Åpne i blokkutforskeren',

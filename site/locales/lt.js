@@ -22,7 +22,7 @@ export default {
     },
     ways: { pause: 'sustabdyti visus pervedimus', block: 'užblokuoti pasirinktą piniginę', replace: 'būti pakeista nauju kodu' },
     good: 'Geri ženklai', risks: 'Rizikos', unknown: 'Atviri klausimai',
-    noGood: 'Mėlynoji akis nerado nieko gero, apie ką būtų verta pranešti.', noRisks: 'Per šią patikrą gintarinė akis rizikų nerado. Tai dar neįrodo, kad žetonas saugus.',
+    noGood: 'Mėlynoji akis nerado nieko gero, apie ką būtų verta pranešti.', noRisks: 'Per šią patikrą gintarinė akis rizikų nerado.',
     supply: 'Bendras kiekis: {supply}. Iš jo standartiniame deginimo adrese: {burned}.', supplyOnly: 'Bendras kiekis: {supply}.', explorer: 'Atverti blokų naršyklėje', copy: 'Kopijuoti rezultato nuorodą', copied: 'Nuoroda nukopijuota', copyFailed: 'Nukopijuoti nepavyko. Nukopijuokite nuorodą iš adreso juostos.', unnamed: 'Žetonas be pavadinimo',
     done: 'Patikra baigta. Geri ženklai: {good}, rizikos: {risks}, atviri klausimai: {unknown}.',
   },

@@ -22,7 +22,7 @@ export default {
     },
     ways: { pause: 'bütün köçürmələri dayandıra bilər', block: 'ayrıca bir pulqabını bloklaya bilər', replace: 'yeni kodla əvəz edilə bilər' },
     good: 'Yaxşı əlamətlər', risks: 'Risklər', unknown: 'Açıq suallar',
-    noGood: 'Mavi göz qeyd etməli yaxşı bir şey tapmadı.', noRisks: 'Kəhrəba göz bu yoxlamada risk tapmadı. Bu, tokenin təhlükəsiz olduğuna sübut deyil.',
+    noGood: 'Mavi göz qeyd etməli yaxşı bir şey tapmadı.', noRisks: 'Kəhrəba göz bu yoxlamada risk tapmadı.',
     supply: 'Ümumi say: {supply}. Bunun {burned} qədəri standart yandırma ünvanındadır.', supplyOnly: 'Ümumi say: {supply}.', explorer: 'Blokçeyn brauzerində aç', copy: 'Nəticənin linkini kopyala', copied: 'Link kopyalandı', copyFailed: 'Kopyalamaq alınmadı. Linki ünvan sətrindən kopyalayın.', unnamed: 'Adsız token',
     done: 'Yoxlama bitdi. Yaxşı əlamətlər: {good}. Risklər: {risks}. Açıq suallar: {unknown}.',
   },

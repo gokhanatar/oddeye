@@ -48,7 +48,7 @@ export default {
     risks: '風險',
     unknown: '待確認事項',
     noGood: '藍眼睛沒有找到好跡象。',
-    noRisks: '琥珀色眼睛在這次檢查中沒有發現風險。這不代表代幣一定安全。',
+    noRisks: '琥珀色眼睛在這次檢查中沒有發現風險。',
     supply: '供應量 {supply}。其中 {burned} 位於標準銷毀地址。',
     supplyOnly: '供應量 {supply}。',
     explorer: '在區塊鏈瀏覽器開啟',

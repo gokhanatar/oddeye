@@ -22,7 +22,7 @@ export default {
     },
     ways: { pause: 'zaustavi sve transfere', block: 'blokira pojedinačni novčanik', replace: 'bude zamenjen novim kodom' },
     good: 'Dobri znaci', risks: 'Rizici', unknown: 'Otvorena pitanja',
-    noGood: 'Plavo oko nije našlo ništa što bi navelo kao dobar znak.', noRisks: 'Ćilibarsko oko u ovoj proveri nije našlo nijedan rizik. To nije dokaz da je token bezbedan.',
+    noGood: 'Plavo oko nije našlo ništa što bi navelo kao dobar znak.', noRisks: 'Ćilibarsko oko u ovoj proveri nije našlo nijedan rizik.',
     supply: 'Ukupna ponuda: {supply}. Na standardnoj adresi za spaljivanje: {burned}.', supplyOnly: 'Ukupna ponuda: {supply}.', explorer: 'Otvori u pregledaču blokova', copy: 'Kopiraj link do rezultata', copied: 'Link je kopiran', copyFailed: 'Kopiranje nije uspelo. Kopirajte link iz adresne trake.', unnamed: 'Token bez imena',
     done: 'Provera je završena. Dobri znaci: {good}, rizici: {risks}, otvorena pitanja: {unknown}.',
   },

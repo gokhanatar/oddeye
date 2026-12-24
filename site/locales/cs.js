@@ -22,7 +22,7 @@ export default {
     },
     ways: { pause: 'pozastavit všechny převody', block: 'zablokovat jednotlivou peněženku', replace: 'vyměnit svůj kód za nový' },
     good: 'Dobrá znamení', risks: 'Rizika', unknown: 'Otevřené otázky',
-    noGood: 'Modré oko nenašlo nic dobrého.', noRisks: 'Jantarové oko při této kontrole žádné riziko nenašlo. Není to ale důkaz, že je token bezpečný.',
+    noGood: 'Modré oko nenašlo nic dobrého.', noRisks: 'Jantarové oko při této kontrole žádné riziko nenašlo.',
     supply: 'Zásoba: {supply}. Na standardní spalovací adrese: {burned}.', supplyOnly: 'Zásoba: {supply}.', explorer: 'Otevřít v prohlížeči bloků', copy: 'Kopírovat odkaz na výsledek', copied: 'Odkaz zkopírován', copyFailed: 'Kopírování se nepovedlo. Zkopírujte odkaz z adresního řádku.', unnamed: 'Token beze jména',
     done: 'Kontrola dokončena. Dobrá znamení: {good}, rizika: {risks}, otevřené otázky: {unknown}.',
   },

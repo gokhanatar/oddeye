@@ -48,7 +48,7 @@ export default {
     risks: 'Riesgos',
     unknown: 'Preguntas abiertas',
     noGood: 'El ojo azul no encontró nada bueno que contar.',
-    noRisks: 'El ojo ámbar no encontró riesgos en esta revisión. Eso no demuestra que el token sea seguro.',
+    noRisks: 'El ojo ámbar no encontró riesgos en esta revisión.',
     supply: 'Suministro: {supply}. En la dirección de quema estándar: {burned}.',
     supplyOnly: 'Suministro: {supply}.',
     explorer: 'Abrir en el explorador de bloques',

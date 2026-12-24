@@ -22,7 +22,7 @@ export default {
     },
     ways: { pause: 'menghentikan semua transfer', block: 'memblokir dompet tertentu', replace: 'diganti dengan kode baru' },
     good: 'Tanda baik', risks: 'Risiko', unknown: 'Pertanyaan terbuka',
-    noGood: 'Mata biru tidak menemukan hal baik untuk dilaporkan.', noRisks: 'Mata kuning tidak menemukan risiko dalam pemeriksaan ini. Itu bukan bukti bahwa token ini aman.',
+    noGood: 'Mata biru tidak menemukan hal baik untuk dilaporkan.', noRisks: 'Mata kuning tidak menemukan risiko dalam pemeriksaan ini.',
     supply: 'Suplai {supply}. Sebanyak {burned} di antaranya ada di alamat burn standar.', supplyOnly: 'Suplai {supply}.', explorer: 'Buka di block explorer', copy: 'Salin tautan hasil ini', copied: 'Tautan disalin', copyFailed: 'Gagal menyalin. Salin tautan dari bilah alamat.', unnamed: 'Token tanpa nama',
     done: 'Pemeriksaan selesai. Tanda baik: {good}. Risiko: {risks}. Pertanyaan terbuka: {unknown}.',
   },

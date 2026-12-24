@@ -48,7 +48,7 @@ export default {
     risks: '风险',
     unknown: '待确认项',
     noGood: '蓝眼睛没有找到好迹象。',
-    noRisks: '琥珀色眼睛在这次检查中没有发现风险。这不能证明代币是安全的。',
+    noRisks: '琥珀色眼睛在这次检查中没有发现风险。',
     supply: '供应量 {supply}。其中 {burned} 在标准销毁地址。',
     supplyOnly: '供应量 {supply}。',
     explorer: '在区块浏览器中打开',

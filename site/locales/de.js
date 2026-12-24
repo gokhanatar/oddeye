@@ -48,7 +48,7 @@ export default {
     risks: 'Risiken',
     unknown: 'Offene Fragen',
     noGood: 'Das blaue Auge hat nichts Gutes zu melden.',
-    noRisks: 'Das bernsteinfarbene Auge hat bei diesem Check kein Risiko gefunden. Das beweist nicht, dass der Token sicher ist.',
+    noRisks: 'Das bernsteinfarbene Auge hat bei diesem Check kein Risiko gefunden.',
     supply: 'Gesamtmenge: {supply}. Davon auf der üblichen Burn-Adresse: {burned}.',
     supplyOnly: 'Gesamtmenge: {supply}.',
     explorer: 'Im Block-Explorer öffnen',
