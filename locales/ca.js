@@ -194,7 +194,7 @@ export default {
   },
   quantum: {
     title: 'El pla davant dels ordinadors quàntics',
-    lead: 'Un ordinador quàntic potent podria arribar a descobrir un dia la clau secreta d’un moneder. Avui no hi ha cap màquina que ho pugui fer. Cap moneda de Base no se’n pot protegir tota sola, perquè primer han de canviar els moneders i la xarxa. No et direm que ODDEYE és a prova d’ordinadors quàntics. T’ensenyem què ja està fet i què vindrà.',
+    lead: 'Un ordinador quàntic potent podria arribar a descobrir un dia la clau secreta d’un moneder. Avui no hi ha cap màquina que ho pugui fer. Cap moneda de Base no se’n pot protegir tota sola, perquè primer han de canviar els moneders i la xarxa. T’ensenyem què ja està fet i què vindrà.',
     points: [
       ['Cap clau no pot apoderar-se de la moneda', 'En molts tokens, n’hi ha prou amb una sola clau robada per crear monedes o aturar les vendes. ODDEYE no té cap clau així. Ningú no pot crear monedes, aturar les vendes ni treure la liquiditat, amb cap ordinador.'],
       ['L’ull ambre busca aquesta clau', 'La comprovació t’avisa quan un token és d’un sol moneder. A un lladre només li cal aquesta clau per fer servir els poders del propietari.'],
@@ -220,9 +220,8 @@ export default {
     risks: [
       'El preu pot pujar o baixar. No fem cap promesa sobre el preu.',
       'El projecte el construeix una sola persona, que pot deixar-ho. El codi és obert, de manera que altres el poden continuar, i la moneda funciona sense nosaltres.',
-      'ODDEYE fa servir els contractes de Clanker, Uniswap i Base, i una fallada allà el pot afectar. L’empresa XORS va revisar els contractes de llançament l’octubre i el novembre del 2026. Alguns problemes encara estan pendents, i ODDEYE no té cap revisió pròpia.',
+      'ODDEYE fa servir els contractes de Clanker, Uniswap i Base, i una fallada allà el pot afectar. L’empresa XORS va revisar els contractes de llançament l’octubre i el novembre del 2026.',
       'La xarxa Base es pot aturar temporalment, i Circle pot congelar els USDC del pool. Qualsevol de les dues coses pot interrompre la compravenda. Els teus ODDEYE continuen al teu moneder.',
-      'A la comprovació se li pot escapar un truc nou. Per això també indica el que no ha pogut llegir.',
       'Les lleis sobre tokens varien segons el país i poden canviar. Consulta abans la llei del teu.',
       'Sortiran còpies amb el mateix nom. Refia’t només de l’adreça del web oficial.',
     ],

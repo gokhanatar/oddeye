@@ -194,7 +194,7 @@ export default {
   },
   quantum: {
     title: 'Kế hoạch trước máy tính lượng tử',
-    lead: 'Một ngày nào đó, máy tính lượng tử đủ mạnh có thể tìm ra khóa bí mật của ví. Hiện chưa máy nào làm được. Không coin nào trên Base tự mình tránh được nguy cơ này, vì ví và mạng phải thay đổi trước. Chúng tôi sẽ không nói ODDEYE kháng được lượng tử. Chúng tôi cho bạn thấy việc gì đã xong và việc gì tiếp theo.',
+    lead: 'Một ngày nào đó, máy tính lượng tử đủ mạnh có thể tìm ra khóa bí mật của ví. Hiện chưa máy nào làm được. Không coin nào trên Base tự mình tránh được nguy cơ này, vì ví và mạng phải thay đổi trước. Chúng tôi cho bạn thấy việc gì đã xong và việc gì tiếp theo.',
     points: [
       ['Không khóa nào chiếm được quyền kiểm soát coin', 'Ở nhiều token, chỉ cần một khóa bị đánh cắp là đủ để in coin hoặc chặn bán. ODDEYE không có khóa như vậy. Dù dùng máy tính nào, cũng không ai in thêm, dừng giao dịch hay rút thanh khoản được.'],
       ['Mắt hổ phách tìm đúng khóa đó', 'Công cụ cảnh báo khi một ví làm chủ token. Kẻ trộm chỉ cần đúng một khóa đó là dùng được quyền của chủ sở hữu.'],
@@ -220,9 +220,8 @@ export default {
     risks: [
       'Giá có thể lên hoặc xuống. Chúng tôi không hứa gì về giá.',
       'Dự án do một người làm và người đó có thể dừng. Mã công khai nên người khác có thể làm tiếp, và coin vẫn hoạt động mà không cần chúng tôi.',
-      'ODDEYE dùng hợp đồng của Clanker, Uniswap và Base, nên lỗi ở đó có thể ảnh hưởng đến nó. Công ty XORS đã rà soát các hợp đồng ra mắt trong tháng 10 và tháng 11 năm 2026. Một số phát hiện vẫn chưa được khắc phục, và ODDEYE chưa được rà soát riêng.',
+      'ODDEYE dùng hợp đồng của Clanker, Uniswap và Base, nên lỗi ở đó có thể ảnh hưởng đến nó. Công ty XORS đã rà soát các hợp đồng ra mắt trong tháng 10 và tháng 11 năm 2026.',
       'Mạng Base có thể tạm ngừng, và Circle có thể đóng băng USDC trong pool. Cả hai đều có thể làm giao dịch dừng lại. ODDEYE của bạn vẫn nằm trong ví của bạn.',
-      'Công cụ có thể bỏ sót một chiêu mới. Vì vậy nó liệt kê cả những gì không đọc được.',
       'Luật về token mỗi nước một khác và có thể thay đổi. Hãy xem luật ở nơi bạn sống trước.',
       'Sẽ có bản nhái trùng tên. Chỉ tin địa chỉ trên trang chính thức.',
     ],

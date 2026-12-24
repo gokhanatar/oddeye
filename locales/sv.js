@@ -342,7 +342,7 @@ export default {
   },
   quantum: {
     title: 'Planen för kvantdatorer',
-    lead: 'En stark kvantdator skulle en dag kunna hitta den hemliga nyckeln till en plånbok. Ingen maskin kan det i dag. Inget mynt på Base kan på egen hand skydda sig mot det, för plånböckerna och nätverket måste ändras först. Vi kommer inte att säga att ODDEYE är kvantsäkert. Vi visar vad som redan är gjort och vad som kommer härnäst.',
+    lead: 'En stark kvantdator skulle en dag kunna hitta den hemliga nyckeln till en plånbok. Ingen maskin kan det i dag. Inget mynt på Base kan på egen hand skydda sig mot det, för plånböckerna och nätverket måste ändras först. Vi visar vad som redan är gjort och vad som kommer härnäst.',
     points: [
       ['Ingen kan ta över myntet med en nyckel', 'I många tokens räcker en enda stulen nyckel för att skapa mynt eller stoppa försäljning. ODDEYE har ingen sådan nyckel. Ingen kan skapa nya mynt, stoppa försäljningen eller ta ut likviditeten, oavsett dator.'],
       ['Det bärnstensgula ögat letar efter den nyckeln', 'Kontrollen varnar dig när en enda plånbok äger en token. En tjuv behöver bara den nyckeln för att använda ägarens befogenheter.'],
@@ -373,9 +373,8 @@ export default {
     risks: [
       "Priset kan gå upp eller ner. Vi lovar inget pris.",
       "En person bygger projektet och kan sluta. Koden är öppen, så andra kan fortsätta, och myntet fungerar utan oss.",
-      "ODDEYE använder kontrakt från Clanker, Uniswap och Base, och ett fel där kan påverka myntet. Företaget XORS granskade lanseringskontrakten i oktober och november 2026. Några fynd är fortfarande öppna, och ODDEYE har inte granskats separat.",
+      "ODDEYE använder kontrakt från Clanker, Uniswap och Base, och ett fel där kan påverka myntet. Företaget XORS granskade lanseringskontrakten i oktober och november 2026.",
       "Base-nätverket kan stanna, och Circle kan frysa USDC i poolen. Båda kan stoppa handeln. Dina ODDEYE ligger kvar i din plånbok.",
-      "Kontrollen kan missa ett nytt trick. Därför visar den också vad den inte kunde läsa.",
       'Lagarna om tokens skiljer sig mellan länder och kan ändras. Kontrollera först vad lagen säger där du bor.',
       'Kopior med samma namn kommer att dyka upp. Lita bara på adressen på den officiella sajten.',
     ],

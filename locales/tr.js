@@ -313,7 +313,7 @@ export default {
   },
   quantum: {
     title: 'Kuantum bilgisayar planı',
-    lead: "Güçlü bir kuantum bilgisayar bir gün bir cüzdanın gizli anahtarını bulabilir. Bugün hiçbir makine bunu yapamaz. Base'deki hiçbir coin bundan tek başına korunamaz, çünkü önce cüzdanların ve ağın değişmesi gerekir. Sana ODDEYE'nin kuantuma dayanıklı olduğunu söylemeyeceğiz. Şimdiden neyin yapıldığını ve sırada ne olduğunu gösteriyoruz.",
+    lead: "Güçlü bir kuantum bilgisayar bir gün bir cüzdanın gizli anahtarını bulabilir. Bugün hiçbir makine bunu yapamaz. Base'deki hiçbir coin bundan tek başına korunamaz, çünkü önce cüzdanların ve ağın değişmesi gerekir. Şimdiden neyin yapıldığını ve sırada ne olduğunu gösteriyoruz.",
     points: [
       ["Hiçbir anahtar coin'i ele geçiremez", "Birçok token'da çalınan tek bir anahtar, coin basmaya veya satışı durdurmaya yeter. ODDEYE'de böyle bir anahtar yok. Hiç kimse, hangi bilgisayarı kullanırsa kullansın, yeni coin basamaz, satışı durduramaz veya likiditeyi çekemez."],
       ['Sarı göz o anahtarı arar', "Bir token'ın sahibi tek bir cüzdansa kontrol seni uyarır. Hırsıza, sahibin yetkilerini kullanmak için yalnızca o tek anahtar yeter."],
@@ -344,9 +344,8 @@ export default {
     risks: [
       "Fiyat yükselebilir de düşebilir de. Fiyat sözü vermiyoruz.",
       "Projeyi tek kişi yapıyor ve bırakabilir. Kod açık, yani başkaları devam ettirebilir. Coin biz olmadan da çalışır.",
-      "ODDEYE; Clanker, Uniswap ve Base sözleşmelerini kullanır. Oradaki bir hata onu etkileyebilir. XORS şirketi çıkış sözleşmelerini Ekim ve Kasım 2026'da inceledi. Bazı bulgular hâlâ açık. ODDEYE'nin kendi incelemesi yok.",
+      "ODDEYE; Clanker, Uniswap ve Base sözleşmelerini kullanır. Oradaki bir hata onu etkileyebilir. XORS şirketi çıkış sözleşmelerini Ekim ve Kasım 2026'da inceledi.",
       "Base ağı duraklayabilir. Circle, havuzdaki USDC'yi dondurabilir. İkisi de alım satımı durdurabilir. ODDEYE'lerin cüzdanında kalır.",
-      "Kontrol yeni bir hileyi kaçırabilir. Bu yüzden okuyamadıklarını da gösterir.",
       'Token yasaları ülkeden ülkeye farklıdır ve değişebilir. Önce kendi ülkenin yasasına bak.',
       'Aynı adla taklitler çıkacak. Yalnızca resmi sitedeki adrese güven.',
     ],

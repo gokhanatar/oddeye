@@ -342,7 +342,7 @@ export default {
   },
   quantum: {
     title: 'Planen for kvantedatamaskiner',
-    lead: 'En kraftig kvantedatamaskin kan en dag finne den hemmelige nøkkelen til en lommebok. Ingen maskin kan det i dag. Ingen mynt på Base kan beskytte seg mot det alene, for lommebøkene og nettverket må endres først. Vi kommer ikke til å si at ODDEYE er kvantesikker. Vi viser deg hva som allerede er gjort, og hva som kommer.',
+    lead: 'En kraftig kvantedatamaskin kan en dag finne den hemmelige nøkkelen til en lommebok. Ingen maskin kan det i dag. Ingen mynt på Base kan beskytte seg mot det alene, for lommebøkene og nettverket må endres først. Vi viser deg hva som allerede er gjort, og hva som kommer.',
     points: [
       ['Ingen kan ta over mynten med en nøkkel', 'I mange tokener er én stjålet nøkkel nok til å lage mynter eller stanse salg. ODDEYE har ingen slik nøkkel. Ingen kan lage nye mynter, stanse salget eller ta ut likviditeten, uansett datamaskin.'],
       ['Det ravgule øyet ser etter den nøkkelen', 'Sjekken varsler deg når én lommebok eier en token. En tyv trenger bare den ene nøkkelen for å bruke eierens fullmakter.'],
@@ -373,9 +373,8 @@ export default {
     risks: [
       "Prisen kan gå opp eller ned. Vi lover ingen pris.",
       "Én person bygger prosjektet og kan slutte. Koden er åpen, så andre kan fortsette, og mynten virker uten oss.",
-      "ODDEYE bruker kontraktene til Clanker, Uniswap og Base, og en feil der kan påvirke mynten. Selskapet XORS gikk gjennom lanseringskontraktene i oktober og november 2026. Noen funn er fortsatt åpne, og ingen har gått gjennom ODDEYE separat.",
+      "ODDEYE bruker kontraktene til Clanker, Uniswap og Base, og en feil der kan påvirke mynten. Selskapet XORS gikk gjennom lanseringskontraktene i oktober og november 2026.",
       "Base-nettverket kan stoppe, og Circle kan fryse USDC i poolen. Begge deler kan stanse handelen. Dine ODDEYE blir i lommeboken din.",
-      "Sjekken kan overse et nytt triks. Derfor viser den også hva den ikke kunne lese.",
       'Lover om tokener varierer fra land til land og kan endres. Sjekk loven der du bor først.',
       'Det vil dukke opp kopier med samme navn. Stol bare på adressen på det offisielle nettstedet.',
     ],

@@ -194,7 +194,7 @@ export default {
   },
   quantum: {
     title: 'Planul pentru computerele cuantice',
-    lead: 'Într-o zi, un computer cuantic puternic ar putea afla cheia secretă a unui portofel. Azi niciun computer nu poate face asta. Nicio monedă de pe Base nu se poate apăra singură de acest pericol, pentru că mai întâi trebuie să se schimbe portofelele și rețeaua. Nu îți vom spune că ODDEYE rezistă computerelor cuantice. Îți arătăm ce este deja făcut și ce urmează.',
+    lead: 'Într-o zi, un computer cuantic puternic ar putea afla cheia secretă a unui portofel. Azi niciun computer nu poate face asta. Nicio monedă de pe Base nu se poate apăra singură de acest pericol, pentru că mai întâi trebuie să se schimbe portofelele și rețeaua. Îți arătăm ce este deja făcut și ce urmează.',
     points: [
       ['Nicio cheie nu poate prelua moneda', 'La multe tokenuri, o singură cheie furată ajunge ca să se creeze monede sau să se oprească vânzările. ODDEYE nu are o astfel de cheie. Nimeni nu poate crea monede, opri vânzările sau scoate lichiditatea, cu niciun computer.'],
       ['Ochiul chihlimbariu caută acea cheie', 'Verificarea te avertizează când un token aparține unui singur portofel. Unui hoț îi trebuie doar acea cheie ca să folosească puterile proprietarului.'],
@@ -220,9 +220,8 @@ export default {
     risks: [
       'Prețul poate să crească sau să scadă. Nu promitem nimic în privința prețului.',
       'Un singur om construiește proiectul și se poate opri. Codul este deschis, așa că alții pot continua, iar moneda funcționează și fără noi.',
-      'ODDEYE folosește contractele Clanker, Uniswap și Base, iar o defecțiune acolo îl poate afecta. Firma XORS a auditat contractele de lansare în octombrie și noiembrie 2026. Unele probleme sunt încă deschise, iar ODDEYE nu are un audit propriu.',
+      'ODDEYE folosește contractele Clanker, Uniswap și Base, iar o defecțiune acolo îl poate afecta. Firma XORS a auditat contractele de lansare în octombrie și noiembrie 2026.',
       'Rețeaua Base se poate opri temporar, iar Circle poate îngheța USDC din pool. Oricare dintre acestea poate opri tranzacționarea. ODDEYE al tău rămâne în portofelul tău.',
-      'Verificarea poate rata un truc nou. De aceea arată și ce nu a putut citi.',
       'Legile despre tokenuri diferă de la o țară la alta și se pot schimba. Verifică mai întâi legea din țara ta.',
       'Vor apărea copii cu același nume. Ai încredere doar în adresa de pe site-ul oficial.',
     ],

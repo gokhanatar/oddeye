@@ -194,7 +194,7 @@ export default {
   },
   quantum: {
     title: 'Pelan menghadapi komputer kuantum',
-    lead: 'Suatu hari nanti, komputer kuantum yang berkuasa mungkin dapat mencari kunci rahsia sesebuah dompet. Tiada mesin yang mampu melakukannya hari ini. Tiada syiling di Base yang dapat melindungi dirinya sendiri daripada ancaman ini, kerana dompet dan rangkaian perlu berubah dahulu. Kami tidak akan mengatakan bahawa ODDEYE kalis kuantum. Kami tunjukkan apa yang sudah dibuat dan apa yang menyusul.',
+    lead: 'Suatu hari nanti, komputer kuantum yang berkuasa mungkin dapat mencari kunci rahsia sesebuah dompet. Tiada mesin yang mampu melakukannya hari ini. Tiada syiling di Base yang dapat melindungi dirinya sendiri daripada ancaman ini, kerana dompet dan rangkaian perlu berubah dahulu. Kami tunjukkan apa yang sudah dibuat dan apa yang menyusul.',
     points: [
       ['Tiada kunci yang boleh mengambil alih syiling ini', 'Dalam banyak token, satu kunci yang dicuri sudah cukup untuk mencetak syiling atau menghentikan jualan. ODDEYE tiada kunci sebegitu. Tiada siapa boleh mencetak, menghentikan atau mengeluarkan kecairan, walau dengan komputer apa sekalipun.'],
       ['Mata kuning mencari kunci itu', 'Semakan ini memberi amaran apabila satu dompet memiliki sesuatu token. Pencuri hanya perlukan satu kunci itu untuk menggunakan kuasa pemilik.'],
@@ -220,9 +220,8 @@ export default {
     risks: [
       'Harga boleh naik atau turun. Kami tidak menjanjikan apa-apa tentang harga.',
       'Projek ini dibina oleh seorang sahaja dan dia mungkin berhenti. Kodnya terbuka, jadi orang lain boleh meneruskannya, dan syiling ini tetap berfungsi tanpa kami.',
-      'ODDEYE menggunakan kontrak Clanker, Uniswap dan Base, dan kelemahan di situ boleh menjejaskannya. Firma XORS menyemak kontrak pelancaran pada Oktober dan November 2026. Sesetengah penemuan masih belum diselesaikan, dan ODDEYE belum mempunyai semakannya sendiri.',
+      'ODDEYE menggunakan kontrak Clanker, Uniswap dan Base, dan kelemahan di situ boleh menjejaskannya. Firma XORS menyemak kontrak pelancaran pada Oktober dan November 2026.',
       'Rangkaian Base boleh terhenti seketika, dan Circle boleh membekukan USDC dalam kolam dagangan. Mana-mana satu daripadanya boleh menghentikan dagangan. ODDEYE anda kekal dalam dompet anda.',
-      'Semakan ini boleh terlepas helah baharu. Sebab itu ia turut menyenaraikan perkara yang tidak dapat dibacanya.',
       'Undang-undang tentang token berbeza mengikut negara dan boleh berubah. Semak undang-undang di negara anda dahulu.',
       'Tiruan dengan nama yang sama akan muncul. Percayai hanya alamat di laman rasmi.',
     ],

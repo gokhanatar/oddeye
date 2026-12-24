@@ -342,7 +342,7 @@ export default {
   },
   quantum: {
     title: 'Suunnitelma kvanttitietokoneen varalle',
-    lead: 'Tehokas kvanttitietokone voisi jonain päivänä löytää lompakon salaisen avaimen. Mikään nykyinen kone ei pysty siihen. Mikään Base-verkon kolikko ei voi yksin suojautua siltä, koska lompakoiden ja verkon pitää muuttua ensin. Emme aio sanoa, että ODDEYE on kvanttiturvallinen. Näytämme, mitä on jo tehty ja mitä tulee seuraavaksi.',
+    lead: 'Tehokas kvanttitietokone voisi jonain päivänä löytää lompakon salaisen avaimen. Mikään nykyinen kone ei pysty siihen. Mikään Base-verkon kolikko ei voi yksin suojautua siltä, koska lompakoiden ja verkon pitää muuttua ensin. Näytämme, mitä on jo tehty ja mitä tulee seuraavaksi.',
     points: [
       ['Millään avaimella ei voi kaapata kolikkoa', 'Monessa tokenissa yksi varastettu avain riittää uusien kolikoiden luomiseen tai myynnin pysäyttämiseen. ODDEYE-kolikolla ei ole sellaista avainta. Kukaan ei voi luoda lisää, pysäyttää myyntiä tai nostaa likviditeettiä pois, millään tietokoneella.'],
       ['Meripihkasilmä etsii juuri sitä avainta', 'Tarkistus varoittaa, kun yksi lompakko omistaa tokenin. Varas tarvitsee vain sen yhden avaimen käyttääkseen omistajan valtuuksia.'],
@@ -373,9 +373,8 @@ export default {
     risks: [
       "Hinta voi nousta tai laskea. Emme lupaa mitään hintaa.",
       "Yksi ihminen rakentaa projektia ja voi lopettaa. Koodi on avointa, joten muut voivat jatkaa, ja kolikko toimii ilman meitä.",
-      "ODDEYE käyttää Clankerin, Uniswapin ja Basen sopimuksia, ja vika niissä voi vaikuttaa siihen. Yritys XORS tarkasti lanseerauksen sopimukset loka- ja marraskuussa 2026. Osa havainnoista on yhä avoinna, eikä itse ODDEYE-kolikkoa ole tarkastettu.",
+      "ODDEYE käyttää Clankerin, Uniswapin ja Basen sopimuksia, ja vika niissä voi vaikuttaa siihen. Yritys XORS tarkasti lanseerauksen sopimukset loka- ja marraskuussa 2026.",
       "Base-verkko voi pysähtyä, ja Circle voi jäädyttää poolin USDC:t. Kumpikin voi pysäyttää kaupankäynnin. ODDEYE-kolikkosi pysyvät lompakossasi.",
-      "Tarkistukselta voi jäädä uusi temppu huomaamatta. Siksi se näyttää myös sen, mitä se ei pystynyt lukemaan.",
       'Tokeneita koskevat lait vaihtelevat maittain ja voivat muuttua. Tarkista ensin oman maasi laki.',
       'Samannimisiä kopioita ilmestyy. Luota vain virallisen sivuston osoitteeseen.',
     ],

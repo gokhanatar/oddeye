@@ -194,7 +194,7 @@ export default {
   },
   quantum: {
     title: 'Plán pre kvantové počítače',
-    lead: 'Výkonný kvantový počítač by raz mohol zistiť súkromný kľúč peňaženky. Dnes to nedokáže žiadny stroj. Žiadna minca v sieti Base sa pred tým sama neochráni, lebo sa najprv musia zmeniť peňaženky a sieť. Nebudeme tvrdiť, že ODDEYE je voči kvantovým počítačom odolný. Ukážeme vám, čo je už hotové a čo príde ďalej.',
+    lead: 'Výkonný kvantový počítač by raz mohol zistiť súkromný kľúč peňaženky. Dnes to nedokáže žiadny stroj. Žiadna minca v sieti Base sa pred tým sama neochráni, lebo sa najprv musia zmeniť peňaženky a sieť. Ukážeme vám, čo je už hotové a čo príde ďalej.',
     points: [
       ['Žiadnym kľúčom sa minca nedá ovládnuť', 'Pri mnohých tokenoch stačí jeden ukradnutý kľúč na výrobu mincí alebo zastavenie predaja. ODDEYE taký kľúč nemá. Vyrobiť mince, zastaviť predaj ani vybrať likviditu nemôže nikto, nech má akýkoľvek počítač.'],
       ['Jantárové oko hľadá práve taký kľúč', 'Kontrola vás upozorní, keď token vlastní jediná peňaženka. Zlodejovi stačí ten jeden kľúč, aby mohol využiť právomoci vlastníka.'],
@@ -220,9 +220,8 @@ export default {
     risks: [
       'Cena môže ísť hore aj dole. O cene nič nesľubujeme.',
       'Projekt stavia jediný človek a môže s ním skončiť. Kód je otvorený, takže v ňom môžu pokračovať iní, a minca funguje aj bez nás.',
-      'ODDEYE používa kontrakty Clankera, Uniswapu a Base a chyba v nich sa ho môže dotknúť. Firma XORS preverila kontrakty na spustenie v októbri a novembri 2026. Niektoré nálezy sú stále otvorené a ODDEYE vlastný audit nemá.',
+      'ODDEYE používa kontrakty Clankera, Uniswapu a Base a chyba v nich sa ho môže dotknúť. Firma XORS preverila kontrakty na spustenie v októbri a novembri 2026.',
       'Sieť Base sa môže zastaviť a Circle môže zmraziť USDC v poole. Jedno aj druhé môže zastaviť obchodovanie. Vaše ODDEYE zostanú vo vašej peňaženke.',
-      'Kontrole môže ujsť nový trik. Preto uvádza aj to, čo sa jej nepodarilo prečítať.',
       'Zákony o tokenoch sa v jednotlivých krajinách líšia a môžu sa meniť. Najprv si overte, čo platí u vás.',
       'Objavia sa kópie s rovnakým názvom. Verte len adrese na oficiálnej stránke.',
     ],

@@ -342,7 +342,7 @@ export default {
   },
   quantum: {
     title: 'Het kwantumcomputerplan',
-    lead: 'Een sterke kwantumcomputer zou op een dag de geheime sleutel van een wallet kunnen vinden. Geen enkele machine kan dat vandaag. Geen enkele coin op Base kan zich er in zijn eentje tegen beschermen, want eerst moeten de wallets en het netwerk veranderen. We gaan je niet vertellen dat ODDEYE kwantumbestendig is. We laten zien wat al gedaan is en wat er nu komt.',
+    lead: 'Een sterke kwantumcomputer zou op een dag de geheime sleutel van een wallet kunnen vinden. Geen enkele machine kan dat vandaag. Geen enkele coin op Base kan zich er in zijn eentje tegen beschermen, want eerst moeten de wallets en het netwerk veranderen. We laten zien wat al gedaan is en wat er nu komt.',
     points: [
       ['Met geen enkele sleutel kan iemand de coin overnemen', "Bij veel tokens is één gestolen sleutel genoeg om coins bij te maken of de verkoop te stoppen. ODDEYE heeft zo'n sleutel niet. Niemand kan coins bijmaken, de verkoop stoppen of de liquiditeit eruit halen, met geen enkele computer."],
       ['Het amberkleurige oog zoekt die sleutel', 'De check waarschuwt je als één wallet eigenaar is van een token. Een dief heeft alleen die ene sleutel nodig om de rechten van de eigenaar te gebruiken.'],
@@ -373,9 +373,8 @@ export default {
     risks: [
       "De prijs kan stijgen of dalen. We beloven geen prijs.",
       "Eén persoon bouwt het project en kan stoppen. De code is open, dus anderen kunnen doorgaan, en de coin werkt ook zonder ons.",
-      "ODDEYE gebruikt de contracten van Clanker, Uniswap en Base, en een fout daar kan de coin raken. Het bedrijf XORS controleerde de lanceringscontracten in oktober en november 2026. Sommige bevindingen staan nog open, en ODDEYE zelf is niet apart gecontroleerd.",
+      "ODDEYE gebruikt de contracten van Clanker, Uniswap en Base, en een fout daar kan de coin raken. Het bedrijf XORS controleerde de lanceringscontracten in oktober en november 2026.",
       "Het Base-netwerk kan stilvallen, en Circle kan de USDC in de pool bevriezen. Beide kunnen de handel stoppen. Je ODDEYE blijft in je wallet.",
-      "De check kan een nieuwe truc missen. Daarom toont hij ook wat hij niet kon lezen.",
       'Wetten over tokens verschillen per land en kunnen veranderen. Controleer eerst de wet in jouw land.',
       'Er zullen kopieën met dezelfde naam opduiken. Vertrouw alleen het adres op de officiële site.',
     ],

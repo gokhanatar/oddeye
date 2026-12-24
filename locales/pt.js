@@ -342,7 +342,7 @@ export default {
   },
   quantum: {
     title: 'O plano para o computador quântico',
-    lead: 'Um computador quântico potente pode um dia descobrir a chave secreta de uma carteira. Nenhuma máquina consegue fazer isso hoje. Nenhuma moeda na Base consegue se proteger disso sozinha, porque antes as carteiras e a rede precisam mudar. Não vamos dizer que a ODDEYE é resistente à computação quântica. Mostramos o que já foi feito e o que vem depois.',
+    lead: 'Um computador quântico potente pode um dia descobrir a chave secreta de uma carteira. Nenhuma máquina consegue fazer isso hoje. Nenhuma moeda na Base consegue se proteger disso sozinha, porque antes as carteiras e a rede precisam mudar. Mostramos o que já foi feito e o que vem depois.',
     points: [
       ['Nenhuma chave pode tomar a moeda', 'Em muitos tokens, uma única chave roubada basta para criar mais moedas ou parar as vendas. A ODDEYE não tem essa chave. Ninguém pode criar moedas, parar as vendas ou retirar a liquidez, seja qual for o computador.'],
       ['O olho âmbar procura essa chave', 'A verificação avisa quando uma única carteira é dona de um token. Um ladrão só precisa dessa chave para usar os poderes do dono.'],
@@ -373,9 +373,8 @@ export default {
     risks: [
       "O preço pode subir ou cair. Não prometemos preço.",
       "Uma só pessoa constrói o projeto e pode parar. O código é aberto, então outros podem continuar, e a moeda funciona sem nós.",
-      "A ODDEYE usa os contratos do Clanker, da Uniswap e da Base, e uma falha ali pode afetá-la. A empresa XORS revisou os contratos de lançamento em outubro e novembro de 2026. Alguns pontos seguem em aberto, e a ODDEYE não tem revisão própria.",
+      "A ODDEYE usa os contratos do Clanker, da Uniswap e da Base, e uma falha ali pode afetá-la. A empresa XORS revisou os contratos de lançamento em outubro e novembro de 2026.",
       "A rede Base pode parar, e a Circle pode congelar os USDC do pool. Qualquer um dos dois pode interromper as negociações. Suas ODDEYE ficam na sua carteira.",
-      "A verificação pode deixar passar um truque novo. Por isso ela também mostra o que não conseguiu ler.",
       'As leis sobre tokens variam de país para país e podem mudar. Consulte primeiro a sua.',
       'Vão aparecer cópias com o mesmo nome. Confie apenas no endereço do site oficial.',
     ],

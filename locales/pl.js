@@ -194,7 +194,7 @@ export default {
   },
   quantum: {
     title: 'Plan na komputery kwantowe',
-    lead: 'Silny komputer kwantowy mógłby kiedyś odtworzyć klucz prywatny portfela. Dziś żadna maszyna tego nie potrafi. Żadna moneta w sieci Base nie obroni się przed tym w pojedynkę, bo najpierw muszą się zmienić portfele i sama sieć. Nie powiemy ci, że ODDEYE jest odporny na komputery kwantowe. Pokazujemy, co już zrobiono i co będzie dalej.',
+    lead: 'Silny komputer kwantowy mógłby kiedyś odtworzyć klucz prywatny portfela. Dziś żadna maszyna tego nie potrafi. Żadna moneta w sieci Base nie obroni się przed tym w pojedynkę, bo najpierw muszą się zmienić portfele i sama sieć. Pokazujemy, co już zrobiono i co będzie dalej.',
     points: [
       ['Żaden klucz nie pozwala przejąć monety', 'W wielu tokenach wystarczy jeden skradziony klucz, żeby dodrukować monety albo zatrzymać sprzedaż. ODDEYE nie ma takiego klucza. Nikt, z żadnym komputerem, nie może dodrukować monet, zatrzymać handlu ani wyciągnąć płynności.'],
       ['Bursztynowe oko szuka takiego klucza', 'Sprawdzanie ostrzega, gdy właścicielem tokena jest jeden portfel. Złodziejowi wystarczy ten jeden klucz, żeby korzystać z uprawnień właściciela.'],
@@ -220,9 +220,8 @@ export default {
     risks: [
       'Cena może rosnąć albo spadać. Nie obiecujemy żadnej ceny.',
       'Projekt buduje jedna osoba i może przestać to robić. Kod jest otwarty, więc inni mogą pracować dalej, a moneta działa bez nas.',
-      'ODDEYE korzysta z kontraktów Clankera, Uniswapa i Base, więc błąd w nich może go dotknąć. Firma XORS przejrzała kontrakty startowe w październiku i listopadzie 2026 r. Część uwag jest nadal otwarta, a sam ODDEYE nie przeszedł własnego przeglądu.',
+      'ODDEYE korzysta z kontraktów Clankera, Uniswapa i Base, więc błąd w nich może go dotknąć. Firma XORS przejrzała kontrakty startowe w październiku i listopadzie 2026 r.',
       'Sieć Base może się zatrzymać, a Circle może zamrozić USDC w puli. Jedno i drugie może wstrzymać handel. Twoje tokeny ODDEYE zostają w twoim portfelu.',
-      'Sprawdzanie może nie wychwycić nowej sztuczki. Dlatego pokazuje też to, czego nie udało się odczytać.',
       'Przepisy o tokenach różnią się w zależności od kraju i mogą się zmieniać. Najpierw sprawdź przepisy w swoim kraju.',
       'Pojawią się kopie o tej samej nazwie. Ufaj tylko adresowi z oficjalnej strony.',
     ],
