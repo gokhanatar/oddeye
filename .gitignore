@@ -1,0 +1,11 @@
+node_modules/
+docs/
+brand/cards/*.html
+ARCHITECTURE.md
+.project-memory.md
+.DS_Store
+.claude/
+.verify/
+.verify/
+prize.sql
+rewards/.wrangler/

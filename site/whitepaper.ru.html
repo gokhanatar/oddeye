@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Whitepaper ODDEYE</title>
+<meta name="description" content="Зачем нужна ODDEYE, как работает токен и что может пойти не так.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light">
+<link rel="alternate" hreflang="en" href="https://gokhanatar.github.io/oddeye/whitepaper.html">
+<link rel="alternate" hreflang="de" href="https://gokhanatar.github.io/oddeye/whitepaper.de.html">
+<link rel="alternate" hreflang="fr" href="https://gokhanatar.github.io/oddeye/whitepaper.fr.html">
+<link rel="alternate" hreflang="ja" href="https://gokhanatar.github.io/oddeye/whitepaper.ja.html">
+<link rel="alternate" hreflang="it" href="https://gokhanatar.github.io/oddeye/whitepaper.it.html">
+<link rel="alternate" hreflang="nl" href="https://gokhanatar.github.io/oddeye/whitepaper.nl.html">
+<link rel="alternate" hreflang="es" href="https://gokhanatar.github.io/oddeye/whitepaper.es.html">
+<link rel="alternate" hreflang="pt-BR" href="https://gokhanatar.github.io/oddeye/whitepaper.pt.html">
+<link rel="alternate" hreflang="sv" href="https://gokhanatar.github.io/oddeye/whitepaper.sv.html">
+<link rel="alternate" hreflang="nb" href="https://gokhanatar.github.io/oddeye/whitepaper.nb.html">
+<link rel="alternate" hreflang="da" href="https://gokhanatar.github.io/oddeye/whitepaper.da.html">
+<link rel="alternate" hreflang="fi" href="https://gokhanatar.github.io/oddeye/whitepaper.fi.html">
+<link rel="alternate" hreflang="ar" href="https://gokhanatar.github.io/oddeye/whitepaper.ar.html">
+<link rel="alternate" hreflang="he" href="https://gokhanatar.github.io/oddeye/whitepaper.he.html">
+<link rel="alternate" hreflang="ko" href="https://gokhanatar.github.io/oddeye/whitepaper.ko.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://gokhanatar.github.io/oddeye/whitepaper.zh.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://gokhanatar.github.io/oddeye/whitepaper.tw.html">
+<link rel="alternate" hreflang="tr" href="https://gokhanatar.github.io/oddeye/whitepaper.tr.html">
+<link rel="alternate" hreflang="ru" href="https://gokhanatar.github.io/oddeye/whitepaper.ru.html">
+<link rel="alternate" hreflang="x-default" href="https://gokhanatar.github.io/oddeye/whitepaper.html">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="index.html?lang=ru">ODDEYE</a><nav><a href="index.html?lang=ru#check">Проверить токен</a><a href="index.html?lang=ru#buy">Как купить</a></nav></header>
+<div class="paper-head"><div><div><h1>Whitepaper</h1>
+<p>Версия 1.5, декабрь 2026. <!--status-->Токен ещё не запущен.<!--/status--></p></div><img class="coin" src="img/logo.svg" alt="" width="1000" height="1000"></div></div>
+<nav class="langs" aria-label="Язык"><a href="whitepaper.html" lang="en" hreflang="en">English</a><a href="whitepaper.de.html" lang="de" hreflang="de">Deutsch</a><a href="whitepaper.fr.html" lang="fr" hreflang="fr">Français</a><a href="whitepaper.ja.html" lang="ja" hreflang="ja">日本語</a><a href="whitepaper.it.html" lang="it" hreflang="it">Italiano</a><a href="whitepaper.nl.html" lang="nl" hreflang="nl">Nederlands</a><a href="whitepaper.es.html" lang="es" hreflang="es">Español</a><a href="whitepaper.pt.html" lang="pt-BR" hreflang="pt-BR">Português</a><a href="whitepaper.sv.html" lang="sv" hreflang="sv">Svenska</a><a href="whitepaper.nb.html" lang="nb" hreflang="nb">Norsk</a><a href="whitepaper.da.html" lang="da" hreflang="da">Dansk</a><a href="whitepaper.fi.html" lang="fi" hreflang="fi">Suomi</a><a href="whitepaper.ar.html" lang="ar" hreflang="ar">العربية</a><a href="whitepaper.he.html" lang="he" hreflang="he">עברית</a><a href="whitepaper.ko.html" lang="ko" hreflang="ko">한국어</a><a href="whitepaper.zh.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="whitepaper.tw.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="whitepaper.tr.html" lang="tr" hreflang="tr">Türkçe</a><a href="whitepaper.ru.html" lang="ru" hreflang="ru" aria-current="page">Русский</a></nav>
+<main class="paper">
+<h2>Проблема</h2>
+<p>Создать новый токен можно за минуту, а купить за секунду. Контракт за ним может скрывать полномочие, которое вредит покупателю: кто-то может выпустить ещё токены, остановить продажи, заблокировать кошелёк, поднять налог или заменить код. Эти данные открыты, но большинство людей не умеет их читать.</p>
+<p>С ИИ-агентами проблема растёт. Агент может купить токен, когда никто не смотрит. Ему нужен ответ, который программа прочитает до того, как уйдут деньги.</p>
+
+<h2>Цель</h2>
+<p>Никто не должен покупать вслепую. Мы хотим, чтобы проверка контракта стала такой же обычной, как взгляд на ценник, и для людей, и для ИИ-агентов.</p>
+
+<h2>Что делает ODDEYE</h2>
+<p>У ванской кошки часто один глаз голубой, а другой янтарный. ODDEYE смотрит на каждый токен так же. Голубой глаз перечисляет хорошие признаки. Янтарный глаз перечисляет риски. Третий список показывает вопросы, которые остались открытыми.</p>
+<ul>
+<li>Это бесплатно, без подключения кошелька и без аккаунта.</li>
+<li>Работает в сетях Base, Ethereum и BNB Chain.</li>
+<li>Не ставит единую оценку безопасности. Одно число скрывает причину.</li>
+<li>Если источник данных не отвечает, результат становится открытым вопросом. Он никогда не считается хорошим признаком.</li>
+<li>ИИ-агенты могут вызывать проверку через сервер MCP или командную строку. Оба варианта возвращают JSON.</li>
+<li>У каждого результата есть ссылка, которой можно поделиться.</li>
+<li>Для токенов Clanker v5 в сети Base проверка спрашивает у контракта-фабрики, заблокирована ли ликвидность запуска.</li>
+</ul>
+
+<h2>Токен</h2>
+<table>
+<tr><th scope="row">Название и тикер</th><td>ODDEYE</td></tr>
+<tr><th scope="row">Вид монеты</th><td>Монета сообщества с кошкой на лице. Продукт за ней это бесплатная проверка токенов.</td></tr>
+<tr><th scope="row">Сеть</th><td>Base</td></tr>
+<tr><th scope="row">Платформа запуска</th><td>Clanker v5</td></tr>
+<tr><th scope="row">Выпуск</th><td>1 000 000 000, фиксированный. В контракте нет функции, которая создаёт больше.</td></tr>
+<tr><th scope="row">Распределение</th><td>100% идёт в торговый пул. Команда 0%, предпродажа 0%, airdrop 0%.</td></tr>
+<tr><th scope="row">Ликвидность</th><td>Пул Uniswap v4. Ликвидность нельзя вывести никогда.</td></tr>
+<tr><th scope="row">Контроль</th><td>Нет владельца, нет паузы, нет чёрного списка, нет замены кода. Создатель может менять название, тикер, изображение и ссылки, публиковать объявления и выбирать, кто получает долю проекта. Ничто из этого не затрагивает балансы, выпуск или налог.</td></tr>
+<tr><th scope="row">Налог</th><td>1% с каждой покупки и каждой продажи. После запуска ставку нельзя изменить. Только первые 20 секунд стоят дороже, до 99%, чтобы остановить ботов.</td></tr>
+</table>
+<p>Выпуск, пул и правила контракта задаёт платформа. Они описаны в <a href="https://clanker.gitbook.io/documentation">документации Clanker</a>.</p>
+
+<h2>Как проходит продажа</h2>
+<p>Нет ни предпродажи, ни закрытой продажи. Весь выпуск попадает в открытый торговый пул в транзакции запуска, и с этого момента купить может любой. Цену задаёт пул: каждая покупка поднимает её, а каждая продажа опускает.</p>
+<p>Покупатели используют свой кошелёк и платят ETH или USDC в сети Base. Владельцы BNB, USDT и других монет могут использовать Jumper или Relay, отдельные сервисы, которые меняют монету по пути. Сам пул хранит ODDEYE и USDC. <a href="index.html?lang=ru#buy">Шаги покупки</a> есть на сайте, а ссылки на торговые страницы появятся там в день запуска. В первые 20 секунд комиссия может начинаться с 99%, чтобы остановить ботов, а затем падает до 1%.</p>
+
+<h2>Куда идёт налог</h2>
+<ul>
+<li>0,50% сделки получает Clanker.</li>
+<li>0,25% сделки откладывается в самом токене на сжигание. Эта доля ждёт в контракте и может уйти только на адрес сжигания. Любой кошелёк может отправить её туда со страницы Clanker. После этого эти токены навсегда выходят из обращения.</li>
+<li>0,25% от сделки идёт проекту. Из этих денег оплачиваются домен, более надёжные узлы сети, внешняя проверка кода и небольшая награда в игре.</li>
+</ul>
+<p>Пример: со сделки на $1 000 налог составляет $10. Clanker получает $5, токены на $2,50 откладываются на сжигание, проект получает $2,50.</p>
+
+<h2>Чего токен не даёт</h2>
+<p>ODDEYE не даёт доли прибыли, дивидендов, голоса или права требовать что-либо от кого-либо. Проверка работает так же и для тех, у кого нет токена. Мы говорим это прямо, чтобы никто не покупал по неверной причине.</p>
+
+<h2>Зачем кому-то её покупать?</h2>
+<p>Чтобы поддержать бесплатный инструмент. Каждая сделка приносит проекту 0,25%, и эти деньги сохраняют проверку бесплатной для всех. Правила тоже легко проверить: фиксированный выпуск, заблокированная ликвидность запуска и никаких токенов у команды.</p>
+<p>Некоторые купят её, потому что думают, что позже она понадобится большему числу людей. Это догадка, и она может быть неверной.</p>
+
+<h2>Игра</h2>
+<p>Van Voyage это бесплатная игра на сайте. Вы бросаете кошку с крыши и смотрите, что ей встретится. Монеты игры сегодня не имеют денежной ценности.</p>
+<p>После запуска может открыться небольшая награда. Монеты за каждый бросок разыгрывает сервер, поэтому изменённый браузер ничего не добавит. Монеты зависят от удачи: угол и сила на них не влияют. У числа бросков в день, числа монет в неделю и объёма ODDEYE, выплачиваемого за неделю, есть фиксированные лимиты. Каждый запрос перед выплатой проверяет человек. Если налог на сделки ничего не приносит, выплаты нет.</p>
+<h2>Квантовые компьютеры</h2>
+<p>Ключи кошельков в сети Base основаны на математике, которую однажды может взломать мощный квантовый компьютер. Сегодня ни одна машина этого не умеет. Это опасность для каждой монеты в сети, и ни одна монета не может устранить её в одиночку. Мы не утверждаем, что ODDEYE квантово-устойчива.</p>
+<p>Что уже сделано: никакой ключ не позволяет выпустить ODDEYE, остановить продажи или вывести ликвидность запуска. Вор, который взломает ключ создателя, сможет изменить название, изображение и ссылки и направить долю проекта в другое место. Монеты других людей останутся там, где лежат.</p>
+<p>Что будет дальше: кошельки с квантово-устойчивыми подписями. В <a href="https://www.base.org/blog/post-quantum-roadmap">плане Base</a> для них намечена цель: первый квартал 2027 года. Цель это не обещание. Когда Base начнёт их поддерживать, мы опубликуем инструкцию по переходу. До тех пор для монет, которые вы держите долго, лучше подходит адрес, с которого ни разу ничего не отправляли, потому что его публичный ключ ещё не виден.</p>
+<h2>Цена</h2>
+<p>Мы не обещаем цену. Цена растёт, только когда купить хочет больше денег, чем продать. Устройство токена убирает некоторые частые причины обвала: нет токенов команды, нет ликвидности, которую можно вывести, нет нового выпуска. Покупателей оно не создаёт. Это могут сделать только полезный инструмент и настоящее сообщество.</p>
+<p>Мы не будем покупать фальшивый объём, торговать ботами, платить за скрытую рекламу или объявлять целевую цену.</p>
+
+<h2>План</h2>
+<ol>
+<li>Опубликовать проверку и её код. Исправить то, что найдут первые пользователи.</li>
+<li>Запустить токен. Показать на сайте единственный настоящий адрес.</li>
+<li>Проверять заблокированную ликвидность на других платформах запуска и историю кошелька, который создал токен.</li>
+<li>Опубликовать сервер для агентов как пакет, который ставится одной командой.</li>
+<li>Открыть награду в игре. Она небольшая, имеет фиксированный недельный лимит и берётся из налога на сделки.</li>
+<li>Опубликовать инструкцию по переходу на квантово-устойчивые кошельки, когда Base начнёт их поддерживать.</li>
+<li>Добавить другие сети, если люди попросят.</li>
+</ol>
+<p>Порядок твёрдый. Даты нет, потому что проект делает один человек.</p>
+
+<h2>Риски и что мы сделали</h2>
+<ul>
+<li>Цена может вырасти или упасть. Мы не обещаем цену.</li>
+<li>Проект делает один человек, и он может остановиться. Код открыт, поэтому другие могут продолжить, а монета работает и без нас.</li>
+<li>ODDEYE использует контракты Clanker, Uniswap и Base, и ошибка в них может её затронуть. Компания XORS проверила контракты запуска в октябре и ноябре 2026 года. Часть замечаний ещё не решена, а отдельной проверки ODDEYE нет.</li>
+<li>Сеть Base может остановиться, а Circle может заморозить USDC в пуле. И то и другое может остановить торговлю. Ваши ODDEYE остаются в вашем кошельке.</li>
+<li>Проверка может пропустить новую уловку. Поэтому она показывает и то, что не смогла прочитать.</li>
+<li>Законы о токенах в разных странах отличаются и могут меняться. Сначала узнайте закон своей страны.</li>
+<li>Появятся копии с тем же названием. Доверяйте только адресу на официальном сайте.</li>
+</ul>
+<p>Этот документ не является финансовой или юридической консультацией и не является предложением что-либо продать.</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ODDEYE whitepaper</title>
+<meta name="description" content="Hvad ODDEYE er til, hvordan tokenen virker, og hvad der kan gå galt.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light">
+<link rel="alternate" hreflang="en" href="https://gokhanatar.github.io/oddeye/whitepaper.html">
+<link rel="alternate" hreflang="de" href="https://gokhanatar.github.io/oddeye/whitepaper.de.html">
+<link rel="alternate" hreflang="fr" href="https://gokhanatar.github.io/oddeye/whitepaper.fr.html">
+<link rel="alternate" hreflang="ja" href="https://gokhanatar.github.io/oddeye/whitepaper.ja.html">
+<link rel="alternate" hreflang="it" href="https://gokhanatar.github.io/oddeye/whitepaper.it.html">
+<link rel="alternate" hreflang="nl" href="https://gokhanatar.github.io/oddeye/whitepaper.nl.html">
+<link rel="alternate" hreflang="es" href="https://gokhanatar.github.io/oddeye/whitepaper.es.html">
+<link rel="alternate" hreflang="pt-BR" href="https://gokhanatar.github.io/oddeye/whitepaper.pt.html">
+<link rel="alternate" hreflang="sv" href="https://gokhanatar.github.io/oddeye/whitepaper.sv.html">
+<link rel="alternate" hreflang="nb" href="https://gokhanatar.github.io/oddeye/whitepaper.nb.html">
+<link rel="alternate" hreflang="da" href="https://gokhanatar.github.io/oddeye/whitepaper.da.html">
+<link rel="alternate" hreflang="fi" href="https://gokhanatar.github.io/oddeye/whitepaper.fi.html">
+<link rel="alternate" hreflang="ar" href="https://gokhanatar.github.io/oddeye/whitepaper.ar.html">
+<link rel="alternate" hreflang="he" href="https://gokhanatar.github.io/oddeye/whitepaper.he.html">
+<link rel="alternate" hreflang="ko" href="https://gokhanatar.github.io/oddeye/whitepaper.ko.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://gokhanatar.github.io/oddeye/whitepaper.zh.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://gokhanatar.github.io/oddeye/whitepaper.tw.html">
+<link rel="alternate" hreflang="tr" href="https://gokhanatar.github.io/oddeye/whitepaper.tr.html">
+<link rel="alternate" hreflang="ru" href="https://gokhanatar.github.io/oddeye/whitepaper.ru.html">
+<link rel="alternate" hreflang="x-default" href="https://gokhanatar.github.io/oddeye/whitepaper.html">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="index.html?lang=da">ODDEYE</a><nav><a href="index.html?lang=da#check">Tjek en token</a><a href="index.html?lang=da#buy">Sådan køber du</a></nav></header>
+<div class="paper-head"><div><div><h1>Whitepaper</h1>
+<p>Version 1.5, december 2026. <!--status-->Tokenen er ikke lanceret endnu.<!--/status--></p></div><img class="coin" src="img/logo.svg" alt="" width="1000" height="1000"></div></div>
+<nav class="langs" aria-label="Sprog"><a href="whitepaper.html" lang="en" hreflang="en">English</a><a href="whitepaper.de.html" lang="de" hreflang="de">Deutsch</a><a href="whitepaper.fr.html" lang="fr" hreflang="fr">Français</a><a href="whitepaper.ja.html" lang="ja" hreflang="ja">日本語</a><a href="whitepaper.it.html" lang="it" hreflang="it">Italiano</a><a href="whitepaper.nl.html" lang="nl" hreflang="nl">Nederlands</a><a href="whitepaper.es.html" lang="es" hreflang="es">Español</a><a href="whitepaper.pt.html" lang="pt-BR" hreflang="pt-BR">Português</a><a href="whitepaper.sv.html" lang="sv" hreflang="sv">Svenska</a><a href="whitepaper.nb.html" lang="nb" hreflang="nb">Norsk</a><a href="whitepaper.da.html" lang="da" hreflang="da" aria-current="page">Dansk</a><a href="whitepaper.fi.html" lang="fi" hreflang="fi">Suomi</a><a href="whitepaper.ar.html" lang="ar" hreflang="ar">العربية</a><a href="whitepaper.he.html" lang="he" hreflang="he">עברית</a><a href="whitepaper.ko.html" lang="ko" hreflang="ko">한국어</a><a href="whitepaper.zh.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="whitepaper.tw.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="whitepaper.tr.html" lang="tr" hreflang="tr">Türkçe</a><a href="whitepaper.ru.html" lang="ru" hreflang="ru">Русский</a></nav>
+<main class="paper">
+<h2>Problemet</h2>
+<p>Det tager et minut at lave en ny token og et sekund at købe den. Kontrakten bag den kan skjule en beføjelse, der skader køberen: Nogen kan lave flere tokens, stoppe salg, blokere en wallet, hæve afgiften eller udskifte koden. Fakta er offentlige, men de fleste kan ikke læse dem.</p>
+<p>Problemet vokser med AI-agenter. En agent kan købe en token, uden at et menneske kigger med. Den har brug for et svar, et program kan læse, før pengene sendes afsted.</p>
+
+<h2>Målet</h2>
+<p>Ingen bør købe i blinde. Vi vil have, at et kontrakttjek bliver lige så normalt som at læse et prisskilt, både for mennesker og AI-agenter.</p>
+
+<h2>Hvad ODDEYE gør</h2>
+<p>Van-katten har ofte et blåt øje og et ravgult øje. ODDEYE ser på hver token på samme måde. Det blå øje viser gode tegn. Det ravgule øje viser risici. En tredje liste viser de spørgsmål, der stadig er åbne.</p>
+<ul>
+<li>Det er gratis, og der er hverken wallet-forbindelse eller konto.</li>
+<li>Det virker på Base, Ethereum og BNB Chain.</li>
+<li>Det giver ikke én samlet sikkerhedsscore. Et enkelt tal skjuler årsagen.</li>
+<li>Når en datakilde svigter, bliver resultatet et åbent spørgsmål. Det tælles aldrig som et godt tegn.</li>
+<li>AI-agenter kan bruge det via en MCP-server eller kommandolinjen. Begge dele giver JSON.</li>
+<li>Hvert resultat har et link, du kan dele.</li>
+<li>For Clanker v5-tokens på Base spørger det factory-kontrakten, om likviditeten fra lanceringen er låst.</li>
+</ul>
+
+<h2>Tokenen</h2>
+<table>
+<tr><th scope="row">Navn og ticker</th><td>ODDEYE</td></tr>
+<tr><th scope="row">Type coin</th><td>En community-coin med et katteansigt. Det gratis token-tjek er produktet bag den.</td></tr>
+<tr><th scope="row">Netværk</th><td>Base</td></tr>
+<tr><th scope="row">Lanceringsplatform</th><td>Clanker v5</td></tr>
+<tr><th scope="row">Udbud</th><td>1.000.000.000, fast. Kontrakten har ingen funktion til at lave flere.</td></tr>
+<tr><th scope="row">Fordeling</th><td>100 % går i handelspoolen. Team 0 %, forsalg 0 %, airdrop 0 %.</td></tr>
+<tr><th scope="row">Likviditet</th><td>En Uniswap v4-pool. Likviditeten kan aldrig fjernes.</td></tr>
+<tr><th scope="row">Kontrol</th><td>Ingen ejer, ingen pause, ingen blokeringsliste, ingen opgradering. Skaberen kan ændre navn, ticker, billede og links, slå meddelelser op og vælge, hvem der får projektets andel. Intet af det rører saldi, udbud eller afgift.</td></tr>
+<tr><th scope="row">Afgift</th><td>1 % på hvert køb og hvert salg. Satsen kan ikke ændres efter lanceringen. Kun de første 20 sekunder koster mere, op til 99 %, for at stoppe bots.</td></tr>
+</table>
+<p>Platformen fastsætter udbuddet, poolen og kontraktens regler. De er beskrevet i <a href="https://clanker.gitbook.io/documentation">Clanker-dokumentationen</a>.</p>
+
+<h2>Sådan foregår salget</h2>
+<p>Der er intet forsalg og intet privat salg. Hele udbuddet går i en offentlig handelspool i lanceringstransaktionen, og alle kan købe fra det øjeblik. Poolen sætter prisen: Hvert køb skubber den op, og hvert salg skubber den ned.</p>
+<p>Købere bruger deres egen wallet og betaler med ETH eller USDC på Base. Har du BNB, USDT eller andre coins, kan du bruge Jumper eller Relay, separate tjenester, der veksler din coin undervejs. Selve poolen har ODDEYE og USDC i sig. <a href="index.html?lang=da#buy">Købstrinene</a> står på siden, og links til handelssiderne vises der på lanceringsdagen. I de første 20 sekunder kan gebyret starte på 99 % for at stoppe bots, og derefter falder det til 1 %.</p>
+
+<h2>Her ender afgiften</h2>
+<ul>
+<li>0,50 % af handlen går til Clanker.</li>
+<li>0,25 % af handlen sættes til side i tokenen til at blive brændt. Den venter i en kontrakt og kan kun sendes til burn-adressen. Enhver wallet kan sende den dertil fra Clanker-siden. Derefter er de tokens ude af omløb for altid.</li>
+<li>0,25 % af handlen går til projektet. Det betaler for et domæne, bedre netværksnoder, en ekstern gennemgang af koden og spillets lille belønning.</li>
+</ul>
+<p>Eksempel: Ved en handel på 1.000 $ er afgiften 10 $. Clanker får 5 $, tokens for 2,50 $ sættes til side til at blive brændt, og projektet får 2,50 $.</p>
+
+<h2>Det giver tokenen dig ikke</h2>
+<p>ODDEYE giver ingen andel i overskud, intet udbytte, ingen stemmeret og intet krav mod nogen. Tjekket virker på samme måde for folk, der ikke har nogen token. Vi siger det klart, så ingen køber af en forkert grund.</p>
+
+<h2>Hvorfor skulle nogen købe den?</h2>
+<p>For at støtte et gratis værktøj. Hver handel betaler 0,25 % til projektet, og de penge holder tjekket gratis for alle. Reglerne er også nemme at bekræfte: et fast udbud, låst likviditet fra lanceringen og ingen team-tokens.</p>
+<p>Nogle vil købe den, fordi de tror, at flere vil have den senere. Det er et gæt, og det kan være forkert.</p>
+
+<h2>Spillet</h2>
+<p>Van Voyage er et gratis spil på siden. Du kaster katten fra et tag og ser, hvad den møder. Spillets coins har ingen pengeværdi i dag.</p>
+<p>Efter lanceringen kan en lille belønning åbne. En server trækker lod om coins for hvert kast, så en manipuleret browser giver intet ekstra. Coins er rent held: Vinklen og kraften ændrer dem ikke. Antallet af kast om dagen, antallet af coins om ugen og mængden af ODDEYE udbetalt om ugen har alle en fast grænse. En person tjekker hver anmodning før en udbetaling. Hvis handelsafgiften ikke giver noget, er der ingen udbetaling.</p>
+<h2>Kvantecomputere</h2>
+<p>Nøglerne til wallets på Base bygger på en slags matematik, som en stærk kvantecomputer en dag kan bryde. Ingen maskine kan det i dag. Det er en fare for alle coins på netværket, og ingen coin kan fjerne den alene. Vi påstår ikke, at ODDEYE er kvantesikker.</p>
+<p>Det er allerede gjort: Ingen nøgle kan lave nye ODDEYE, stoppe salg eller tage likviditeten fra lanceringen ud. En tyv, der bryder skaberens nøgle, kan ændre navnet, billedet og linkene og sende projektets andel et andet sted hen. Andres coins bliver, hvor de er.</p>
+<p>Det kommer: wallets med kvantesikre signaturer. <a href="https://www.base.org/blog/post-quantum-roadmap">Planen fra Base</a> har et mål for dem i første kvartal 2027. Et mål er ikke et løfte. Når Base understøtter dem, udgiver vi en guide til flytningen. Indtil da er en adresse, der aldrig har sendt noget, et bedre sted til coins, du vil beholde længe, for dens offentlige nøgle er ikke synlig endnu.</p>
+<h2>Pris</h2>
+<p>Vi lover ingen pris. Prisen stiger kun, når flere penge vil købe end sælge. Designet fjerner nogle typiske årsager til et styrtdyk: ingen team-tokens, ingen likviditet, der kan fjernes, og intet nyt udbud. Det skaber ikke købere. Det kan kun et nyttigt værktøj og et ægte fællesskab.</p>
+<p>Vi vil ikke købe falsk volumen, handle med bots, betale for skjult reklame eller udmelde et kursmål.</p>
+
+<h2>Planen</h2>
+<ol>
+<li>Udgive tjekket og dets kode. Rette det, de første brugere finder.</li>
+<li>Lancere tokenen. Vise den ene rigtige adresse på siden.</li>
+<li>Tjekke låst likviditet for flere lanceringsplatforme og historikken for den wallet, der lavede tokenen.</li>
+<li>Udgive agentserveren som en pakke, der installeres med én kommando.</li>
+<li>Åbne for spillets belønning. Den er lille, har en fast grænse hver uge og kommer fra handelsafgiften.</li>
+<li>Udgive en guide til flytningen til kvantesikre wallets, når Base understøtter dem.</li>
+<li>Tilføje flere netværk, hvis folk beder om dem.</li>
+</ol>
+<p>Rækkefølgen ligger fast. Datoerne gør ikke, for én person bygger det her.</p>
+
+<h2>Risici, og hvad vi har gjort ved dem</h2>
+<ul>
+<li>Prisen kan gå op eller ned. Vi lover ingen pris.</li>
+<li>Én person bygger projektet og kan stoppe. Koden er åben, så andre kan fortsætte, og coinen virker uden os.</li>
+<li>ODDEYE bruger kontrakterne fra Clanker, Uniswap og Base, og en fejl der kan påvirke den. Firmaet XORS gennemgik lanceringskontrakterne i oktober og november 2026. Nogle fund er stadig åbne, og ODDEYE har ingen gennemgang for sig.</li>
+<li>Base-netværket kan gå i stå, og Circle kan fryse USDC i poolen. Begge dele kan stoppe handlen. Dine ODDEYE bliver i din wallet.</li>
+<li>Tjekket kan overse et nyt trick. Derfor viser det også, hvad det ikke kunne læse.</li>
+<li>Love om tokens er forskellige fra land til land og kan ændre sig. Tjek først reglerne der, hvor du bor.</li>
+<li>Der vil dukke kopier op med samme navn. Stol kun på adressen på den officielle side.</li>
+</ul>
+<p>Dette dokument er ikke finansiel eller juridisk rådgivning, og det er ikke et tilbud om at sælge noget.</p>
+</main>
+</body>
+</html>

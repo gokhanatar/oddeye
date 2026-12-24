@@ -1,0 +1,28 @@
+name: Wrong or missing result
+description: The check missed a risk, or it showed a risk that is not there
+title: "Wrong result: "
+labels: [check]
+body:
+  - type: dropdown
+    id: chain
+    attributes:
+      label: Network
+      options: [Base, Ethereum, BNB Chain]
+    validations: { required: true }
+  - type: input
+    id: address
+    attributes:
+      label: Token address
+      placeholder: 0x...
+    validations: { required: true }
+  - type: textarea
+    id: shown
+    attributes:
+      label: What did the check show?
+    validations: { required: true }
+  - type: textarea
+    id: truth
+    attributes:
+      label: What is true, and how do you know?
+      description: A link to the contract code or to a transaction helps.
+    validations: { required: true }

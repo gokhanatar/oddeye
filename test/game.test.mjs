@@ -1,0 +1,124 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { KINDS, NAMES } from '../site/js/game/kinds.js';
+import { AVERAGE, chances, prizeOf } from '../site/js/game/luck.js';
+import { EYES, MAX_TICKS, PULL, cleanPull, createRun, goalOf, launch, replay, step, judge } from '../site/js/game/sim.js';
+import { PER, PLACES, arrives, placeOf, toNext, visited } from '../site/js/game/places.js';
+import { choose, clean, record } from '../site/js/game/store.js';
+import { firstMark, nextMark, shareOf } from '../site/js/game/marks.js';
+
+const pull = { back: 170, down: 80 };
+const many = (level, p) => Array.from({ length: 200 }, (_, i) => replay({ seed: i * 7919 + level, level, pull: p }));
+
+test('the same three numbers give the same flight', () => {
+  for (const seed of [1, 77, -5, 2 ** 31 - 1]) assert.deepEqual(replay({ seed, level: 3, pull }), replay({ seed, level: 3, pull }));
+});
+
+test('a throw gives exactly the coins that were drawn, for every pull and level', () => {
+  for (const [level, p] of [[1, pull], [40, pull], [1, { back: 12, down: 0 }], [9, { back: 60, down: 190 }]]) {
+    for (let i = 0; i < 200; i++) {
+      const seed = i * 104729 + level;
+      const r = replay({ seed, level, pull: p });
+      assert.equal(r.coins, prizeOf(seed), `seed ${seed} level ${level}`);
+      assert.ok(r.ticks <= MAX_TICKS && Number.isSafeInteger(r.metres) && r.metres >= 0);
+    }
+  }
+});
+
+test('the coins follow the published chances', () => {
+  const n = 200000;
+  const seen = new Map();
+  for (let seed = 0; seed < n; seed++) seen.set(prizeOf(seed), (seen.get(prizeOf(seed)) ?? 0) + 1);
+  let sum = 0;
+  for (const { coins, share } of chances()) {
+    assert.ok(Math.abs((seen.get(coins) ?? 0) / n - share) < 0.004, `${coins} coins`);
+    sum += coins * share;
+  }
+  assert.ok(Math.abs(sum - AVERAGE) < 1e-9 && AVERAGE < 1);
+});
+
+test('there are about fifty things and the cat can meet all of them', () => {
+  assert.ok(NAMES.length >= 50);
+  const met = new Set();
+  for (let seed = 0; seed < 3000 && met.size < NAMES.length; seed++) replay({ seed, level: 5, pull }).met.forEach((name) => met.add(name));
+  assert.deepEqual(NAMES.filter((name) => !met.has(name)), []);
+  assert.ok(NAMES.every((name) => KINDS[name].odds > 0));
+});
+
+test('each throw has only a part of the things', () => {
+  const pools = Array.from({ length: 50 }, (_, seed) => { const run = createRun(seed); return [...run.street.list, ...run.air.list].map((k) => k.name).join(); });
+  assert.equal(new Set(pools).size, 50);
+  assert.ok(pools.every((p) => p.split(',').length < NAMES.length));
+});
+
+test('a weak throw reaches no goal, a good throw often does, and goals grow', () => {
+  assert.ok(many(1, { back: 40, down: 20 }).filter((r) => r.passed).length < 100);
+  assert.ok(many(1, pull).filter((r) => r.passed).length > 120);
+  assert.ok(goalOf(2) > goalOf(1) && goalOf(50) > goalOf(31));
+});
+
+test('a pull outside the limits is cut to the limit', () => {
+  for (const p of [{ back: 1e9, down: 1e9 }, { back: NaN, down: undefined }, { back: -50, down: -900 }]) {
+    const { back, down } = cleanPull(p.back, p.down);
+    assert.ok(Math.hypot(back, down) <= PULL && back > 0 && Number.isInteger(back) && Number.isInteger(down));
+  }
+});
+
+test('nothing moves before the throw', () => {
+  const run = createRun(4);
+  assert.deepEqual(step(run), []);
+  assert.equal(run.x, 0);
+  launch(run, pull);
+  step(run);
+  assert.ok(run.x > 0 && run.eyes === EYES);
+});
+
+test('a found thing counts one time, and outfits open with found things', () => {
+  const result = { coins: 2, metres: 120, met: NAMES.slice(0, 8), cause: 'rest', passed: true };
+  const one = record(clean(null), result);
+  assert.deepEqual([one.fresh.length, one.opened, one.state.level, one.state.coins, one.newBest], [8, ['scarf'], 2, 2, true]);
+  const two = record(one.state, result);
+  assert.deepEqual([two.fresh, two.opened, two.state.found.length], [[], [], 8]);
+  assert.equal(choose(one.state, 'scarf').outfit, 'scarf');
+  assert.equal(choose(one.state, 'crown').outfit, 'none');
+});
+
+test('changed browser data cannot break the game', () => {
+  for (const bad of [null, 5, 'x', [], { coins: -4, best: 1.5, level: 0, found: 'dog', outfit: 'crown' }, { found: ['nothing', '__proto__'], outfit: '<b>' }]) {
+    assert.deepEqual(clean(bad), clean(null));
+  }
+});
+
+test('the server and the browser see the same flight', () => {
+  for (let seed = -150; seed < 150; seed++) {
+    const shot = { seed: seed * 7919, level: 1 + (Math.abs(seed) % 40), pull: { back: 60 + (Math.abs(seed) % 120), down: 40 } };
+    assert.deepEqual(judge(shot), replay(shot));
+  }
+});
+
+test('the journey changes the city every few levels and never runs out of cities', () => {
+  assert.equal(placeOf(1).id, 'van');
+  assert.equal(new Set(PLACES.map((p) => p.id)).size, PLACES.length);
+  const levels = Array.from({ length: PLACES.length * PER * 2 }, (_, i) => i + 1);
+  for (const level of levels) {
+    assert.equal(arrives(level), level > 1 && placeOf(level).id !== placeOf(level - 1).id);
+    assert.notEqual(placeOf(level).id, placeOf(level + toNext(level)).id);
+  }
+  assert.equal(new Set(levels.filter((l) => l <= PLACES.length * PER).map((l) => placeOf(l).id)).size, PLACES.length);
+  assert.equal(visited(1), 1);
+  assert.equal(visited(500), PLACES.length);
+});
+
+test('every city has a name in the text', async () => {
+  const { default: en } = await import('../site/locales/en.js');
+  assert.deepEqual(Object.keys(en.game.cities).sort(), PLACES.map((p) => p.id).sort());
+});
+
+test('after the goal there is always a next flag', () => {
+  assert.deepEqual(firstMark(116), { from: 0, n: 116, best: false });
+  assert.deepEqual(nextMark(116, 0), { from: 116, n: 250, best: false });
+  assert.deepEqual(nextMark(116, 180), { from: 116, n: 180, best: true });
+  assert.deepEqual(nextMark(250, 180), { from: 250, n: 500, best: false });
+  assert.deepEqual(nextMark(116, 900), { from: 116, n: 250, best: false });
+  assert.equal(shareOf(nextMark(250, 0), 375), 0.5);
+});

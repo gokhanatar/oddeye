@@ -1,0 +1,21 @@
+{
+  "name": "oddeye",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Two-eyed token check: one eye for good signs, one eye for risks.",
+  "scripts": {
+    "start": "python3 -m http.server 8080 --directory site",
+    "test": "node --test test/unit.test.mjs test/mcp.test.mjs test/lang.test.mjs test/launch.test.mjs test/game.test.mjs test/rewards.test.mjs",
+    "test:live": "node --test test/live.test.mjs",
+    "launch": "node cli/launch.mjs",
+    "trade-check": "node cli/trade-check.mjs",
+    "prize": "node cli/prize.mjs",
+    "listings": "node cli/listings.mjs",
+    "scan": "node cli/scan.mjs",
+    "mcp": "node mcp/server.mjs"
+  },
+  "dependencies": { "@modelcontextprotocol/server": "^2.6.0", "zod": "^4.2.0" },
+  "devDependencies": { "@modelcontextprotocol/client": "^2.6.0" },
+  "engines": { "node": ">=20" }
+}

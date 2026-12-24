@@ -1,0 +1,23 @@
+name: Problem on the site or in the game
+description: Something does not work or a text is wrong
+title: "Problem: "
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations: { required: true }
+  - type: input
+    id: where
+    attributes:
+      label: Page and language
+      placeholder: Game, German
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      placeholder: iPhone 15, Safari
+  - type: markdown
+    attributes:
+      value: Never write a secret phrase or a private key here. Nobody from this project will ask for one.

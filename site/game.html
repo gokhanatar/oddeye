@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Van Voyage: the ODDEYE game</title>
+<meta name="description" content="Throw the cat from a roof in Van and watch. It meets awnings, power lines, birds, a goat, a cannon and much more. Free, no wallet.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#5fb3dd">
+<meta property="og:title" content="Van Voyage">
+<meta property="og:description" content="Throw the cat from a roof in Van and watch. It meets awnings, power lines, birds, a goat, a cannon and much more. Free, no wallet.">
+<meta property="og:image" content="https://gokhanatar.github.io/oddeye/img/game.jpg">
+<meta property="og:url" content="https://gokhanatar.github.io/oddeye/game.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/dela-gothic-one.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/game.css">
+<script type="module" src="js/game.js"></script>
+</head>
+<body class="game">
+<noscript><p class="notice">This game needs JavaScript.</p></noscript>
+<main id="stage">
+  <canvas id="lake" tabindex="0" role="img"></canvas>
+  <div class="hud">
+    <a class="round" id="back" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a>
+    <p class="now"><b id="metres"></b><span id="goal"></span><i id="way" class="way"></i></p>
+    <p class="purse"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M12 5q5 7 0 14q-5-7 0-14"/></svg><b id="coins"></b></p>
+    <button class="round" id="sound" type="button" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM15.5 9q2.5 3 0 6"/><path class="off" d="M4 4l16 16"/></svg></button>
+  </div>
+  <p id="cheer" class="cheer" aria-hidden="true"></p>
+  <header id="intro" class="intro">
+    <h1 data-t="game.name"></h1>
+    <p data-t="game.pull"></p>
+    <p><b id="city" class="city"></b></p>
+  </header>
+  <button id="open" class="open" type="button" data-t="game.open"></button>
+  <section id="end" class="end" hidden>
+    <h2 id="end-metres" tabindex="-1"></h2>
+    <p id="end-line" class="end-line"></p>
+    <ul id="end-news"></ul>
+    <div id="end-album" class="end-album"><p id="end-fresh"></p><ul id="end-finds" class="end-finds" aria-hidden="true"></ul></div>
+    <div id="end-outfit" class="end-outfit"></div>
+    <div id="end-trap" class="end-trap" hidden><p id="end-why"></p><p id="end-tip"><span data-t="game.trapTip"></span> <a href="index.html#check" data-t="hero.submit"></a></p></div>
+    <div class="end-do"><button id="again" type="button"></button><button id="share" class="plain" type="button" data-t="game.share"></button></div>
+    <p id="share-tip" class="tip" role="status"></p>
+  </section>
+</main>
+<dialog id="closet" class="closet" aria-labelledby="closet-title">
+  <div class="closet-head"><h2 id="closet-title" data-t="game.open"></h2><button id="close" class="round" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <h2 data-t="game.outfitsTitle"></h2>
+  <ul id="outfits"></ul>
+  <h2 data-t="game.citiesTitle"></h2>
+  <ul id="cities"></ul>
+  <h2 data-t="game.albumTitle"></h2>
+  <p id="found"></p>
+  <ul id="album" aria-hidden="true"></ul>
+  <h2 data-t="game.coinsTitle"></h2>
+  <p data-t="game.coinsBody"></p>
+  <ul id="chances"></ul>
+  <p class="small" data-t="game.note"></p>
+  <section id="prize" hidden>
+    <h2 data-t="game.prize.title"></h2>
+    <p id="prize-body"></p>
+    <ul id="prize-state"></ul>
+    <div id="human"></div>
+    <button id="join" type="button" data-t="game.prize.join"></button>
+    <form id="claim" hidden><label for="address" data-t="game.prize.address"></label><input id="address" type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="42" dir="ltr" required><button data-t="game.prize.claim"></button></form>
+    <p id="prize-note" class="small" role="status"></p>
+    <p class="small" data-t="game.prize.safe"></p>
+  </section>
+</dialog>
+<p id="live" class="visually-hidden" role="status"></p>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ODDEYE whitepaper</title>
+<meta name="description" content="ODDEYE ne işe yarar, token nasıl çalışır ve neler ters gidebilir.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light">
+<link rel="alternate" hreflang="en" href="https://gokhanatar.github.io/oddeye/whitepaper.html">
+<link rel="alternate" hreflang="de" href="https://gokhanatar.github.io/oddeye/whitepaper.de.html">
+<link rel="alternate" hreflang="fr" href="https://gokhanatar.github.io/oddeye/whitepaper.fr.html">
+<link rel="alternate" hreflang="ja" href="https://gokhanatar.github.io/oddeye/whitepaper.ja.html">
+<link rel="alternate" hreflang="it" href="https://gokhanatar.github.io/oddeye/whitepaper.it.html">
+<link rel="alternate" hreflang="nl" href="https://gokhanatar.github.io/oddeye/whitepaper.nl.html">
+<link rel="alternate" hreflang="es" href="https://gokhanatar.github.io/oddeye/whitepaper.es.html">
+<link rel="alternate" hreflang="pt-BR" href="https://gokhanatar.github.io/oddeye/whitepaper.pt.html">
+<link rel="alternate" hreflang="sv" href="https://gokhanatar.github.io/oddeye/whitepaper.sv.html">
+<link rel="alternate" hreflang="nb" href="https://gokhanatar.github.io/oddeye/whitepaper.nb.html">
+<link rel="alternate" hreflang="da" href="https://gokhanatar.github.io/oddeye/whitepaper.da.html">
+<link rel="alternate" hreflang="fi" href="https://gokhanatar.github.io/oddeye/whitepaper.fi.html">
+<link rel="alternate" hreflang="ar" href="https://gokhanatar.github.io/oddeye/whitepaper.ar.html">
+<link rel="alternate" hreflang="he" href="https://gokhanatar.github.io/oddeye/whitepaper.he.html">
+<link rel="alternate" hreflang="ko" href="https://gokhanatar.github.io/oddeye/whitepaper.ko.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://gokhanatar.github.io/oddeye/whitepaper.zh.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://gokhanatar.github.io/oddeye/whitepaper.tw.html">
+<link rel="alternate" hreflang="tr" href="https://gokhanatar.github.io/oddeye/whitepaper.tr.html">
+<link rel="alternate" hreflang="ru" href="https://gokhanatar.github.io/oddeye/whitepaper.ru.html">
+<link rel="alternate" hreflang="x-default" href="https://gokhanatar.github.io/oddeye/whitepaper.html">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="index.html?lang=tr">ODDEYE</a><nav><a href="index.html?lang=tr#check">Token kontrol et</a><a href="index.html?lang=tr#buy">Nasıl alınır</a></nav></header>
+<div class="paper-head"><div><div><h1>Whitepaper</h1>
+<p>Sürüm 1.5, Aralık 2026. <!--status-->Token henüz çıkmadı.<!--/status--></p></div><img class="coin" src="img/logo.svg" alt="" width="1000" height="1000"></div></div>
+<nav class="langs" aria-label="Dil"><a href="whitepaper.html" lang="en" hreflang="en">English</a><a href="whitepaper.de.html" lang="de" hreflang="de">Deutsch</a><a href="whitepaper.fr.html" lang="fr" hreflang="fr">Français</a><a href="whitepaper.ja.html" lang="ja" hreflang="ja">日本語</a><a href="whitepaper.it.html" lang="it" hreflang="it">Italiano</a><a href="whitepaper.nl.html" lang="nl" hreflang="nl">Nederlands</a><a href="whitepaper.es.html" lang="es" hreflang="es">Español</a><a href="whitepaper.pt.html" lang="pt-BR" hreflang="pt-BR">Português</a><a href="whitepaper.sv.html" lang="sv" hreflang="sv">Svenska</a><a href="whitepaper.nb.html" lang="nb" hreflang="nb">Norsk</a><a href="whitepaper.da.html" lang="da" hreflang="da">Dansk</a><a href="whitepaper.fi.html" lang="fi" hreflang="fi">Suomi</a><a href="whitepaper.ar.html" lang="ar" hreflang="ar">العربية</a><a href="whitepaper.he.html" lang="he" hreflang="he">עברית</a><a href="whitepaper.ko.html" lang="ko" hreflang="ko">한국어</a><a href="whitepaper.zh.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="whitepaper.tw.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="whitepaper.tr.html" lang="tr" hreflang="tr" aria-current="page">Türkçe</a><a href="whitepaper.ru.html" lang="ru" hreflang="ru">Русский</a></nav>
+<main class="paper">
+<h2>Sorun</h2>
+<p>Yeni bir token yapmak bir dakika, almak bir saniye sürer. Arkasındaki sözleşme alıcıya zarar veren bir yetki saklayabilir: birisi yeni token basabilir, satışı durdurabilir, bir cüzdanı engelleyebilir, vergiyi yükseltebilir veya kodu değiştirebilir. Bilgiler herkese açıktır, ama çoğu kişi onları okuyamaz.</p>
+<p>Yapay zekâ ajanlarıyla sorun büyüyor. Bir ajan, kimse izlemezken token alabilir. Para çıkmadan önce bir programın okuyabileceği bir cevaba ihtiyacı var.</p>
+
+<h2>Hedef</h2>
+<p>Kimse körlemesine almamalı. Sözleşme kontrolünün, insanlar için de yapay zekâ ajanları için de fiyat etiketi okumak kadar sıradan olmasını istiyoruz.</p>
+
+<h2>ODDEYE ne yapar</h2>
+<p>Van kedisinin çoğu zaman bir gözü mavi, bir gözü sarıdır. ODDEYE her token'a aynı şekilde bakar. Mavi göz iyi işaretleri listeler. Sarı göz riskleri listeler. Üçüncü liste açık kalan soruları gösterir.</p>
+<ul>
+<li>Ücretsizdir. Cüzdan bağlantısı ve hesap yoktur.</li>
+<li>Base, Ethereum ve BNB Chain üzerinde çalışır.</li>
+<li>Tek bir güvenlik puanı vermez. Tek sayı nedeni gizler.</li>
+<li>Bir veri kaynağı çalışmazsa sonuç açık soru olur. Asla iyi işaret sayılmaz.</li>
+<li>Yapay zekâ ajanları onu MCP sunucusu veya komut satırıyla çağırabilir. İkisi de JSON döndürür.</li>
+<li>Her sonucun paylaşabileceğin bir bağlantısı vardır.</li>
+<li>Base'deki Clanker v5 token'ları için, çıkış likiditesinin kilitli olup olmadığını üretici sözleşmeye sorar.</li>
+</ul>
+
+<h2>Token</h2>
+<table>
+<tr><th scope="row">Ad ve sembol</th><td>ODDEYE</td></tr>
+<tr><th scope="row">Coin türü</th><td>Yüzü bir kedi olan topluluk coin'i. Arkasındaki ürün ücretsiz token kontrolüdür.</td></tr>
+<tr><th scope="row">Ağ</th><td>Base</td></tr>
+<tr><th scope="row">Çıkış platformu</th><td>Clanker v5</td></tr>
+<tr><th scope="row">Arz</th><td>1.000.000.000, sabit. Sözleşmede daha fazlasını üreten bir fonksiyon yoktur.</td></tr>
+<tr><th scope="row">Dağılım</th><td>%100'ü işlem havuzuna gider. Ekip %0, ön satış %0, airdrop %0.</td></tr>
+<tr><th scope="row">Likidite</th><td>Uniswap v4 havuzu. Likidite asla çekilemez.</td></tr>
+<tr><th scope="row">Kontrol</th><td>Sahip yok, durdurma yok, engelleme listesi yok, kod değişikliği yok. Kurucu adı, sembolü, resmi ve bağlantıları düzenleyebilir, duyuru yayınlayabilir ve proje payını kimin alacağını seçebilir. Bunların hiçbiri bakiyelere, arza veya vergiye dokunmaz.</td></tr>
+<tr><th scope="row">Vergi</th><td>Her alışta ve her satışta %1. Oran çıkıştan sonra değişemez. Yalnız ilk 20 saniye daha pahalıdır, %99'a kadar çıkar. Amaç botları durdurmaktır.</td></tr>
+</table>
+<p>Arzı, havuzu ve sözleşme kurallarını platform belirler. Bunlar <a href="https://clanker.gitbook.io/documentation">Clanker belgelerinde</a> anlatılır.</p>
+
+<h2>Satış nasıl işler</h2>
+<p>Ön satış ve özel satış yok. Arzın tamamı çıkış işleminde herkese açık bir işlem havuzuna gider ve o andan itibaren herkes alabilir. Fiyatı havuz belirler: her alış yukarı, her satış aşağı iter.</p>
+<p>Alıcılar kendi cüzdanlarını kullanır ve Base'de ETH veya USDC ile öder. BNB, USDT ve başka coin tutanlar Jumper veya Relay kullanabilir. Bunlar coin'i yolda çeviren ayrı hizmetlerdir. Havuzun kendisi ODDEYE ve USDC tutar. <a href="index.html?lang=tr#buy">Satın alma adımları</a> sitededir ve işlem sayfalarının bağlantıları çıkış günü orada görünür. İlk 20 saniyede ücret, botları durdurmak için %99'dan başlayabilir ve sonra %1'e iner.</p>
+
+<h2>Vergi nereye gidiyor</h2>
+<ul>
+<li>İşlemin %0,50'si Clanker'a gider.</li>
+<li>İşlemin %0,25'i yakılmak üzere token olarak ayrılır. Bir sözleşmede bekler ve yalnız yakım adresine gidebilir. Herhangi bir cüzdan onu Clanker sayfasından oraya gönderebilir. Ondan sonra o token'lar sonsuza dek dolaşımdan çıkar.</li>
+<li>İşlemin %0,25'i projeye gider. Bununla bir alan adının, daha iyi ağ düğümlerinin, kodun dışarıdan incelenmesinin ve oyunun küçük ödülünün parası ödenir.</li>
+</ul>
+<p>Örnek: $1.000'lık bir işlemde vergi $10'dır. Clanker $5 alır, $2,50 değerinde token yakım için ayrılır, proje $2,50 alır.</p>
+
+<h2>Token sana ne vermez</h2>
+<p>ODDEYE kâr payı, temettü, oy veya kimseden alacak hakkı vermez. Kontrol, token tutmayanlar için de aynı şekilde çalışır. Kimse yanlış bir nedenle almasın diye bunu açıkça söylüyoruz.</p>
+
+<h2>Biri bunu neden alsın?</h2>
+<p>Ücretsiz bir aracı desteklemek için. Her işlem projeye %0,25 öder ve bu para kontrolü herkes için ücretsiz tutar. Kuralları doğrulamak da kolaydır: sabit arz, kilitli çıkış likiditesi, ekip token'ı yok.</p>
+<p>Bazıları, ileride daha çok kişinin isteyeceğini düşündüğü için alacak. Bu bir tahmindir ve yanlış çıkabilir.</p>
+
+<h2>Oyun</h2>
+<p>Van Voyage sitedeki ücretsiz bir oyundur. Kediyi bir çatıdan fırlatır ve neye rastladığını izlersin. Oyundaki coin'lerin bugün para değeri yoktur.</p>
+<p>Çıkıştan sonra küçük bir ödül açılabilir. Her atışın coin'lerini bir sunucu kurayla belirler, yani değiştirilmiş bir tarayıcı fazladan bir şey sağlamaz. Coin'ler şans işidir: açı ve güç onları değiştirmez. Günlük atış sayısının, haftalık coin sayısının ve haftada ödenen ODDEYE miktarının sabit sınırları vardır. Ödemeden önce her isteği bir kişi kontrol eder. İşlem vergisinden bir şey gelmezse ödeme olmaz.</p>
+<h2>Kuantum bilgisayarlar</h2>
+<p>Base'deki cüzdan anahtarları, güçlü bir kuantum bilgisayarın bir gün kırabileceği türden bir matematik kullanır. Bugün hiçbir makine bunu yapamaz. Bu, ağdaki her coin için bir tehlikedir ve hiçbir coin onu tek başına ortadan kaldıramaz. ODDEYE'nin kuantuma dayanıklı olduğunu iddia etmiyoruz.</p>
+<p>Şimdiden yapılanlar: hiçbir anahtar ODDEYE basamaz, satışı durduramaz veya çıkış likiditesini çekemez. Kurucunun anahtarını kıran bir hırsız adı, resmi ve bağlantıları değiştirebilir ve proje payını başka yere gönderebilir. Başkalarının coin'leri olduğu yerde kalır.</p>
+<p>Sırada ne var: kuantuma dayanıklı imzalı cüzdanlar. <a href="https://www.base.org/blog/post-quantum-roadmap">Base'in planı</a> bunlar için 2027'nin ilk çeyreğini hedefliyor. Hedef, söz değildir. Base bunları destekleyince bir geçiş rehberi yayınlayacağız. O zamana kadar, uzun süre tutacağın coin'ler için hiç gönderim yapmamış bir adres daha iyi bir yerdir, çünkü açık anahtarı henüz görünmez.</p>
+<h2>Fiyat</h2>
+<p>Fiyat sözü vermiyoruz. Fiyat ancak almak isteyen para satmak isteyenden çoksa yükselir. Tasarım, çöküşün bazı yaygın nedenlerini ortadan kaldırır: ekip token'ı yok, çekilebilir likidite yok, yeni arz yok. Ama alıcı yaratmaz. Bunu yalnız işe yarayan bir araç ve gerçek bir topluluk yapabilir.</p>
+<p>Sahte hacim almayacağız, botla işlem yapmayacağız, gizli tanıtım için para ödemeyeceğiz ve fiyat hedefi açıklamayacağız.</p>
+
+<h2>Plan</h2>
+<ol>
+<li>Kontrolü ve kodunu yayınla. İlk kullanıcıların bulduğu hataları düzelt.</li>
+<li>Token'ı çıkar. Tek gerçek adresi sitede göster.</li>
+<li>Daha çok çıkış platformunda kilitli likiditeyi ve token'ı yapan cüzdanın geçmişini kontrol et.</li>
+<li>Ajan sunucusunu tek komutla kurulan bir paket olarak yayınla.</li>
+<li>Oyunun ödülünü aç. Ödül küçüktür, her hafta sabit bir sınırı vardır ve işlem vergisinden gelir.</li>
+<li>Base destekleyince kuantuma dayanıklı cüzdanlara geçiş rehberini yayınla.</li>
+<li>İnsanlar isterse daha çok ağ ekle.</li>
+</ol>
+<p>Sıra bellidir. Tarihler belli değildir, çünkü bunu tek kişi yapıyor.</p>
+
+<h2>Riskler ve aldığımız önlemler</h2>
+<ul>
+<li>Fiyat yükselebilir de düşebilir de. Fiyat sözü vermiyoruz.</li>
+<li>Projeyi tek kişi yapıyor ve bırakabilir. Kod açık, yani başkaları devam ettirebilir. Coin biz olmadan da çalışır.</li>
+<li>ODDEYE; Clanker, Uniswap ve Base sözleşmelerini kullanır. Oradaki bir hata onu etkileyebilir. XORS şirketi çıkış sözleşmelerini Ekim ve Kasım 2026'da inceledi. Bazı bulgular hâlâ açık. ODDEYE'nin kendi incelemesi yok.</li>
+<li>Base ağı duraklayabilir. Circle, havuzdaki USDC'yi dondurabilir. İkisi de alım satımı durdurabilir. ODDEYE'lerin cüzdanında kalır.</li>
+<li>Kontrol yeni bir hileyi kaçırabilir. Bu yüzden okuyamadıklarını da gösterir.</li>
+<li>Token yasaları ülkeden ülkeye farklıdır ve değişebilir. Önce kendi ülkenin yasasına bak.</li>
+<li>Aynı adla taklitler çıkacak. Yalnız resmi sitedeki adrese güven.</li>
+</ul>
+<p>Bu belge yatırım veya hukuk tavsiyesi değildir ve herhangi bir satış teklifi değildir.</p>
+</main>
+</body>
+</html>
