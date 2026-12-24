@@ -6,6 +6,7 @@
 import { readFileSync } from 'node:fs';
 import { DatabaseSync } from 'node:sqlite';
 import { pathToFileURL } from 'node:url';
+import { prizeOf } from '../site/js/game/luck.js';
 import { judge } from '../site/js/game/sim.js';
 import { ageOf, poolOf, share, warnings } from './rules.mjs';
 
@@ -19,9 +20,13 @@ export function review(db, now = Date.now()) {
       throws: throws.length, networks: networks.length, pulls: new Set(throws.map((t) => `${t.back},${t.down}`)).size,
       hours: new Set(throws.map((t) => Math.floor(t.at / 3600000) % 24)).size, days: ageOf(claim.created, now), sameNetwork: others,
     };
-    // Flies some throws again. A difference means that somebody changed the database.
-    const changed = throws.slice(-40).some((t) => judge({ seed: t.seed, level: t.level, pull: { back: t.back, down: t.down } }).coins !== t.coins);
-    return { ref: claim.ref, address: claim.address, coins: claim.coins, ...facts, warnings: [...warnings(facts), ...(changed ? ['the saved throws do not match the rules'] : [])] };
+    // Flies every saved throw again. A difference means that somebody changed the database.
+    const changed = throws.some((t) => judge({ seed: t.seed, level: t.level, pull: { back: t.back, down: t.down } }).coins !== t.coins);
+    // The throws since the last claim must explain the coins. Old throws are deleted, so a very slow player gets this warning too and a person decides.
+    const before = db.prepare('SELECT MAX(at) AS at FROM claims WHERE player = ? AND at < ?').get(claim.player, claim.at).at ?? -1;
+    const proven = throws.filter((t) => t.at > before).reduce((sum, t) => sum + prizeOf(t.seed), 0);
+    const doubts = [...(changed ? ['the saved throws do not match the rules'] : []), ...(proven < claim.coins ? [`the saved throws explain only ${proven} of ${claim.coins} coins`] : [])];
+    return { ref: claim.ref, address: claim.address, coins: claim.coins, ...facts, warnings: [...warnings(facts), ...doubts] };
   });
 }
 

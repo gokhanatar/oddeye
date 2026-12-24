@@ -140,11 +140,28 @@ test('the review marks a robot and finds changed throws', async () => {
   const { id } = w.db.prepare('SELECT id FROM players').get();
   const row = w.db.prepare('INSERT INTO throws VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)');
   for (let i = 0; i < 120; i++) row.run(id, i + 1, T0 + i * 3600000, 'n', i, 1, 150, 90, prizeOf(i));
-  w.db.prepare("INSERT INTO claims VALUES ('r', ?, ?, 400, ?, 'waiting')").run(id, WALLET, T0 + 20 * DAY);
+  const { sum } = w.db.prepare('SELECT SUM(coins) AS sum FROM throws').get();
+  w.db.prepare("INSERT INTO claims VALUES ('r', ?, ?, ?, ?, 'waiting')").run(id, WALLET, sum, T0 + 20 * DAY);
   assert.deepEqual(review(w.db, T0 + 20 * DAY)[0].warnings, ['same pull every time', 'plays in all hours of the day']);
   w.db.exec('UPDATE throws SET coins = 10 WHERE turn = 120');
   assert.ok(review(w.db, T0 + 20 * DAY)[0].warnings.includes('the saved throws do not match the rules'));
   assert.ok(key);
+});
+
+test('a claim without enough saved throws gets a warning', () => {
+  const w = world(); const [now, id] = [T0 + 40 * DAY, 'p'];
+  w.db.prepare('INSERT INTO players (id, created, human_day) VALUES (?, ?, 0)').run(id, T0);
+  const claim = w.db.prepare("INSERT INTO claims VALUES (?, ?, ?, ?, ?, 'waiting')");
+  claim.run('empty', id, WALLET, 400, now);
+  const of = (ref) => review(w.db, now).find((c) => c.ref === ref).warnings;
+  assert.ok(of('empty').includes('the saved throws explain only 0 of 400 coins'));
+  const row = w.db.prepare('INSERT INTO throws VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)');
+  let sum = 0;
+  for (let i = 0; i < 60; i++) { row.run(id, i + 1, now + 1 + i, 'n', i, 1, 100 + i, 90, prizeOf(i)); sum += prizeOf(i); }
+  claim.run('exact', id, WALLET, sum, now + 1000);
+  claim.run('again', id, WALLET, sum, now + 2000);
+  assert.ok(!of('exact').some((text) => text.includes('explain only')));
+  assert.ok(of('again').includes(`the saved throws explain only 0 of ${sum} coins`));
 });
 
 test('the payment is never more than the pool or the highest rate', () => {
