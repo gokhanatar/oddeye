@@ -115,6 +115,12 @@ export default {
     label: 'Gra. Ustaw rzut strzałkami i rzuć spacją.',
     pull: 'Odciągnij kota i puść',
     level: 'Poziom {n}', power: 'Moc {n}%', goal: 'Cel {n} m', metres: '{n} m', best: 'Rekord {n} m', newBest: 'Nowy rekord', none: 'Tym razem bez monety', total: 'Razem: {n}', kept: 'Zapisano w tej przeglądarce.', lost: 'Ta przeglądarka nie zapisuje twoich monet.',
+    code: {
+      title: 'Kod odzyskiwania', copy: 'Skopiuj kod', copied: 'Kod skopiowany', label: 'Masz kod?', use: 'Przywróć moją grę', done: 'Twoja gra wróciła. Monety: {n}',
+      body: 'Ten kod przenosi twoje monety, poziom i album na inny telefon lub do innej przeglądarki. Trzymaj go w bezpiecznym miejscu i nikomu nie pokazuj. Po nowych rzutach skopiuj go jeszcze raz.',
+      wrong: 'Ten kod zawiera błąd albo jest niepełny. Skopiuj go w całości i spróbuj ponownie.',
+      swap: 'Ta przeglądarka zbiera nagrody z innym kodem. Najpierw skopiuj tamten kod, a potem naciśnij przycisk jeszcze raz.',
+    },
     fever: 'Oczy szeroko otwarte!',
     passed: 'Osiągnięty poziom: {n}.', short: 'Do celu zabrakło {n} m.', again: 'Rzuć znowu', next: 'Następny poziom',
     hook: 'Moneta była przynętą na haczyku.', dog: 'Pies stróżujący odesłał kota do domu.', storm: 'Burzowa chmura zmoczyła kota.', bees: 'Pszczoły nie życzyły sobie gości.',

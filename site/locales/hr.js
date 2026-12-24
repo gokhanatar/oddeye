@@ -115,6 +115,12 @@ export default {
     label: 'Igra. Bacanje namjestite tipkama sa strelicama, a bacite razmaknicom.',
     pull: 'Povucite mačku unatrag pa pustite',
     level: 'Razina {n}', power: 'Snaga {n} %', goal: 'Cilj {n} m', metres: '{n} m', best: 'Rekord {n} m', newBest: 'Novi rekord', none: 'Ovaj put nema novčića', total: 'Ukupno: {n}', kept: 'Spremljeno u ovom pregledniku.', lost: 'Ovaj preglednik ne sprema tvoje novčiće.',
+    code: {
+      title: 'Kod za oporavak', copy: 'Kopiraj kod', copied: 'Kod je kopiran', label: 'Imaš li kod?', use: 'Vrati moju igru', done: 'Tvoja igra je vraćena. Novčići: {n}',
+      body: 'Ovaj kod prenosi tvoje novčiće, razinu i album na drugi telefon ili preglednik. Čuvaj ga na sigurnom i nikome ga ne pokazuj. Nakon novih bacanja kopiraj ga ponovno.',
+      wrong: 'Ovaj kod ima grešku ili nije cijeli. Kopiraj ga cijelog i pokušaj ponovno.',
+      swap: 'Ovaj preglednik skuplja nagrade s drugim kodom. Najprije kopiraj taj kod, a zatim ponovno pritisni gumb.',
+    },
     fever: 'Oba oka otvorena!',
     passed: 'Stigli ste do razine {n}.', short: 'Do cilja je nedostajalo {n} m.', again: 'Baci opet', next: 'Sljedeća razina',
     hook: 'Novčić je bio mamac na udici.', dog: 'Pas čuvar poslao je mačku kući.', storm: 'Olujni oblak smočio je mačku.', bees: 'Pčele nisu željele posjetitelje.',

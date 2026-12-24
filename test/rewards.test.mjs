@@ -6,6 +6,8 @@ import { change } from '../cli/prize.mjs';
 import { RULES, cleanAddress, poolOf, share, weekOf } from '../rewards/rules.mjs';
 import { review } from '../rewards/review.mjs';
 import { handle, networkOf, tidy } from '../rewards/worker.mjs';
+import { readCode, writeCode } from '../site/js/game/code.js';
+import { clean } from '../site/js/game/store.js';
 import { prizeOf } from '../site/js/game/luck.js';
 
 const DAY = 86400000;
@@ -46,6 +48,17 @@ test('the server draws the coins and ignores what the browser says about them', 
   assert.equal(r.status, 200);
   assert.equal(r.coins, prizeOf(r.seed));
   assert.equal(r.level_after <= 2, true);
+});
+
+test('a recovery code gives the same player and coins on another phone', async () => {
+  const w = world(); const key = await w.join();
+  await playDay(w, key, T0);
+  const here = await w.send('me', { key }, T0 + 9 * 3600000);
+  const code = readCode(writeCode(clean(null), key));
+  const there = await w.send('me', { key: code.key }, T0 + 9 * 3600000, { ip: '192.0.2.7' });
+  assert.equal(there.status, 200);
+  assert.ok(there.coins > 0);
+  assert.deepEqual(there, here);
 });
 
 test('a second throw during the flight, or at the same moment, gives nothing', async () => {

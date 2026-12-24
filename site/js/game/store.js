@@ -42,6 +42,12 @@ export function record(state, result) {
   return { result, state: next, fresh, opened: OUTFITS.filter((o) => isOpen(next, o) && !isOpen(state, o)).map((o) => o.id), newBest: result.metres > state.best };
 }
 
+/** Puts another saved game into this one. The larger number stays, so a code never takes anything away and works only one time. */
+export function join(mine, other) {
+  const outfit = mine.outfit === 'none' ? other.outfit : mine.outfit;
+  return clean({ ...mine, coins: Math.max(mine.coins, other.coins), best: Math.max(mine.best, other.best), level: Math.max(mine.level, other.level), found: [...mine.found, ...other.found], outfit });
+}
+
 export function choose(state, id) {
   const outfit = OUTFITS.find((o) => o.id === id);
   return outfit && isOpen(state, outfit) ? { ...state, outfit: id } : state;

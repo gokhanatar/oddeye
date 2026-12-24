@@ -167,6 +167,12 @@ export default {
     best: 'Rekor {n} m',
     newBest: 'Yeni rekor',
     none: 'Bu sefer coin çıkmadı', total: 'Toplam: {n}', kept: 'Bu tarayıcıda kayıtlı.', lost: 'Bu tarayıcı coin\'lerini saklamıyor.',
+    code: {
+      title: 'Kurtarma kodu', copy: 'Kodu kopyala', copied: 'Kod kopyalandı', label: 'Kodun var mı?', use: 'Oyunumu geri getir', done: 'Oyunun geri geldi. Coin: {n}',
+      body: 'Bu kod coin\'lerini, seviyeni ve albümünü başka bir telefona veya tarayıcıya taşır. Onu güvenli bir yerde sakla ve kimseye gösterme. Yeni atışlardan sonra kodu yeniden kopyala.',
+      wrong: 'Bu kod hatalı veya eksik. Tamamını kopyala ve yeniden dene.',
+      swap: 'Bu tarayıcı ödülü başka bir kodla biriktiriyor. Önce o kodu kopyala, sonra düğmeye yeniden bas.',
+    },
     fever: 'İki göz de açık!',
     passed: '{n}. seviyeye ulaştın.',
     short: 'Hedefe {n} m kaldı.',

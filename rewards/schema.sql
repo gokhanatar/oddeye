@@ -1,5 +1,5 @@
 CREATE TABLE IF NOT EXISTS players (
-  id TEXT PRIMARY KEY, -- SHA-256 of the key that only the browser of the player has
+  id TEXT PRIMARY KEY, -- SHA-256 of the key that only the player has, in the browser and in the recovery code
   created INTEGER NOT NULL, human_day INTEGER NOT NULL,
   coins INTEGER NOT NULL DEFAULT 0 CHECK (coins >= 0), level INTEGER NOT NULL DEFAULT 1,
   turns INTEGER NOT NULL DEFAULT 0, day INTEGER NOT NULL DEFAULT 0, used INTEGER NOT NULL DEFAULT 0,

@@ -115,6 +115,12 @@ export default {
     label: 'Játék. A dobást a nyílbillentyűkkel állíthatod be, a szóközzel dobhatsz.',
     pull: 'Húzd hátra a macskát, aztán engedd el',
     level: '{n}. szint', power: 'Erő: {n}%', goal: 'Cél: {n} m', metres: '{n} m', best: 'Csúcs: {n} m', newBest: 'Új csúcs', none: 'Most nem jött érme', total: 'Összesen: {n}', kept: 'Mentve ebben a böngészőben.', lost: 'Ez a böngésző nem menti az érméidet.',
+    code: {
+      title: 'Helyreállító kód', copy: 'Kód másolása', copied: 'Kód kimásolva', label: 'Van kódod?', use: 'Játékom visszaállítása', done: 'A játékod visszatért. Érmék: {n}',
+      body: 'Ez a kód átviszi az érméidet, a szintedet és az albumodat egy másik telefonra vagy böngészőbe. Tartsd biztos helyen, és ne mutasd meg senkinek. Új dobások után másold ki újra.',
+      wrong: 'Ez a kód hibás vagy hiányos. Másold ki az egészet, és próbáld újra.',
+      swap: 'Ez a böngésző egy másik kóddal gyűjti a nyereményeket. Előbb másold ki azt a kódot, aztán nyomd meg újra a gombot.',
+    },
     fever: 'Mindkét szem tágra nyílt!',
     passed: 'Teljesített szint: {n}.', short: 'Ennyi hiányzott a célig: {n} m.', again: 'Dobj újra', next: 'Következő szint',
     hook: 'Az érme csali volt egy horgon.', dog: 'A házőrző hazazavarta a macskát.', storm: 'A viharfelhő eláztatta a macskát.', bees: 'A méhek nem kértek a látogatóból.',

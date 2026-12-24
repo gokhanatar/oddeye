@@ -167,6 +167,12 @@ export default {
     best: 'Rekord {n} m',
     newBest: 'Ny rekord',
     none: 'Ingen coin denne gang', total: 'I alt: {n}', kept: 'Gemt i denne browser.', lost: 'Denne browser gemmer ikke dine coins.',
+    code: {
+      title: 'Gendannelseskode', copy: 'Kopiér koden', copied: 'Koden er kopieret', label: 'Har du en kode?', use: 'Hent mit spil tilbage', done: 'Dit spil er tilbage. Coins: {n}',
+      body: 'Koden flytter dine coins, dit niveau og dit album til en anden telefon eller browser. Gem den et sikkert sted, og vis den ikke til nogen. Kopiér den igen efter nye kast.',
+      wrong: 'Koden har en fejl eller er ikke hel. Kopiér det hele, og prøv igen.',
+      swap: 'Denne browser samler præmier med en anden kode. Kopiér først den kode, og tryk så på knappen igen.',
+    },
     fever: 'Begge øjne er åbne!',
     passed: 'Du har nået niveau {n}.',
     short: '{n} m fra målet.',

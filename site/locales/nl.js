@@ -167,6 +167,12 @@ export default {
     best: 'Record {n} m',
     newBest: 'Nieuw record',
     none: 'Deze keer geen munt', total: 'Totaal: {n}', kept: 'Opgeslagen in deze browser.', lost: 'Deze browser bewaart je munten niet.',
+    code: {
+      title: 'Herstelcode', copy: 'Kopieer de code', copied: 'Code gekopieerd', label: 'Heb je een code?', use: 'Haal mijn spel terug', done: 'Je spel is terug. Munten: {n}',
+      body: 'Deze code brengt je munten, level en album naar een andere telefoon of browser. Bewaar hem op een veilige plek en laat hem aan niemand zien. Kopieer hem opnieuw na nieuwe worpen.',
+      wrong: 'Er zit een fout in deze code of er ontbreekt een deel. Kopieer hem helemaal en probeer het opnieuw.',
+      swap: 'Deze browser verzamelt prijzen met een andere code. Kopieer eerst die code en druk dan nog eens op de knop.',
+    },
     fever: 'Beide ogen open!',
     passed: 'Je hebt level {n} bereikt.',
     short: 'Nog {n} m tot het doel.',

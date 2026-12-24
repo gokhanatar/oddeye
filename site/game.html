@@ -39,7 +39,7 @@
   <section id="end" class="end" hidden>
     <h2 id="end-metres" tabindex="-1"></h2>
     <p id="end-line" class="end-line"></p>
-    <div id="end-purse" class="end-purse"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M12 5q5 7 0 14q-5-7 0-14"/></svg><b id="end-won"></b><span id="end-total"></span><small id="end-kept"></small></div>
+    <div id="end-purse" class="end-purse"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M12 5q5 7 0 14q-5-7 0-14"/></svg><b id="end-won"></b><span id="end-total"></span><small><span id="end-kept"></span> <button id="end-code" class="link" type="button" data-t="game.code.title"></button></small></div>
     <ul id="end-news"></ul>
     <div id="end-album" class="end-album"><p id="end-fresh"></p><ul id="end-finds" class="end-finds" aria-hidden="true"></ul></div>
     <div id="end-outfit" class="end-outfit"></div>
@@ -70,6 +70,15 @@
     <form id="claim" hidden><label for="address" data-t="game.prize.address"></label><input id="address" type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="42" dir="ltr" required><button data-t="game.prize.claim"></button></form>
     <p id="prize-note" class="small" role="status"></p>
     <p class="small" data-t="game.prize.safe"></p>
+  </section>
+  <section id="rescue">
+    <h2 id="code-title" data-t="game.code.title"></h2>
+    <p data-t="game.code.body"></p>
+    <p id="code" class="code" dir="ltr" translate="no"></p>
+    <button id="copy-code" type="button" data-t="game.code.copy"></button>
+    <p id="code-tip" class="code-note" role="status"></p>
+    <form id="restore" novalidate><label for="code-in" data-t="game.code.label"></label><input id="code-in" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="400" dir="ltr" aria-describedby="code-note"><button data-t="game.code.use"></button></form>
+    <p id="code-note" class="code-note" role="status"></p>
   </section>
 </dialog>
 <p id="live" class="visually-hidden" role="status"></p>

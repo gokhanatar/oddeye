@@ -115,6 +115,12 @@ export default {
     label: 'Permainan. Tetapkan lambungan dengan kekunci anak panah dan lambung dengan kekunci Space.',
     pull: 'Tarik si kucing ke belakang, kemudian lepaskan',
     level: 'Tahap {n}', power: 'Kuasa {n}%', goal: 'Sasaran {n} m', metres: '{n} m', best: 'Rekod {n} m', newBest: 'Rekod baharu', none: 'Tiada syiling kali ini', total: 'Jumlah: {n}', kept: 'Disimpan dalam pelayar ini.', lost: 'Pelayar ini tidak menyimpan syiling anda.',
+    code: {
+      title: 'Kod pemulihan', copy: 'Salin kod', copied: 'Kod disalin', label: 'Ada kod?', use: 'Pulihkan permainan saya', done: 'Permainan anda sudah kembali. Syiling: {n}',
+      body: 'Kod ini memindahkan syiling, tahap dan album anda ke telefon atau pelayar lain. Simpan di tempat selamat dan jangan tunjukkan kepada sesiapa. Salin semula selepas lontaran baharu.',
+      wrong: 'Kod ini salah atau tidak lengkap. Salin semuanya dan cuba lagi.',
+      swap: 'Pelayar ini mengumpul hadiah dengan kod lain. Salin kod itu dahulu, kemudian tekan butang sekali lagi.',
+    },
     fever: 'Kedua-dua mata terbuka!',
     passed: 'Anda mencapai tahap {n}.', short: 'Kurang {n} m daripada sasaran.', again: 'Lambung lagi', next: 'Tahap seterusnya',
     hook: 'Syiling itu rupanya umpan pada mata kail.', dog: 'Anjing pengawal menghantar si kucing pulang.', storm: 'Awan ribut membuatkan si kucing basah lencun.', bees: 'Lebah-lebah itu tidak mahu terima tetamu.',

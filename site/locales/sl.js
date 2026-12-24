@@ -115,6 +115,12 @@ export default {
     label: 'Igra. Met nastavite s puščičnimi tipkami, vrzite pa s preslednico.',
     pull: 'Povlecite mačko nazaj in spustite',
     level: 'Stopnja {n}', power: 'Moč {n} %', goal: 'Cilj {n} m', metres: '{n} m', best: 'Rekord {n} m', newBest: 'Nov rekord', none: 'Tokrat brez kovančka', total: 'Skupaj: {n}', kept: 'Shranjeno v tem brskalniku.', lost: 'Ta brskalnik ne shranjuje tvojih kovančkov.',
+    code: {
+      title: 'Koda za obnovitev', copy: 'Kopiraj kodo', copied: 'Koda je kopirana', label: 'Imaš kodo?', use: 'Obnovi mojo igro', done: 'Tvoja igra je spet tu. Kovančki: {n}',
+      body: 'Ta koda prenese tvoje kovančke, stopnjo in album v drug telefon ali brskalnik. Shrani jo na varno mesto in je nikomur ne pokaži. Po novih metih jo znova kopiraj.',
+      wrong: 'V tej kodi je napaka ali pa ni cela. Kopiraj jo v celoti in poskusi znova.',
+      swap: 'Ta brskalnik zbira nagrade z drugo kodo. Najprej kopiraj tisto kodo, nato znova pritisni gumb.',
+    },
     fever: 'Obe očesi odprti!',
     passed: 'Dosegli ste stopnjo {n}.', short: 'Do cilja je zmanjkalo {n} m.', again: 'Vrzi znova', next: 'Naslednja stopnja',
     hook: 'Kovanček je bil vaba na trnku.', dog: 'Pes čuvaj je mačko poslal domov.', storm: 'Nevihtni oblak je zmočil mačko.', bees: 'Čebele niso marale obiska.',

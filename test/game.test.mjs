@@ -4,7 +4,8 @@ import { KINDS, NAMES } from '../site/js/game/kinds.js';
 import { AVERAGE, chances, prizeOf } from '../site/js/game/luck.js';
 import { EYES, MAX_TICKS, PULL, cleanPull, createRun, goalOf, launch, replay, step, judge } from '../site/js/game/sim.js';
 import { PER, PLACES, arrives, placeOf, toNext, visited } from '../site/js/game/places.js';
-import { choose, clean, keeps, load, record, save } from '../site/js/game/store.js';
+import { choose, clean, join, keeps, load, record, save } from '../site/js/game/store.js';
+import { readCode, writeCode } from '../site/js/game/code.js';
 import { firstMark, nextMark, shareOf } from '../site/js/game/marks.js';
 
 const pull = { back: 170, down: 80 };
@@ -97,6 +98,36 @@ test('coins stay when the browser keeps them, and also when it keeps nothing', (
     use({ getItem: () => null, setItem: () => { throw new Error('full'); } });
     assert.deepEqual([load(second).coins, keeps(second)], [6, false]);
   } finally { use(old); }
+});
+
+const game = clean({ best: 734, coins: 129, level: 9, found: NAMES.filter((_, i) => i % 3 === 0), outfit: 'goggles' });
+const secret = 'a0'.repeat(31) + '0f';
+
+test('a recovery code brings back the game and the prize player', () => {
+  for (const key of [null, secret]) assert.deepEqual(readCode(writeCode(game, key)), { state: game, key });
+  const all = clean({ best: 1e9, coins: 1e9, level: 1e9, found: NAMES, outfit: 'crown' });
+  assert.deepEqual(readCode(writeCode(all)).state, all);
+  assert.deepEqual(readCode(writeCode(clean(null))).state, clean(null));
+  const code = writeCode(game, secret);
+  assert.deepEqual(readCode(`  ${code.toLowerCase().replaceAll('-', ' ').replaceAll('0', 'o').replaceAll('1', 'l')}\n`), { state: game, key: secret });
+});
+
+test('a code with a mistake is refused, and other text too', () => {
+  const code = writeCode(game, secret).replaceAll('-', '');
+  for (let i = 0; i < code.length - 1; i++) assert.equal(readCode(code.slice(0, i) + (code[i] === 'A' ? 'B' : 'A') + code.slice(i + 1)), null, `letter ${i}`);
+  for (const bad of ['', 'x', 'UUUU', code.slice(0, -3), code + 'ABCD', 'A'.repeat(9999), null, 5, 'legal winner thank year wave sausage worth useful legal winner thank yellow']) assert.equal(readCode(bad), null);
+});
+
+test('a code never takes anything away and never counts two times', () => {
+  const mine = clean({ best: 900, coins: 40, level: 3, found: [NAMES[1]], outfit: 'none' });
+  const once = join(mine, game);
+  assert.deepEqual([once.best, once.coins, once.level, once.outfit], [900, 129, 9, 'goggles']);
+  assert.ok([NAMES[1], ...game.found].every((name) => once.found.includes(name)));
+  assert.deepEqual(join(once, game), once);
+});
+
+test('codes that players already keep still work', () => {
+  assert.deepEqual(readCode('0418-20EY-0M4G-EJCJ-4H4S-4901-AK8A-T')?.state, game);
 });
 
 test('changed browser data cannot break the game', () => {

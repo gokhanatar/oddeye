@@ -10,10 +10,11 @@ import { PER, placeOf } from './game/places.js';
 import { postcard, renderCities } from './game/trip.js';
 import { NAMES } from './game/kinds.js';
 import { chances } from './game/luck.js';
-import { choose, isOpen, keeps, load, record, save, watch } from './game/store.js';
+import { choose, isOpen, join, keeps, load, record, save, watch } from './game/store.js';
 import { play, rest, wake } from './game/sound.js';
 import { canWin, loadPrize, prizeOn, prizeState, prizeThrow } from './game/prize.js';
 import { listenPrize, renderPrize } from './game/prize-view.js';
+import { listenCode, renderCode } from './game/code-view.js';
 
 const $ = (id) => document.getElementById(id);
 const make = (tag, text = '', props = {}) => Object.assign(document.createElement(tag), { textContent: text }, props);
@@ -250,12 +251,24 @@ function listen() {
   });
   $('again').addEventListener('click', () => { reset(); lake.focus({ preventScroll: true }); });
   $('sound').addEventListener('click', () => { const sound = !saved.sound; save({ ...load(saved), sound }); saved = { ...saved, sound }; if (saved.sound) wake(); else rest(); renderNumbers(); });
-  $('open').addEventListener('click', () => { renderCloset(); renderPrize(); $('closet').showModal(); });
+  const open = () => { saved = mode === 'fly' ? saved : load(saved); renderCloset(); renderPrize(); renderCode(load(saved)); $('closet').showModal(); };
+  $('open').addEventListener('click', open);
+  $('end-code').addEventListener('click', () => { open(); $('code-title').scrollIntoView(); $('copy-code').focus({ preventScroll: true }); });
+  listenCode(useCode);
   $('close').addEventListener('click', () => $('closet').close());
   $('closet').addEventListener('click', (event) => { if (event.target === $('closet')) $('closet').close(); });
   $('share').addEventListener('click', share);
   addEventListener('resize', () => { scene.resize(); measure(); sudden = mode !== 'fly'; });
   document.addEventListener('visibilitychange', () => { if (document.hidden) rest(); else if (saved.sound) wake(); });
+}
+
+/** Brings back the game from a recovery code. */
+function useCode({ state, key }) {
+  saved = save(join(load(saved), state));
+  const show = () => { renderCloset(); renderPrize(); if (mode === 'aim' && !grip) reset(); else renderNumbers(); };
+  if (key && prizeOn) loadPrize().then(show, (error) => renderPrize(error.message));
+  show();
+  return saved;
 }
 
 async function share() {

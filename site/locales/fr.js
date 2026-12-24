@@ -167,6 +167,12 @@ export default {
     best: 'Record {n} m',
     newBest: 'Nouveau record',
     none: 'Pas de pièce cette fois', total: 'Total : {n}', kept: 'Enregistré dans ce navigateur.', lost: 'Ce navigateur n\'enregistre pas tes pièces.',
+    code: {
+      title: 'Code de récupération', copy: 'Copier le code', copied: 'Code copié', label: 'Tu as un code ?', use: 'Récupérer ma partie', done: 'Ta partie est de retour. Pièces : {n}',
+      body: 'Ce code transfère tes pièces, ton niveau et ton album sur un autre téléphone ou navigateur. Garde-le en lieu sûr et ne le montre à personne. Copie-le à nouveau après de nouveaux lancers.',
+      wrong: 'Ce code contient une erreur ou il est incomplet. Copie-le en entier et réessaie.',
+      swap: 'Ce navigateur collecte des prix avec un autre code. Copie d\'abord ce code, puis appuie à nouveau sur le bouton.',
+    },
     fever: 'Les deux yeux ouverts !',
     passed: 'Vous avez atteint le niveau {n}.',
     short: "Il manquait {n} m pour atteindre l'objectif.",

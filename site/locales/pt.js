@@ -167,6 +167,12 @@ export default {
     best: 'Recorde {n} m',
     newBest: 'Novo recorde',
     none: 'Nenhuma moeda desta vez', total: 'No total: {n}', kept: 'Salvo neste navegador.', lost: 'Este navegador não salva suas moedas.',
+    code: {
+      title: 'Código de recuperação', copy: 'Copiar o código', copied: 'Código copiado', label: 'Você tem um código?', use: 'Recuperar meu jogo', done: 'Seu jogo voltou. Moedas: {n}',
+      body: 'Este código leva suas moedas, seu nível e seu álbum para outro celular ou navegador. Guarde-o em um lugar seguro e não mostre a ninguém. Copie de novo depois de novos lançamentos.',
+      wrong: 'Este código tem um erro ou está incompleto. Copie tudo e tente de novo.',
+      swap: 'Este navegador acumula prêmios com outro código. Copie primeiro aquele código e depois aperte o botão de novo.',
+    },
     fever: 'Os dois olhos abertos!',
     passed: 'Você chegou ao nível {n}.',
     short: 'Você ficou a {n} m da meta.',

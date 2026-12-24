@@ -115,6 +115,12 @@ export default {
     label: 'Mäng. Säti viset nooleklahvidega ja viska tühikuklahviga.',
     pull: 'Tõmba kass tagasi ja lase lahti',
     level: 'Tase {n}', power: 'Jõud {n}%', goal: 'Siht {n} m', metres: '{n} m', best: 'Parim {n} m', newBest: 'Uus rekord', none: 'Seekord münti ei tulnud', total: 'Kokku: {n}', kept: 'Salvestatud selles brauseris.', lost: 'See brauser ei salvesta sinu münte.',
+    code: {
+      title: 'Taastekood', copy: 'Kopeeri kood', copied: 'Kood kopeeritud', label: 'Kas sul on kood?', use: 'Too mu mäng tagasi', done: 'Sinu mäng on tagasi. Münte: {n}',
+      body: 'See kood viib sinu mündid, taseme ja albumi teise telefoni või brauserisse. Hoia seda kindlas kohas ja ära näita kellelegi. Pärast uusi viskeid kopeeri see uuesti.',
+      wrong: 'Koodis on viga või osa puudub. Kopeeri see tervikuna ja proovi uuesti.',
+      swap: 'See brauser kogub auhindu teise koodiga. Kopeeri kõigepealt see kood ja vajuta siis nuppu uuesti.',
+    },
     fever: 'Mõlemad silmad lahti!',
     passed: 'Jõudsid tasemele {n}.', short: 'Sihini jäi {n} m.', again: 'Viska uuesti', next: 'Järgmine tase',
     hook: 'Münt oli sööt õnge otsas.', dog: 'Valvekoer saatis kassi koju.', storm: 'Äikesepilv tegi kassi märjaks.', bees: 'Mesilased ei tahtnud külalisi.',

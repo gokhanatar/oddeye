@@ -167,6 +167,12 @@ export default {
     best: 'Récord {n} m',
     newBest: 'Nuevo récord',
     none: 'Esta vez, ninguna moneda', total: 'En total: {n}', kept: 'Guardado en este navegador.', lost: 'Este navegador no guarda tus monedas.',
+    code: {
+      title: 'Código de recuperación', copy: 'Copiar el código', copied: 'Código copiado', label: '¿Tienes un código?', use: 'Recuperar mi partida', done: 'Tu partida ha vuelto. Monedas: {n}',
+      body: 'Este código lleva tus monedas, tu nivel y tu álbum a otro teléfono o navegador. Guárdalo en un lugar seguro y no se lo enseñes a nadie. Vuelve a copiarlo después de nuevos lanzamientos.',
+      wrong: 'Este código tiene un error o está incompleto. Cópialo entero e inténtalo de nuevo.',
+      swap: 'Este navegador acumula premios con otro código. Copia primero ese código y luego pulsa el botón otra vez.',
+    },
     fever: '¡Los dos ojos abiertos!',
     passed: 'Llegaste al nivel {n}.',
     short: 'Te quedaste a {n} m de la meta.',

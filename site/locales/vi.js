@@ -115,6 +115,12 @@ export default {
     label: 'Trò chơi. Chỉnh cú ném bằng phím mũi tên và ném bằng phím Space.',
     pull: 'Kéo mèo ra sau rồi thả tay',
     level: 'Màn {n}', power: 'Lực {n}%', goal: 'Đích {n} m', metres: '{n} m', best: 'Kỷ lục {n} m', newBest: 'Kỷ lục mới', none: 'Lần này không có xu', total: 'Tổng: {n}', kept: 'Đã lưu trong trình duyệt này.', lost: 'Trình duyệt này không lưu xu của bạn.',
+    code: {
+      title: 'Mã khôi phục', copy: 'Sao chép mã', copied: 'Đã sao chép mã', label: 'Bạn có mã không?', use: 'Khôi phục trò chơi của tôi', done: 'Trò chơi của bạn đã trở lại. Xu: {n}',
+      body: 'Mã này chuyển xu, cấp độ và album của bạn sang điện thoại hoặc trình duyệt khác. Hãy cất ở nơi an toàn và đừng cho ai xem. Sao chép lại sau những lần phóng mới.',
+      wrong: 'Mã này bị sai hoặc còn thiếu. Hãy sao chép toàn bộ rồi thử lại.',
+      swap: 'Trình duyệt này đang gom thưởng bằng một mã khác. Hãy sao chép mã đó trước, rồi nhấn nút lần nữa.',
+    },
     fever: 'Mở cả hai mắt!',
     passed: 'Bạn đã đến màn {n}.', short: 'Còn {n} m nữa là tới đích.', again: 'Ném lại', next: 'Màn tiếp',
     hook: 'Đồng xu đó là mồi móc vào lưỡi câu.', dog: 'Chó giữ nhà đã đuổi mèo về.', storm: 'Đám mây giông làm mèo ướt sũng.', bees: 'Bầy ong không thích có khách.',
