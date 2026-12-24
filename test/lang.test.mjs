@@ -23,7 +23,10 @@ test('every language has every text, with the same values inside', () => {
 test('every translated text is really translated, not left in English', () => {
   const same = new Set(['.brand', '.nav.paper', '.result.where', '.footer.x', '.game.name', '.game.metres']);
   // Words that these languages really share with English.
-  const shared = { de: ['.plan.title', '.game.level', '.game.outfitsTitle'], fr: ['.faq.title'], it: ['.token.rows.supply.0', '.plan.title', '.trust.no'], nl: ['.hero.submit', '.plan.title', '.plan.state.later', '.game.level', '.game.outfitsTitle'], es: ['.token.rows.control.0', '.trust.no'], pt: ['.plan.title'], da: ['.plan.title'], sv: ['.quiz.risk'], tr: ['.quiz.risk'] };
+  const shared = { de: ['.plan.title', '.game.level', '.game.outfitsTitle'], fr: ['.faq.title'], it: ['.token.rows.supply.0', '.plan.title', '.trust.no'], nl: ['.hero.submit', '.plan.title', '.plan.state.later', '.game.level', '.game.outfitsTitle'], es: ['.token.rows.control.0', '.trust.no'], pt: ['.plan.title'], sv: ['.quiz.risk'], tr: ['.quiz.risk'], az: ['.quiz.risk'], et: ['.quiz.risk'],
+    ca: ['.token.rows.control.0', '.trust.no'], ro: ['.token.rows.control.0'], id: ['.game.nav', '.game.level'],
+    // Filipino readers use the English words for crypto and for these things.
+    fil: ['.hero.chain', '.game.level', '.game.caught', '.game.outfits.scarf', '.game.outfits.goggles', '.game.outfits.phones', '.token.rows.supply.0', '.token.rows.liquidity.0', '.token.rows.network.0', '.plan.title', '.footer.code'] };
   const english = new Map(flat(texts.en));
   for (const code of codes.slice(1)) {
     const left = flat(texts[code]).filter(([path, text]) => english.get(path) === text && !same.has(path) && !shared[code]?.includes(path) && !/^\.(chains|pay\.coins|game\.cities)\./.test(path) && !/dexscreener|geckoterminal/.test(path));
@@ -38,8 +41,8 @@ test('each quiz message has an answer and an explanation', () => {
 test('the link wins, then the saved choice, then the browser, then English', () => {
   assert.equal(pickLang('ko', 'ru', ['tr-TR']), 'ko');
   assert.equal(pickLang('xx', 'ru', ['tr-TR']), 'ru');
-  assert.equal(pickLang(null, null, ['pl-PL', 'pt-PT', 'en']), 'pt');
-  assert.equal(pickLang(null, 'toString', ['pl']), 'en');
+  assert.equal(pickLang(null, null, ['sw-KE', 'pt-PT', 'en']), 'pt');
+  assert.equal(pickLang(null, 'toString', ['sw']), 'en');
 });
 
 test('the country decides, and the browser chooses between its languages', () => {
@@ -54,12 +57,32 @@ test('the country decides, and the browser chooses between its languages', () =>
   assert.equal(pickLang(null, null, ['zh-HK'], ''), 'tw');
   assert.equal(pickLang(null, null, ['zh-CN'], ''), 'zh');
   assert.equal(pickLang(null, null, ['no', 'en'], ''), 'nb');
+  assert.equal(pickLang(null, null, ['tl-PH'], ''), 'fil');
+  assert.equal(pickLang(null, null, ['en-US'], 'Europe/Warsaw'), 'pl');
+  assert.equal(pickLang(null, null, ['ca-ES', 'es'], 'Europe/Madrid'), 'ca');
+  assert.equal(pickLang(null, null, ['en-IN'], 'Asia/Kolkata'), 'en');
+  assert.equal(pickLang(null, null, ['hi-IN'], 'Asia/Calcutta'), 'hi');
 });
 
 test('numbers follow the language', () => {
   assert.match(format(texts.tr, 'tr', 'result.supplyOnly', { supply: 1000000n }), /1\.000\.000/);
   assert.match(format(texts.ar, 'ar', 'result.supplyOnly', { supply: 1000000n }), /1.000.000/);
+  assert.match(format(texts.hi, 'hi', 'result.supplyOnly', { supply: 1000000000n }), /1,000,000,000/);
   assert.match(format(texts.ko, 'ko', 'result.supplyOnly', { supply: 1000000n }), /1,000,000/);
+});
+
+test('each country names only languages that the site has, and each time zone has one country', async () => {
+  const source = await readFile(new URL('../site/js/countries.js', import.meta.url), 'utf8');
+  const rows = [...source.matchAll(/^ {2}'([a-z ]+)': '([^']+)'/gm)];
+  assert.ok(rows.length > 40);
+  for (const [, list] of rows) for (const code of list.split(' ')) assert.ok(codes.includes(code), code);
+  const zones = rows.flatMap(([, , list]) => list.split(' '));
+  assert.equal(new Set(zones).size, zones.length);
+});
+
+test('the start page links every language', async () => {
+  const html = await readFile(new URL('../site/index.html', import.meta.url), 'utf8');
+  for (const code of codes) assert.ok(html.includes(`hreflang="${tagOf(code)}" href="https://gokhanatar.github.io/oddeye/?lang=${code}"`), code);
 });
 
 test('every whitepaper has the same parts, its own language and a place for the address', () => {

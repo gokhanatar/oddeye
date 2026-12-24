@@ -104,7 +104,7 @@ Pull the cat back with one finger, let go and watch. The game has no build step 
 
 | Folder | Content |
 |---|---|
-| [`site/`](site) | The website in 19 languages. Plain HTML, CSS and JavaScript, no build step |
+| [`site/`](site) | The website in 45 languages. Plain HTML, CSS and JavaScript, no build step |
 | [`site/js/scan.js`](site/js/scan.js) | The check. `sources.js` reads the data, `assess.js` decides |
 | [`mcp/`](mcp), [`cli/`](cli) | The same check for agents and for the terminal |
 | [`rewards/`](rewards) | The prize server of the game, off |

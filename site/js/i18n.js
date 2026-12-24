@@ -1,17 +1,24 @@
 import en from '../locales/en.js';
 import { languagesOf } from './countries.js';
 
+// English first, then the other names by alphabet and script, so that a reader finds a language quickly.
 export const LANGS = Object.freeze({
-  en: 'English', de: 'Deutsch', fr: 'Français', ja: '日本語', it: 'Italiano', nl: 'Nederlands', es: 'Español', pt: 'Português',
-  sv: 'Svenska', nb: 'Norsk', da: 'Dansk', fi: 'Suomi', ar: 'العربية', he: 'עברית', ko: '한국어', zh: '简体中文', tw: '繁體中文', tr: 'Türkçe', ru: 'Русский',
+  en: 'English', az: 'Azərbaycanca', id: 'Bahasa Indonesia', ms: 'Bahasa Melayu', ca: 'Català', cs: 'Čeština', da: 'Dansk', de: 'Deutsch', et: 'Eesti', es: 'Español',
+  fil: 'Filipino', fr: 'Français', hr: 'Hrvatski', is: 'Íslenska', it: 'Italiano', lv: 'Latviešu', lt: 'Lietuvių', hu: 'Magyar', nl: 'Nederlands', nb: 'Norsk', pl: 'Polski',
+  pt: 'Português', ro: 'Română', sk: 'Slovenčina', sl: 'Slovenščina', sr: 'Srpski', fi: 'Suomi', sv: 'Svenska', vi: 'Tiếng Việt', tr: 'Türkçe',
+  el: 'Ελληνικά', bg: 'Български', ru: 'Русский', uk: 'Українська', he: 'עברית', ar: 'العربية', fa: 'فارسی', ur: 'اردو', hi: 'हिन्दी', bn: 'বাংলা', th: 'ไทย',
+  ko: '한국어', ja: '日本語', zh: '简体中文', tw: '繁體中文',
 });
-const TAGS = Object.freeze({ pt: 'pt-BR', zh: 'zh-Hans', tw: 'zh-Hant' });
-const RIGHT_TO_LEFT = Object.freeze(['ar', 'he']);
-const OTHER_NAMES = Object.freeze({ no: 'nb', nn: 'nb', iw: 'he' });
+const TAGS = Object.freeze({ pt: 'pt-BR', sr: 'sr-Latn', zh: 'zh-Hans', tw: 'zh-Hant' });
+const RIGHT_TO_LEFT = Object.freeze(['ar', 'he', 'fa', 'ur']);
+const OTHER_NAMES = Object.freeze({ no: 'nb', nn: 'nb', iw: 'he', in: 'id', tl: 'fil', bs: 'hr', sh: 'sr', mo: 'ro' });
+// Hindi and Bengali would write 1,00,00,000. The texts say 1,000,000,000, so the page keeps one way.
+const GROUPS_OF_THREE = Object.freeze(['hi', 'bn']);
 const STORE = 'oddeye-lang';
 const known = (code) => Object.hasOwn(LANGS, code ?? '');
 
 export const tagOf = (code) => TAGS[code] ?? code;
+export const numberTagOf = (code) => (GROUPS_OF_THREE.includes(code) ? 'en' : tagOf(code));
 export const dirOf = (code) => (RIGHT_TO_LEFT.includes(code) ? 'rtl' : 'ltr');
 export const paperOf = (code) => (code === 'en' ? 'whitepaper.html' : `whitepaper.${code}.html`);
 
@@ -35,7 +42,7 @@ export function format(texts, code, key, values = {}) {
   return text.replace(/\{(\w+)\}/g, (_, name) => {
     const value = values[name];
     if (value === undefined) throw new Error(`Missing value ${name} in ${key}`);
-    return typeof value === 'number' || typeof value === 'bigint' ? value.toLocaleString(tagOf(code), { numberingSystem: 'latn' }) : value;
+    return typeof value === 'number' || typeof value === 'bigint' ? value.toLocaleString(numberTagOf(code), { numberingSystem: 'latn' }) : value;
   });
 }
 

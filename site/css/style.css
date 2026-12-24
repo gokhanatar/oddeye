@@ -11,6 +11,19 @@
 @font-face { font-family: "Manrope"; src: url("../fonts/manrope-700.woff2") format("woff2"); font-weight: 600 800; font-display: swap; unicode-range: U+0020-00FF, U+2010-2026, U+2212; }
 @font-face { font-family: "Manrope"; src: url("../fonts/manrope-700-turkish.woff2") format("woff2"); font-weight: 600 800; font-display: swap; unicode-range: U+011E-011F, U+0130-0131, U+015E-015F; }
 @font-face { font-family: "Manrope"; src: url("../fonts/manrope-700-cyrillic.woff2") format("woff2"); font-weight: 600 800; font-display: swap; unicode-range: U+0400-045F, U+2116; }
+@font-face { font-family: "Dela Gothic One"; src: url("../fonts/dela-gothic-one-latin-ext.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0100-0107, U+010C-011B, U+0122-0123, U+012A-012B, U+012E-012F, U+0136-0151, U+0154-015B, U+0160-0173, U+0179-017E, U+0218-021B; }
+@font-face { font-family: "Manrope"; src: url("../fonts/manrope-500-latin-ext.woff2") format("woff2"); font-weight: 400 550; font-display: swap; unicode-range: U+0100-0107, U+010C-011B, U+0122-0123, U+012A-012B, U+012E-012F, U+0136-0151, U+0154-015B, U+0160-0173, U+0179-017E, U+0218-021B; }
+@font-face { font-family: "Manrope"; src: url("../fonts/manrope-700-latin-ext.woff2") format("woff2"); font-weight: 600 800; font-display: swap; unicode-range: U+0100-0107, U+010C-011B, U+0122-0123, U+012A-012B, U+012E-012F, U+0136-0151, U+0154-015B, U+0160-0173, U+0179-017E, U+0218-021B; }
+@font-face { font-family: "Dela Gothic One"; src: url("../fonts/dela-gothic-one-greek.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0370-03FF; }
+@font-face { font-family: "Manrope"; src: url("../fonts/manrope-500-greek.woff2") format("woff2"); font-weight: 400 550; font-display: swap; unicode-range: U+0370-03FF; }
+@font-face { font-family: "Manrope"; src: url("../fonts/manrope-700-greek.woff2") format("woff2"); font-weight: 600 800; font-display: swap; unicode-range: U+0370-03FF; }
+@font-face { font-family: "Dela Gothic One"; src: url("../fonts/dela-gothic-one-vietnamese.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0128-0129, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9; }
+@font-face { font-family: "Manrope"; src: url("../fonts/manrope-500-vietnamese.woff2") format("woff2"); font-weight: 400 550; font-display: swap; unicode-range: U+0128-0129, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9; }
+@font-face { font-family: "Manrope"; src: url("../fonts/manrope-700-vietnamese.woff2") format("woff2"); font-weight: 600 800; font-display: swap; unicode-range: U+0128-0129, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9; }
+@font-face { font-family: "Dela Gothic One"; src: url("../fonts/dela-gothic-one-ukrainian.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0490-0491; }
+@font-face { font-family: "Manrope"; src: url("../fonts/manrope-500-ukrainian.woff2") format("woff2"); font-weight: 400 550; font-display: swap; unicode-range: U+0490-0491; }
+@font-face { font-family: "Manrope"; src: url("../fonts/manrope-700-ukrainian.woff2") format("woff2"); font-weight: 600 800; font-display: swap; unicode-range: U+0490-0491; }
+@font-face { font-family: "Dela Gothic One"; src: url("../fonts/dela-gothic-one-azerbaijani.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+018F, U+0259; }
 
 :root {
   color-scheme: light;
@@ -23,13 +36,19 @@
   --gutter: clamp(1.25rem, 5vw, 4rem);
 }
 /* Figtree has no Turkish or Cyrillic letters. Chinese and Korean use the fonts of the device, for the letters our fonts do not have. */
-:root:is(:lang(tr), :lang(ru)) { --body: "Manrope", system-ui, sans-serif; }
+:root:is(:lang(tr), :lang(ru), :lang(pl), :lang(cs), :lang(sk), :lang(hu), :lang(ro), :lang(hr), :lang(sr), :lang(sl), :lang(lt), :lang(lv), :lang(et), :lang(vi), :lang(el), :lang(bg), :lang(uk)) { --body: "Manrope", system-ui, sans-serif; }
 :root:lang(zh) { --display: "Dela Gothic One", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif; --body: "Figtree", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif; }
 :root:lang(ko) { --display: "Dela Gothic One", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Noto Sans CJK KR", sans-serif; --body: "Figtree", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Noto Sans CJK KR", sans-serif; }
-:root:is(:lang(zh), :lang(ko), :lang(ar), :lang(he)) :is(h1, h2) { font-weight: 900; font-synthesis: none; line-height: 1.25; }
+:root:is(:lang(zh), :lang(ko), :lang(ar), :lang(he), :lang(fa), :lang(ur), :lang(hi), :lang(bn), :lang(th)) :is(h1, h2) { font-weight: 900; font-synthesis: none; line-height: 1.25; }
+:root:is(:lang(hi), :lang(bn), :lang(th), :lang(ur)) :is(h1, h2) { line-height: 1.4; }
+:root:lang(vi) :is(h1, h2) { line-height: 1.25; }
+:root:lang(az) { --body: system-ui, sans-serif; }
 :root:lang(zh-Hant) { --display: "Dela Gothic One", "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", "Noto Sans CJK TC", sans-serif; --body: "Figtree", "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", "Noto Sans CJK TC", sans-serif; }
 :root:lang(ja) { --display: "Dela Gothic One", "Dela Japanese", "Hiragino Sans", "Yu Gothic", "Noto Sans JP", "Noto Sans CJK JP", sans-serif; --body: "Figtree", "Hiragino Sans", "Yu Gothic", "Noto Sans JP", "Noto Sans CJK JP", sans-serif; }
-:root:lang(ar) { --display: "Dela Letters", "SF Arabic", "Geeza Pro", "Segoe UI", "Noto Sans Arabic", sans-serif; --body: "Figtree", "SF Arabic", "Geeza Pro", "Segoe UI", "Noto Sans Arabic", sans-serif; }
+:root:is(:lang(ar), :lang(fa), :lang(ur)) { --display: "Dela Letters", "SF Arabic", "Geeza Pro", "Segoe UI", "Noto Sans Arabic", sans-serif; --body: "Figtree", "SF Arabic", "Geeza Pro", "Segoe UI", "Noto Sans Arabic", sans-serif; }
+:root:lang(hi) { --display: "Dela Letters", "Kohinoor Devanagari", "Nirmala UI", "Noto Sans Devanagari", sans-serif; --body: "Figtree", "Kohinoor Devanagari", "Nirmala UI", "Noto Sans Devanagari", sans-serif; }
+:root:lang(bn) { --display: "Dela Letters", "Kohinoor Bangla", "Bangla Sangam MN", "Nirmala UI", "Noto Sans Bengali", sans-serif; --body: "Figtree", "Kohinoor Bangla", "Bangla Sangam MN", "Nirmala UI", "Noto Sans Bengali", sans-serif; }
+:root:lang(th) { --display: "Dela Letters", "Thonburi", "Leelawadee UI", "Noto Sans Thai", sans-serif; --body: "Figtree", "Thonburi", "Leelawadee UI", "Noto Sans Thai", sans-serif; }
 :root:lang(he) { --display: "Dela Letters", "SF Hebrew", "Arial Hebrew", "Segoe UI", "Noto Sans Hebrew", sans-serif; --body: "Figtree", "SF Hebrew", "Arial Hebrew", "Segoe UI", "Noto Sans Hebrew", sans-serif; }
 /* The blue eye stays on the left in every language, as on the cat. Only the text turns. */
 [dir="rtl"] :is(.face, .eyes, .result) { direction: ltr; }
@@ -40,7 +59,7 @@
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body { margin: 0; background: var(--fur); color: var(--ink); font: 400 1.0625rem/1.6 var(--body); }
-h1, h2 { font-family: var(--display); font-weight: 400; line-height: 1.12; text-wrap: balance; margin: 0; }
+h1, h2 { font-family: var(--display); font-weight: 400; line-height: 1.12; text-wrap: balance; overflow-wrap: break-word; margin: 0; }
 h1 { font-size: clamp(2rem, 1.2rem + 3.4vw, 3.75rem); }
 h2 { font-size: clamp(1.6rem, 1.2rem + 1.7vw, 2.6rem); }
 h3 { font-size: 1.25rem; font-weight: 700; line-height: 1.3; margin: 0; }

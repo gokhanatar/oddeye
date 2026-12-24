@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ODDEYE: bijela knjiga</title>
+<meta name="description" content="Čemu služi ODDEYE, kako radi token i što može poći po zlu.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light">
+<link rel="alternate" hreflang="en" href="https://gokhanatar.github.io/oddeye/whitepaper.html">
+<link rel="alternate" hreflang="az" href="https://gokhanatar.github.io/oddeye/whitepaper.az.html">
+<link rel="alternate" hreflang="id" href="https://gokhanatar.github.io/oddeye/whitepaper.id.html">
+<link rel="alternate" hreflang="ms" href="https://gokhanatar.github.io/oddeye/whitepaper.ms.html">
+<link rel="alternate" hreflang="ca" href="https://gokhanatar.github.io/oddeye/whitepaper.ca.html">
+<link rel="alternate" hreflang="cs" href="https://gokhanatar.github.io/oddeye/whitepaper.cs.html">
+<link rel="alternate" hreflang="da" href="https://gokhanatar.github.io/oddeye/whitepaper.da.html">
+<link rel="alternate" hreflang="de" href="https://gokhanatar.github.io/oddeye/whitepaper.de.html">
+<link rel="alternate" hreflang="et" href="https://gokhanatar.github.io/oddeye/whitepaper.et.html">
+<link rel="alternate" hreflang="es" href="https://gokhanatar.github.io/oddeye/whitepaper.es.html">
+<link rel="alternate" hreflang="fil" href="https://gokhanatar.github.io/oddeye/whitepaper.fil.html">
+<link rel="alternate" hreflang="fr" href="https://gokhanatar.github.io/oddeye/whitepaper.fr.html">
+<link rel="alternate" hreflang="hr" href="https://gokhanatar.github.io/oddeye/whitepaper.hr.html">
+<link rel="alternate" hreflang="is" href="https://gokhanatar.github.io/oddeye/whitepaper.is.html">
+<link rel="alternate" hreflang="it" href="https://gokhanatar.github.io/oddeye/whitepaper.it.html">
+<link rel="alternate" hreflang="lv" href="https://gokhanatar.github.io/oddeye/whitepaper.lv.html">
+<link rel="alternate" hreflang="lt" href="https://gokhanatar.github.io/oddeye/whitepaper.lt.html">
+<link rel="alternate" hreflang="hu" href="https://gokhanatar.github.io/oddeye/whitepaper.hu.html">
+<link rel="alternate" hreflang="nl" href="https://gokhanatar.github.io/oddeye/whitepaper.nl.html">
+<link rel="alternate" hreflang="nb" href="https://gokhanatar.github.io/oddeye/whitepaper.nb.html">
+<link rel="alternate" hreflang="pl" href="https://gokhanatar.github.io/oddeye/whitepaper.pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://gokhanatar.github.io/oddeye/whitepaper.pt.html">
+<link rel="alternate" hreflang="ro" href="https://gokhanatar.github.io/oddeye/whitepaper.ro.html">
+<link rel="alternate" hreflang="sk" href="https://gokhanatar.github.io/oddeye/whitepaper.sk.html">
+<link rel="alternate" hreflang="sl" href="https://gokhanatar.github.io/oddeye/whitepaper.sl.html">
+<link rel="alternate" hreflang="sr-Latn" href="https://gokhanatar.github.io/oddeye/whitepaper.sr.html">
+<link rel="alternate" hreflang="fi" href="https://gokhanatar.github.io/oddeye/whitepaper.fi.html">
+<link rel="alternate" hreflang="sv" href="https://gokhanatar.github.io/oddeye/whitepaper.sv.html">
+<link rel="alternate" hreflang="vi" href="https://gokhanatar.github.io/oddeye/whitepaper.vi.html">
+<link rel="alternate" hreflang="tr" href="https://gokhanatar.github.io/oddeye/whitepaper.tr.html">
+<link rel="alternate" hreflang="el" href="https://gokhanatar.github.io/oddeye/whitepaper.el.html">
+<link rel="alternate" hreflang="bg" href="https://gokhanatar.github.io/oddeye/whitepaper.bg.html">
+<link rel="alternate" hreflang="ru" href="https://gokhanatar.github.io/oddeye/whitepaper.ru.html">
+<link rel="alternate" hreflang="uk" href="https://gokhanatar.github.io/oddeye/whitepaper.uk.html">
+<link rel="alternate" hreflang="he" href="https://gokhanatar.github.io/oddeye/whitepaper.he.html">
+<link rel="alternate" hreflang="ar" href="https://gokhanatar.github.io/oddeye/whitepaper.ar.html">
+<link rel="alternate" hreflang="fa" href="https://gokhanatar.github.io/oddeye/whitepaper.fa.html">
+<link rel="alternate" hreflang="ur" href="https://gokhanatar.github.io/oddeye/whitepaper.ur.html">
+<link rel="alternate" hreflang="hi" href="https://gokhanatar.github.io/oddeye/whitepaper.hi.html">
+<link rel="alternate" hreflang="bn" href="https://gokhanatar.github.io/oddeye/whitepaper.bn.html">
+<link rel="alternate" hreflang="th" href="https://gokhanatar.github.io/oddeye/whitepaper.th.html">
+<link rel="alternate" hreflang="ko" href="https://gokhanatar.github.io/oddeye/whitepaper.ko.html">
+<link rel="alternate" hreflang="ja" href="https://gokhanatar.github.io/oddeye/whitepaper.ja.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://gokhanatar.github.io/oddeye/whitepaper.zh.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://gokhanatar.github.io/oddeye/whitepaper.tw.html">
+<link rel="alternate" hreflang="x-default" href="https://gokhanatar.github.io/oddeye/whitepaper.html">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="index.html?lang=hr">ODDEYE</a><nav><a href="index.html?lang=hr#check">Provjeri token</a><a href="index.html?lang=hr#buy">Kako kupiti</a></nav></header>
+<div class="paper-head"><div><div><h1>Bijela knjiga</h1>
+<p>Verzija 1.5, prosinac 2026. <!--status-->Token još nije lansiran.<!--/status--></p></div><img class="coin" src="img/logo.svg" alt="" width="1000" height="1000"></div></div>
+<nav class="langs" aria-label="Jezik"><a href="whitepaper.html" lang="en" hreflang="en">English</a><a href="whitepaper.az.html" lang="az" hreflang="az">Azərbaycanca</a><a href="whitepaper.id.html" lang="id" hreflang="id">Bahasa Indonesia</a><a href="whitepaper.ms.html" lang="ms" hreflang="ms">Bahasa Melayu</a><a href="whitepaper.ca.html" lang="ca" hreflang="ca">Català</a><a href="whitepaper.cs.html" lang="cs" hreflang="cs">Čeština</a><a href="whitepaper.da.html" lang="da" hreflang="da">Dansk</a><a href="whitepaper.de.html" lang="de" hreflang="de">Deutsch</a><a href="whitepaper.et.html" lang="et" hreflang="et">Eesti</a><a href="whitepaper.es.html" lang="es" hreflang="es">Español</a><a href="whitepaper.fil.html" lang="fil" hreflang="fil">Filipino</a><a href="whitepaper.fr.html" lang="fr" hreflang="fr">Français</a><a href="whitepaper.hr.html" lang="hr" hreflang="hr" aria-current="page">Hrvatski</a><a href="whitepaper.is.html" lang="is" hreflang="is">Íslenska</a><a href="whitepaper.it.html" lang="it" hreflang="it">Italiano</a><a href="whitepaper.lv.html" lang="lv" hreflang="lv">Latviešu</a><a href="whitepaper.lt.html" lang="lt" hreflang="lt">Lietuvių</a><a href="whitepaper.hu.html" lang="hu" hreflang="hu">Magyar</a><a href="whitepaper.nl.html" lang="nl" hreflang="nl">Nederlands</a><a href="whitepaper.nb.html" lang="nb" hreflang="nb">Norsk</a><a href="whitepaper.pl.html" lang="pl" hreflang="pl">Polski</a><a href="whitepaper.pt.html" lang="pt-BR" hreflang="pt-BR">Português</a><a href="whitepaper.ro.html" lang="ro" hreflang="ro">Română</a><a href="whitepaper.sk.html" lang="sk" hreflang="sk">Slovenčina</a><a href="whitepaper.sl.html" lang="sl" hreflang="sl">Slovenščina</a><a href="whitepaper.sr.html" lang="sr-Latn" hreflang="sr-Latn">Srpski</a><a href="whitepaper.fi.html" lang="fi" hreflang="fi">Suomi</a><a href="whitepaper.sv.html" lang="sv" hreflang="sv">Svenska</a><a href="whitepaper.vi.html" lang="vi" hreflang="vi">Tiếng Việt</a><a href="whitepaper.tr.html" lang="tr" hreflang="tr">Türkçe</a><a href="whitepaper.el.html" lang="el" hreflang="el">Ελληνικά</a><a href="whitepaper.bg.html" lang="bg" hreflang="bg">Български</a><a href="whitepaper.ru.html" lang="ru" hreflang="ru">Русский</a><a href="whitepaper.uk.html" lang="uk" hreflang="uk">Українська</a><a href="whitepaper.he.html" lang="he" hreflang="he">עברית</a><a href="whitepaper.ar.html" lang="ar" hreflang="ar">العربية</a><a href="whitepaper.fa.html" lang="fa" hreflang="fa">فارسی</a><a href="whitepaper.ur.html" lang="ur" hreflang="ur">اردو</a><a href="whitepaper.hi.html" lang="hi" hreflang="hi">हिन्दी</a><a href="whitepaper.bn.html" lang="bn" hreflang="bn">বাংলা</a><a href="whitepaper.th.html" lang="th" hreflang="th">ไทย</a><a href="whitepaper.ko.html" lang="ko" hreflang="ko">한국어</a><a href="whitepaper.ja.html" lang="ja" hreflang="ja">日本語</a><a href="whitepaper.zh.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="whitepaper.tw.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></nav>
+<main class="paper">
+<h2>Problem</h2>
+<p>Novi token napravi se za minutu, a kupi za sekundu. Ugovor iza njega može skrivati ovlast koja šteti kupcu: netko može izdati nove tokene, zaustaviti prodaju, blokirati novčanik, povećati proviziju ili zamijeniti kod. Te su činjenice javne, ali većina ljudi ne zna ih pročitati.</p>
+<p>Uz AI agente problem raste. Agent može kupiti token a da to nitko ne gleda. Prije nego što novac ode, treba mu odgovor koji program može pročitati.</p>
+
+<h2>Cilj</h2>
+<p>Nitko ne bi trebao kupovati naslijepo. Želimo da provjera ugovora postane jednako uobičajena kao čitanje cijene na etiketi, i za ljude i za AI agente.</p>
+
+<h2>Što ODDEYE radi</h2>
+<p>Mačka iz Vana često ima jedno plavo i jedno jantarno oko. ODDEYE na isti način gleda svaki token. Plavo oko navodi dobre znakove. Jantarno oko navodi rizike. Treći popis prikazuje pitanja koja ostaju otvorena.</p>
+<ul>
+<li>Besplatan je, bez povezivanja novčanika i bez računa.</li>
+<li>Radi na mrežama Base, Ethereum i BNB Chain.</li>
+<li>Ne daje jednu ocjenu sigurnosti. Jedan broj skrio bi razlog.</li>
+<li>Kad neki izvor podataka zakaže, rezultat je otvoreno pitanje. Nikad se ne računa kao dobar znak.</li>
+<li>AI agenti mogu ga pozvati preko MCP poslužitelja ili naredbenog retka. Oboje vraća JSON.</li>
+<li>Svaki rezultat ima poveznicu koju možete podijeliti.</li>
+<li>Za tokene Clanker v5 na mreži Base pita ugovor koji ih stvara (factory) je li početna likvidnost zaključana.</li>
+</ul>
+
+<h2>Token</h2>
+<table>
+<tr><th scope="row">Naziv i ticker</th><td>ODDEYE</td></tr>
+<tr><th scope="row">Vrsta kovanice</th><td>Kovanica zajednice s mačjim licem. Proizvod koji stoji iza nje jest besplatna provjera tokena.</td></tr>
+<tr><th scope="row">Mreža</th><td>Base</td></tr>
+<tr><th scope="row">Platforma za lansiranje</th><td>Clanker v5</td></tr>
+<tr><th scope="row">Ukupna ponuda</th><td>1.000.000.000, fiksna. Ugovor nema funkciju za stvaranje novih.</td></tr>
+<tr><th scope="row">Raspodjela</th><td>100 % ide u bazen za trgovanje. Tim 0 %, pretprodaja 0 %, airdrop 0 %.</td></tr>
+<tr><th scope="row">Likvidnost</th><td>Bazen na Uniswapu v4. Likvidnost se nikad ne može povući.</td></tr>
+<tr><th scope="row">Kontrola</th><td>Nema vlasnika, pauze, popisa blokiranih ni nadogradnje. Autor može uređivati naziv, ticker, sliku i poveznice, objavljivati obavijesti i odabrati tko prima udio projekta. Ništa od toga ne dira stanja na novčanicima, ukupnu ponudu ni proviziju.</td></tr>
+<tr><th scope="row">Provizija</th><td>1 % na svaku kupnju i svaku prodaju. Stopa se nakon lansiranja ne može promijeniti. Samo je prvih 20 sekundi skuplje, do 99 %, kako bi se zaustavili botovi.</td></tr>
+</table>
+<p>Ukupnu ponudu, bazen i pravila ugovora određuje platforma. Opisani su u <a href="https://clanker.gitbook.io/documentation">dokumentaciji Clankera</a>.</p>
+
+<h2>Kako teče prodaja</h2>
+<p>Nema pretprodaje ni privatne prodaje. Cijela ukupna ponuda u transakciji lansiranja odlazi u javni bazen za trgovanje i od tog trenutka svatko može kupiti. Cijenu određuje bazen: svaka je kupnja pomiče gore, a svaka prodaja dolje.</p>
+<p>Kupci koriste vlastiti novčanik i plaćaju ETH-om ili USDC-om na mreži Base. Vlasnici BNB-a, USDT-a i drugih valuta mogu se poslužiti Jumperom ili Relayem, zasebnim uslugama koje valutu putem zamijene. U samom su bazenu ODDEYE i USDC. <a href="index.html?lang=hr#buy">Koraci za kupnju</a> nalaze se na stranici, a poveznice na stranice za trgovanje pojavit će se ondje na dan lansiranja. U prvih 20 sekundi provizija može početi od 99 %, kako bi se zaustavili botovi, a zatim pada na 1 %.</p>
+
+<h2>Kamo odlazi provizija</h2>
+<ul>
+<li>0,50 % od trgovine ide Clankeru.</li>
+<li>0,25 % od trgovine izdvaja se u tokenima kako bi se spalilo. Taj dio čeka u ugovoru i može otići samo na adresu za spaljivanje. Bilo koji novčanik može ga onamo poslati sa stranice Clankera. Nakon toga ti su tokeni zauvijek izvan optjecaja.</li>
+<li>0,25 % od trgovine ide projektu. Time se plaćaju domena, bolji mrežni čvorovi, vanjski pregled koda i mala nagrada u igri.</li>
+</ul>
+<p>Primjer: na trgovinu od 1000 $ provizija iznosi 10 $. Clanker dobiva 5 $, tokeni u vrijednosti od 2,50 $ izdvajaju se za spaljivanje, a projekt dobiva 2,50 $.</p>
+
+<h2>Što vam token ne daje</h2>
+<p>ODDEYE ne daje udio u dobiti, dividendu, pravo glasa ni ikakvo potraživanje prema bilo kome. Provjera jednako radi i za one koji nemaju nijedan token. To jasno kažemo kako nitko ne bi kupio iz pogrešnog razloga.</p>
+
+<h2>Zašto bi ga itko kupio?</h2>
+<p>Da bi podržao besplatan alat. Od svake trgovine 0,25 % ide projektu i taj novac održava provjeru besplatnom za sve. Pravila je usto lako provjeriti: fiksna ukupna ponuda, zaključana početna likvidnost i nikakvi tokeni za tim.</p>
+<p>Neki će ga kupiti jer misle da će ga kasnije željeti više ljudi. To je nagađanje i može biti pogrešno.</p>
+
+<h2>Igra</h2>
+<p>Van Voyage je besplatna igra na stranici. Bacite mačku s krova i gledate na što će naići. Njezini novčići danas nemaju novčanu vrijednost.</p>
+<p>Nakon lansiranja može se uvesti mala nagrada. Novčiće za svako bacanje izvlači poslužitelj, pa se izmijenjenim preglednikom ne može dobiti ništa više. Novčići su stvar sreće: kut i snaga ne utječu na njih. Broj bacanja dnevno, novčići tjedno i ODDEYE isplaćen tjedno imaju fiksno ograničenje. Svaki zahtjev prije isplate provjerava čovjek. Ako provizije na trgovanje ne donesu ništa, isplate nema.</p>
+<h2>Kvantna računala</h2>
+<p>Ključevi novčanika na mreži Base počivaju na vrsti matematike koju bi snažno kvantno računalo jednog dana moglo razbiti. Danas to ne može nijedan stroj. To je opasnost za svaku kovanicu na toj mreži i nijedna je kovanica ne može sama ukloniti. Ne tvrdimo da je ODDEYE otporan na kvantna računala.</p>
+<p>Što je već učinjeno: nijednim se ključem ne mogu izdati novi ODDEYE tokeni, zaustaviti prodaja ni izvući početna likvidnost. Lopov koji razbije autorov ključ može promijeniti naziv, sliku i poveznice te preusmjeriti udio projekta drugamo. Kovanice drugih ljudi ostaju gdje jesu.</p>
+<p>Što slijedi: novčanici s potpisima otpornima na kvantna računala. U <a href="https://www.base.org/blog/post-quantum-roadmap">planu mreže Base</a> cilj za njih je prvo tromjesečje 2027. Cilj nije obećanje. Kad ih Base podrži, objavit ćemo vodič za prijelaz. Do tada je za kovanice koje dugo čuvate bolja adresa s koje nikad ništa nije poslano, jer njezin javni ključ još nije vidljiv.</p>
+<h2>Cijena</h2>
+<p>Ne obećavamo nikakvu cijenu. Cijena raste samo kad više novca želi kupiti nego prodati. Dizajn uklanja neke česte razloge za pad: nema tokena za tim, likvidnost se ne može povući i nema nove ponude. Kupce ne stvara. To mogu samo koristan alat i prava zajednica.</p>
+<p>Nećemo kupovati lažni volumen, trgovati botovima, plaćati skrivenu promociju ni najavljivati ciljanu cijenu.</p>
+
+<h2>Plan razvoja</h2>
+<ol>
+<li>Objaviti provjeru i njezin kod. Popraviti ono što otkriju prvi korisnici.</li>
+<li>Lansirati token. Na stranici prikazati jedinu pravu adresu.</li>
+<li>Provjeravati zaključanu likvidnost na još platformi za lansiranje, kao i povijest novčanika koji je stvorio token.</li>
+<li>Objaviti poslužitelj za agente kao paket koji se instalira jednom naredbom.</li>
+<li>Uvesti nagradu u igri. Mala je, ima fiksno tjedno ograničenje i dolazi od provizija na trgovanje.</li>
+<li>Objaviti vodič za prijelaz na novčanike otporne na kvantna računala kad ih Base podrži.</li>
+<li>Dodati još mreža ako ih ljudi budu tražili.</li>
+</ol>
+<p>Redoslijed je određen. Datumi nisu, jer ovo gradi jedna osoba.</p>
+
+<h2>Rizici i što smo u vezi s njima učinili</h2>
+<ul>
+<li>Cijena može rasti i padati. Ne obećavamo nikakvu cijenu.</li>
+<li>Projekt gradi jedna osoba koja bi mogla prestati raditi na njemu. Kod je otvoren, pa ga drugi mogu nastaviti, a kovanica radi i bez nas.</li>
+<li>ODDEYE koristi ugovore Clankera, Uniswapa i mreže Base, pa greška u njima može utjecati i na njega. Tvrtka XORS pregledala je ugovore za lansiranje u listopadu i studenom 2026. Neki su nalazi još otvoreni, a sam ODDEYE nema zaseban pregled.</li>
+<li>Mreža Base može stati, a Circle može zamrznuti USDC u bazenu. I jedno i drugo može zaustaviti trgovanje. Vaš ODDEYE ostaje u vašem novčaniku.</li>
+<li>Provjeri neki novi trik može promaknuti. Zato navodi i ono što nije mogla pročitati.</li>
+<li>Zakoni o tokenima razlikuju se od zemlje do zemlje i mogu se promijeniti. Najprije provjerite zakon svoje zemlje.</li>
+<li>Pojavit će se kopije s istim imenom. Vjerujte samo adresi na službenoj stranici.</li>
+</ul>
+<p>Ovaj dokument nije financijski ni pravni savjet i nije ponuda za prodaju bilo čega.</p>
+</main>
+</body>
+</html>

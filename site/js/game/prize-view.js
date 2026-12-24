@@ -1,11 +1,11 @@
 // The prize part of the album window. It stays hidden while the prize is closed.
-import { lang, t, tagOf } from '../i18n.js';
+import { lang, numberTagOf, t } from '../i18n.js';
 import { claimPrize, prizeOn, prizeState, startPrize } from './prize.js';
 
 const $ = (id) => document.getElementById(id);
 const REASONS = { human: 'human', network: 'network', week: 'week', address: 'wrong', early: 'early', busy: 'busy' };
 const FIRST = { daily: 20, coins: 300, level: 10, days: 14, rate: 10 }; // shown before the server has answered
-const number = (n) => n.toLocaleString(tagOf(lang), { numberingSystem: 'latn' });
+const number = (n) => n.toLocaleString(numberTagOf(lang), { numberingSystem: 'latn' });
 
 export function renderPrize(reason = '') {
   $('prize').hidden = !prizeOn;

@@ -27,7 +27,7 @@ A security problem goes to the [private report](SECURITY.md), not to a public is
 
 ## Translations
 
-The texts are in `site/locales/`, one file for each of the 19 languages. Nobody whose first language is one of the others has reviewed all of them yet, so a correction from you is welcome. A new text needs the same key in every file. `npm test` finds a missing key.
+The texts are in `site/locales/`, one file for each of the 45 languages. Nobody whose first language is one of the others has reviewed all of them yet, so a correction from you is welcome. A new text needs the same key in every file. `npm test` finds a missing key.
 
 ## Payment
 

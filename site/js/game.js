@@ -1,5 +1,5 @@
 import './frame.js'; // must stay first
-import { dirOf, lang, t, tagOf } from './i18n.js';
+import { dirOf, lang, numberTagOf, t, tagOf } from './i18n.js';
 import { FEVER_CHAIN, METRE, PULL, START_Y, TICKS, cleanPull, createRun, goalOf, launch, metres, resultOf, step, strength } from './game/sim.js';
 import { createScene } from './game/scene.js';
 import { OUTFITS } from './game/outfits.js';
@@ -57,7 +57,7 @@ function renderNumbers() {
   const { back, down } = cleanPull(pull.back, pull.down);
   $('metres').textContent = run.flying ? t('game.metres', { n: metres(run) }) : grip ? `\u2066${Math.round(Math.atan2(down, back) * 180 / Math.PI)}°\u2069` : t('game.level', { n: levelNow() });
   $('goal').textContent = grip ? t('game.power', { n: Math.round(Math.hypot(back, down) / PULL * 100) }) : t(mark.best ? 'game.best' : 'game.goal', { n: mark.n });
-  $('coins').textContent = (saved.coins + (mode === 'fly' ? run.coins : 0)).toLocaleString(tagOf(lang), { numberingSystem: 'latn' });
+  $('coins').textContent = (saved.coins + (mode === 'fly' ? run.coins : 0)).toLocaleString(numberTagOf(lang), { numberingSystem: 'latn' });
   $('sound').setAttribute('aria-pressed', String(saved.sound));
   $('way').style.setProperty('--way', String(grip ? Math.hypot(back, down) / PULL : run.flying ? shareOf(mark, metres(run)) : 0));
   $('way').classList.toggle('is-power', grip !== null);
@@ -68,7 +68,7 @@ function renderCloset() {
   $('found').textContent = t('game.found', { n: saved.found.length, all: NAMES.length });
   renderAlbum($('album'), saved.found);
   renderCities($('cities'), levelNow(), PER);
-  const percent = new Intl.NumberFormat(tagOf(lang), { style: 'percent', maximumFractionDigits: 1, numberingSystem: 'latn' });
+  const percent = new Intl.NumberFormat(numberTagOf(lang), { style: 'percent', maximumFractionDigits: 1, numberingSystem: 'latn' });
   $('chances').replaceChildren(...chances().map(({ coins, share }) => {
     const row = make('li');
     row.append(make('b', String(coins)), make('span', percent.format(share)));
